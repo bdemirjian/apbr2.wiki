@@ -1,5 +1,8 @@
+## My menu
 # My menu
 * [Home][home]
+* [[home]]
+- [[home]]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
