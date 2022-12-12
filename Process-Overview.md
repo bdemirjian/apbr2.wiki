@@ -5,3 +5,8 @@ The following diagram maps out how customer pain points and insights become feat
 * Define the What & Why
 * Explore and Validate Concepts
 * Do Work
+
+
+# Product Process part 2adfadf
+adsf asdf
+adfasf
