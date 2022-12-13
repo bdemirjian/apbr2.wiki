@@ -121,19 +121,19 @@ They are meant to keep an eye on the flow of the work as a team, checking in whe
 
 NOTE: the standup can either go around by each person or by each story in the sprint backlog its up to the team. Some teams meet virtually and enter their answers the the standup question on hipchat and follow up with each other as needed.
 
-## Product Backlog Grooming/Refinement
+### Product Backlog Grooming/Refinement
 A reoccurring event occurs during the sprint, The goal is to refine the highest priorities product backlog items. This refinement should be done to get stories to ready state, adding details and estimating effort. The scrum team determines how many times this happens and who and when.
 
-## Sprint Cancellation
+### Sprint Cancellation
 In rare occasions the sprint goal becomes obsolete. PO decides to cancel the entire sprint, done stories and be released and incomplete stores are marked obsolete or put back into the product backlog.
 
-## Sprint Review / Demo
+### Sprint Review / Demo
 At the end of the scrum sprint the team reviews how it went. Demos at the end of the sprint to the Product Owner and/or other internal customers and stakeholders. Report on work completed and the impediments that prevented stories not completed. The sum of the product backlog items delivered each sprint is demoed. Working code is shown, feedback is captured for future stories and most valuable thing to do next. The code is ready for release to production and can be released determined by the product owner. (TO DISCUSS - releasing to pre-prod/staging during sprint and deploying to production at story approval/end of sprint)
 
-## Sprint Retrospective
+### Sprint Retrospective
 The goal of this event to make the next sprint more effective and enjoyable. We use the retrospective ceremony to reflect and find areas where we can improve the process, relationships and practices. The team discusses and brainstorms solutions. The outcome of the ceremony are found items that went well and didn't and what the team agreed to work on for continuous improvement. These get added as action items in the next sprint backlog for continuous improvement.
 
-### Some ways to facilitate the retrospective:
+#### Some ways to facilitate the retrospective:
 
 Everyone provides input on what went well, what needs to change. The team chooses 2-3 top things to improve for the next sprint.
 The team looks deeply at a particular theme like testing, done criteria, deploy, cycle time or communication etc. and discusses ways they can improve
