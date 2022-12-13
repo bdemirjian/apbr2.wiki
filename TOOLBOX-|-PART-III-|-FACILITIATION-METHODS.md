@@ -1,1 +1,68 @@
-ASDF
+# Facilitation Methods
+## Design Studio
+## How Might We's
+## KJ Technique
+Affinity Mapping - Diagramming
+The KJ Technique is a specific method for getting groups to agree on top priorities. It achieves this by having a group generate ideas specific to a question, group them, and then prioritize them. Use this technique when you need a group to arrive at consensus quickly.
+
+### Steps
+1. Determine a Focus Question
+1. Organize the Group
+1. Put Opinions (or Data) onto Sticky Notes
+1. Put Sticky Notes on the Wall
+1. Group Similar Items
+1. Naming Each Group
+1. Voting for the Most Important Groups
+1. Ranking the Most Important Groups
+For full details on how to run a KJ session, see [Jared Spools write up](https://articles.uie.com/kj_technique/).
+
+## PADWAC
+### PADWAC to Keep Meetings Productive
+We’ve all been in long, over-crowded meetings where it seems like nothing ever gets done and it’s just a waste of time. But meetings shouldn’t be wasting your time! They should be helping you do your job better. That’s why it’s so important that you have effective meetings where decisions are made, action items are assigned, and the next steps are clear. We realize that time spent in meetings is time that isn’t being spent getting work done; therefore, the meetings that we do have should be as efficient and effective as possible.
+
+Consider using the PADWAC model to help keep things on track. Each element would be a section of a whiteboard or a flipchart page.
+
+### Parking Lot
+Use the notion of a “parking lot” for setting aside suggestions that don’t fit in the current agenda and address them as “related topics” at the end of the meeting or in a future meeting.
+
+### Agenda
+A list or outline of things to be considered or done
+
+### Decisions
+Determine the forks in the road that need clear direction
+
+(and/or)
+
+Determining what was decided by those in attendance
+
+### Working Agreements
+Ground rules for how the team agrees to work (e.g. Everyone participates, 5-minute break every 55 to 60 minutes, etc.) Actions Assign names to those who have clear follow-up items/come to conclusion on who has To-Do items as a result of meeting/discussion that was just completed Communication Plan Determine how the results of meeting/conversation will be shared with those who were not present during the meeting/conversation/gathering/etc.
+
+## Storymapping
+The story map captures the journey a customer takes with the product including activities and tasks they undertake. Creating the story map as a team ensures team members are on the same page from the start of development through to ongoing delivery of new releases.
+
+User story maps bring the customer story to life, helping you understand what they want. Ultimately, user story mapping allows the team to minimize waste and avoid building stuff users won’t value.
+
+![backlogs](https://github.com/bdemirjian/apbr2/blob/main/images/user-story-map-vs-flat-backlog.png?raw=true)
+The "map" arranges user activities along the horizontal axis in rough order of priority (or "the order in which you would describe activities to explain the behavior of the system"). Down the vertical axis, it represents increasing sophistication of the implementation.
+
+Given a story map so arranged, the first horizontal row represents a "walking skeleton", a barebones but usable version of the product. Working through successive rows fleshes out the product with additional functionality.
+image
+### Expected Benefits
+One intent of this practice is to avoid a failure mode of incremental delivery, where a product could be released composed of features that in principle are of high business value but are unusable because they are functionally dependent on features which are of lower value and were therefore deferred to future releases.
+
+At the conclusion of a user story mapping session the team will have:
+
+- alignment on who their customers are;
+- a backbone for the customers’ flow through the product;
+- an ordered Story Map, ideally scheduled by version or sprint.
+### Process
+Story mapping starts from an overarching vision. A vision is achieved via goals. Goals are reached by completing activities. And to complete an activity, users needs to perform tasks. And these tasks can be transformed into user stories for software development.
+
+Story Map Structure: Goals > Activities > Tasks > Stories
+![stories n tasks](https://github.com/bdemirjian/apbr2/blob/main/images/goal-to-stories.jpg?raw=true)
+In story mapping, defining a structure is important and then refine it as needed. The objective is to start with some structure in mind and evolve from it. Sometime it takes 2-3 iteration for a team to get the structure right.
+![boals](https://github.com/bdemirjian/apbr2/blob/main/images/story-map-keycode.jpg?raw=true)
+### Story Mapping Process Examples
+- https://www.thoughtworks.com/es/insights/blog/story-mapping-visual-way-building-product-backlog
+- http://www.slideshare.net/SteveRogalsky/user-story-mapping-in-practice
