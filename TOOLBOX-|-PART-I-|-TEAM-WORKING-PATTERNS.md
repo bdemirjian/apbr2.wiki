@@ -21,12 +21,58 @@ The following are some basics of the Product Organizations culture and how we wo
 - Include the UX team in feature demos and reviews.
 
 ## Scrum of Scrums
-## Tactical Scrum Teams
-## Finish Work in Flight First
-## Continuous Integration, Delivery, and Feedback
-## Two Day Rule of Thumb
-## Two Hours Every Six Weeks
+Scrum of Scrums is technique that scales Scrum beyond small two-pizza teams by facilitating communication between multiple Scrum teams.
 
+This is done by having each team designate an ambassador that participates in the Scrum of Scrum meeting. During the meeting each ambassador does a standup on behalf of their team.
+
+The purpose of the meeting is to keep other teams informed about what is going on, what is coming up, and bring up impediments that are blocking progress.
+
+### Scrum of Scrum Questions
+- What has your team done since we last met?
+- What will your team do before we meet again?
+- Is anything slowing your team down or getting in their way?
+- Are you about to put something in another team’s way?
+
+## Tactical Scrum Teams
+Sometimes, there are research spikes that involve multiple people and take a sprint to answer the question. When this happens, it is best to form a tactical scrum team who is accountable for delivering on the outcomes of the spike. For clarity, the tactical team isn’t a “virtual Scrum team” since they would be dedicated completely to achieving the outcomes of the research spikes and not part of another team in parallel. This group should be given enough context up front such that they don't need direct involvement from other team members or Architects.
+
+While anyone can suggest the formation of a tactical scrum team, it is up to the Architect to recommend a cross-functional group of no more than 5 people across the impacted teams who can provide relevant and diverse perspectives. The Engineering Managers and Product Owners have final say on whether to form this group and who is included, and they empower the group to own the outcomes of the research spikes.
+
+At the end of the sprint, the POs should have enough information to make a decision. If the PO decides to follow through on the work, then there should be enough information from the research spike for the teams to plan the work and execute on it. The team will probably have a recommendation on how they want to organize to do the work, i.e. farm it out to a single team, keep the tactical Scrum team going through delivery of the feature, etc., and the POs and Engineering Managers have the final say on this like they did on the formation of the scrum team.
+
+The Architects are consulted as needed by the team during implementation, and given the Architects’ deep understanding of the customer and technology they are involved enough to lightly nudge the team when they are diverting from the intent of the outcomes during implementation. The team is accountable for execution of their plan, and the Architects are responsible for the outcomes of this broader technical decision since they should have set the right context, guidelines, and influenced the outcomes up front.
+
+## Finish Work in Flight First
+Not all work in a sprint is equal and some stories will be completed before others. When this happens team members should first see if they can pitch in on other in-progress work before pulling in another story. At the end of a sprint it's better to have fewer features completed then all the features partially completed.
+
+### Other Considerations
+- Pairing up on work is a great opportunity to learn from each other and pick up new skills.
+- While it's not always practical to divide the work, pair programming can make the process much quicker.
+
+## Continuous Integration, Delivery, and Feedback
+As an Agile organization we optimize for small and frequent releases with quick customer feedback. By doing this we don't waste time finding out that we did something wrong and we can quickly respond the changes in the market.
+
+As part of this working pattern teams should think about how they will measure the impact of their work before they begin. They should then use the impact metrics as a guiding light when they have to make tough decisions.
+
+## Two Day Rule of Thumb
+We are not a feature factory. A team of omniscient Product Managers, UX Unicorns, and Genius Builders working on a factory line will never turn out a world-class low-code app building platform in a factory line fashion. It doesn't matter how much magic pixie dust they have at their disposal, it's not going to happen.
+
+We are an agile shop that enables the people closest to the work to make decisions and fail fast. That means showing each other our work as often as possible.
+
+In most cases, if you haven't shared your work with someone in two days then you are missing valuable opportunities to get feedback. You don't have to hold formal feedback meetings, just make sure someone is seeing it. Here are some low-key ways to get feedback:
+
+- Post an image of what you're designing to our chat app, ask people to stop by your desk if they have thoughts
+- Push a branch to our source control and email a link directly asking for thoughts. Even better, open a pull request and ask for comments
+- Push your work to a test environment and let the team play with it.
+
+## Two Hours Every Six Weeks
+We're an organization focused on delivering value to customers. In order to do that we need to understand what they're trying to do and the frustrations they have with our product.
+
+Jared Spool has done some research and found that teams that had a minimum of two hours of customer exposure time every six weeks build great products because they are "tuned in" with what their customers want.
+
+Exposure time doesn't have to be field visits with customers, it can be as simple as attending usability test sessions of customer interviews. That said, everyone on the team needs this exposure time in order to get the benefits that come with it.
+
+For more details read Jared Spools article [User Exposure Hours](https://articles.uie.com/user_exposure_hours/).
 
 
 
