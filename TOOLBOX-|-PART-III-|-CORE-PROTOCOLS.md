@@ -28,7 +28,9 @@ I will seek to move forward toward a particular goal, by biasing my behavior tow
 I will use the Core Protocols (or better) when applicable.
 
 
-- (a) I will offer and accept timely and proper use of the [Protocol Check](http://algimantas.github.io/core-protocols/en/protocol-check) protocol without prejudice.  
+- (a) I will offer and accept timely and proper use of the [Protocol Check](http://algimantas.github.io/core-protocols/en/protocol-check) protocol without prejudice.
+
+
 I will neither harm—nor tolerate the harming of—anyone for his or her fidelity to these commitments.  
 I will never do anything dumb on purpose.  
 
