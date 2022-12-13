@@ -108,10 +108,12 @@ The key responsibilities are:
 - Self organizing & continuous improvement mindset
 - Daily Scrum meetings
 - Take Responsibility for all CI/CD job breakages that result from your changes.
- - If you(a dev or qa engineer) break a build, upgrade, deploy, etc. you need to be part of the solution (e.g. working the problem directly or escalating/asking for help and being part of the solution)
- - This applies to tests that fail in areas that don’t belong directly to the package you worked on.
- - It is your responsibility — because you made the change — to fix all tests that are not passing as a result of your changes.
- - The engineer who made the commit is responsible to ensure failures get back to passing state.
+
+
+    - If you(a dev or qa engineer) break a build, upgrade, deploy, etc. you need to be part of the solution (e.g. working the problem directly or escalating/asking for help and being part of the solution)
+    - This applies to tests that fail in areas that don’t belong directly to the package you worked on.
+    - It is your responsibility — because you made the change — to fix all tests that are not passing as a result of your changes.
+    - The engineer who made the commit is responsible to ensure failures get back to passing state.
 
 # QA
 # Interaction Designers
