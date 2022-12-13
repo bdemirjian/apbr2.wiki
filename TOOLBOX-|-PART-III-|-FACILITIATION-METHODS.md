@@ -1,6 +1,21 @@
 # Facilitation Methods
+
+
 ## Design Studio
-## How Might We's
+
+
+## How Might We's Method
+The "How Might We" exercise is a brainstorming method that reframes problems as opportunities. By framing challenges as How Might We statements, you'll set yourself up for an innovative solution.
+
+First, start with insights and themes from prior research or inspiration workshops. Now, try reframing your insight statements as How Might We questions to turn those challenges into opportunities for design. We use the How Might We format because it suggests that a solution is possible and because they offer you the chance to answer them in a variety of ways. A properly framed How Might We doesn’t suggest a particular solution, but gives you the perfect frame for innovative thinking.
+
+### STEPS
+1. Start by looking at the insight statements that you’ve created. Try rephrasing them as questions by adding “How might we” at the beginning.
+1. The goal is to find opportunities for design, so if your insights suggest several How Might We questions that’s great.
+1. Now take a look at your How Might We question and ask yourself if it allows for a variety of solutions. If it doesn’t, broaden it. Your How Might We should generate a number of possible answers and will become a launchpad for your Brainstorms.
+
+1. Finally, make sure that your How Might We’s aren’t too broad. It’s a tricky process but a good How Might We should give you both a narrow enough frame to let you know where to start your Brainstorm, but also enough breadth to give you room to explore wild ideas.
+
 ## KJ Technique
 Affinity Mapping - Diagramming
 The KJ Technique is a specific method for getting groups to agree on top priorities. It achieves this by having a group generate ideas specific to a question, group them, and then prioritize them. Use this technique when you need a group to arrive at consensus quickly.
@@ -14,6 +29,8 @@ The KJ Technique is a specific method for getting groups to agree on top priorit
 1. Naming Each Group
 1. Voting for the Most Important Groups
 1. Ranking the Most Important Groups
+
+
 For full details on how to run a KJ session, see [Jared Spools write up](https://articles.uie.com/kj_technique/).
 
 ## PADWAC
