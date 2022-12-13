@@ -1,4 +1,3 @@
-# Facilitation Methods
 ## Design Studio
 The purpose of a design studio is to quickly iterate through design solutions. Use this technique when a team is first starting to design something and needs to try out a lot of ideas.
 
