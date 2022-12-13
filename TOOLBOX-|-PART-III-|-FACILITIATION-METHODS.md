@@ -20,7 +20,16 @@ For full details on how to run a KJ session, see [Jared Spools write up](https:/
 ### PADWAC to Keep Meetings Productive
 We’ve all been in long, over-crowded meetings where it seems like nothing ever gets done and it’s just a waste of time. But meetings shouldn’t be wasting your time! They should be helping you do your job better. That’s why it’s so important that you have effective meetings where decisions are made, action items are assigned, and the next steps are clear. We realize that time spent in meetings is time that isn’t being spent getting work done; therefore, the meetings that we do have should be as efficient and effective as possible.
 
-Consider using the PADWAC model to help keep things on track. Each element would be a section of a whiteboard or a flipchart page.
+Consider using the PADWAC model to help keep things on track. 
+- P
+- A
+- C
+- W | What | The first step to resolve conflict is to identify the root of your agitation. Focus on one incident that bothers you and start from there. Avoid using words like “always” or “never”, and simply describe your concern without blaming or criticizing the action of the opposing person.
+- A | Ask | After you have clearly and logically raised the conflict, ask the person kindly of what you want them to do. Make sure you are clear with your request, if not, you are giving the other person to chime in and redirect the conversation to his/her favor.
+- C | Check-in | The last part of this model is to check in on the other person’s reaction, and the conversation usually ends with a question like “do you agree” or “is that okay for you”.
+Each element would be a section of a whiteboard or a flipchart page.
+
+- [8 additional models explained.](https://pumble.com/learn/communication/communication-models/)
 
 ### Parking Lot
 Use the notion of a “parking lot” for setting aside suggestions that don’t fit in the current agenda and address them as “related topics” at the end of the meeting or in a future meeting.
