@@ -18,7 +18,7 @@ The product manager works to understand the strategic direction that the product
 * [https://blog.ellenchisa.com/learning-in-product-6cb06292a98c#.ode66zsmh]
 * [http://svpg.com/product-manager-vs-product-owner-revisited/]
 ## A Dilbert may help
-[dilbert](https://github.com/bdemirjian/apbr2/blob/main/images/product-manager-dilbert.jpg?raw=true)
+![dilbert](https://github.com/bdemirjian/apbr2/blob/main/images/product-manager-dilbert.jpg?raw=true)
 
 # Product Owner
 The Product Owner is responsible for maximizing the value of the product and the work of the Development Team. How this is done may vary widely across organizations, Scrum Teams, and individuals.
