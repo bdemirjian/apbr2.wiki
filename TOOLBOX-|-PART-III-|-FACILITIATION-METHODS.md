@@ -21,9 +21,9 @@ For full details on how to run a KJ session, see [Jared Spools write up](https:/
 We’ve all been in long, over-crowded meetings where it seems like nothing ever gets done and it’s just a waste of time. But meetings shouldn’t be wasting your time! They should be helping you do your job better. That’s why it’s so important that you have effective meetings where decisions are made, action items are assigned, and the next steps are clear. We realize that time spent in meetings is time that isn’t being spent getting work done; therefore, the meetings that we do have should be as efficient and effective as possible.
 
 Consider using the PADWAC model to help keep things on track. 
-- P
-- A
-- C
+- P | The Pleasure-Displeasure Scale measures how pleasant or unpleasant one feels about something. For instance both anger and fear are unpleasant emotions, and both score on the displeasure side. However joy is a pleasant emotion.
+- A | The Arousal-Nonarousal Scale measures how energized or soporific one feels. It is not the intensity of the emotion -- for grief and depression can be low arousal intense feelings. While both anger and rage are unpleasant emotions, rage has a higher intensity or a higher arousal state. However boredom, which is also an unpleasant state, has a low arousal value.
+- C | The Dominance-Submissiveness Scale represents the controlling and dominant versus controlled or submissive one feels. For instance while both fear and anger are unpleasant emotions, anger is a dominant emotion, while fear is a submissive emotion.
 - W | What | The first step to resolve conflict is to identify the root of your agitation. Focus on one incident that bothers you and start from there. Avoid using words like “always” or “never”, and simply describe your concern without blaming or criticizing the action of the opposing person.
 - A | Ask | After you have clearly and logically raised the conflict, ask the person kindly of what you want them to do. Make sure you are clear with your request, if not, you are giving the other person to chime in and redirect the conversation to his/her favor.
 - C | Check-in | The last part of this model is to check in on the other person’s reaction, and the conversation usually ends with a question like “do you agree” or “is that okay for you”.
