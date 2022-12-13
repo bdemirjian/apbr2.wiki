@@ -156,13 +156,12 @@ The team should be committing changes to the working branches for the stories of
 ![sprint loops](https://github.com/bdemirjian/apbr2/blob/main/images/SCRUMImageLoops.jpg?raw=true)
 
 ## Link to activities in this step?
-- [Team Working Patterns](https://quickbase.github.io/product-playbook/working-patterns/)
-- [Developers](https://quickbase.github.io/product-playbook/roles-responsibilities/developers.html)
-- [Interaction Designer](https://quickbase.github.io/product-playbook/roles-responsibilities/interaction-designer.html)
-- [QA](https://quickbase.github.io/product-playbook/roles-responsibilities/qa.html)
-- [Retro](https://quickbase.github.io/product-playbook/continuous-improvement/retrospective.html)
-- [Anti-Patterns](https://quickbase.github.io/product-playbook/appendix/anti-patterns.html)  
-
+- Team Working Patterns
+- Developers
+- Interaction Designer
+- QA
+- Retro
+- Anti-Patterns
 ## Other Resources
 - [Kanban 101](https://prezi.com/mtpujeyj1mgr/kanban-101-a-primer/)
 - [Scrum Process](http://www.slideshare.net/srogers74/agile-software-development-overview-presentation/2-GoalsObjectives_Gain_an_understanding_of)
