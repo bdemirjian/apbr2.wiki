@@ -1,11 +1,12 @@
 # The Core Commitments
 I commit to engage when present.
-(a) To know and disclose
-what I want,
-what I think, and
-what I feel.
-(b) To always seek effective help.
-(c) To decline to offer and refuse to accept incoherent emotional transmissions.
+- (a) To know and disclose
+- what I want,
+- what I think, and
+- what I feel.
+
+- (b) To always seek effective help.
+- (c) To decline to offer and refuse to accept incoherent emotional transmissions.
 (d) When I have or hear a better idea than the currently prevailing idea, I will immediately either
 propose it for decisive acceptance or rejection, and/or explicitly seek its improvement.
 (e) I will personally support the best idea regardless of its source,
