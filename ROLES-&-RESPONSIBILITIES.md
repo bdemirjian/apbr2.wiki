@@ -79,6 +79,40 @@ The Team Coach serves the organization in several ways, including:
 - Working with other Team Coaches to increase the effectiveness of the application of Scrum in the organization.
 
 # Developers
+Role
+The developer is responsible for creation of product. The developer a professional who does the work of delivering a potentially releasable increment of “Done” product at the end of each Sprint. Developers are accountable for managing, organizing and doing all development work required to create a releasable Increment of product every Sprint.
+
+Technically agile/scrum does not recognize any specific roles like Analyst, QA, Architect or Designer, etc. Not that these roles do not exist in agile/scrum, but agile/scrum just recognizes all of these roles just as developers, they work together to develop the product that the Product Owner requested. Work silos are torn down.
+
+Developer is a T-Shaped Person
+A T-Shaped person have two kinds of characteristics, hence the use of the letter “T” to describe them. The vertical stroke of the letter “T” describes the deep skill on a specific field that they have while the horizontal stroke describes the disposition for collaboration across many disciplines. T-Shaped people imagine the problem from another perspective — to stand in somebody else’s shoes. It is composed of two things, empathy and enthusiasm about other people’s disciplines(QA, XD, PM), to the point that they may actually start to practice them.
+
+They are NOT just the people who write code.
+They are technical and skilled in a specific field.
+They have other skills that enable them to collaborate with other team members.
+They are collaborative and enthusiastic, have a high curiosity (in other field of work) and empathy (for other people’s field of work).
+They are “professional software craftsman”.
+Responsibilities
+The key responsibilities are:
+
+- Estimate the effort to implement User Stories in backlog
+- Participate in prioritizing the backlog
+- Contribute to definition of the domain metrics for user stories
+- Translation of backlog items into engineering design and logical units of work (tasks)
+- Evaluation of technical feasibility
+- Implementation of backlog items to achieve sprint goals
+- Implementing test cases, unit and initial acceptance testings
+- Does code reviews for other developers
+- Applies product development best practices
+- Identify obstacles and informing the team Coach
+- Self organizing & continuous improvement mindset
+- Daily Scrum meetings
+- Take Responsibility for all CI/CD job breakages that result from your changes.
+-- If you(a dev or qa engineer) break a build, upgrade, deploy, etc. you need to be part of the solution (e.g. working the problem directly or escalating/asking for help and being part of the solution)
+-- This applies to tests that fail in areas that don’t belong directly to the package you worked on.
+-- It is your responsibility — because you made the change — to fix all tests that are not passing as a result of your changes.
+-- The engineer who made the commit is responsible to ensure failures get back to passing state.
+
 # QA
 # Interaction Designers
 # Team Architect
