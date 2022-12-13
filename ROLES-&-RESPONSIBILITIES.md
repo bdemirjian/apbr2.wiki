@@ -116,6 +116,46 @@ The key responsibilities are:
     - The engineer who made the commit is responsible to ensure failures get back to passing state.
 
 # QA
+The QA is one who is like a co-captain of the ship who shares an equal responsibility for getting software out to the customers with high quality, on schedule and matching the expectations.
+
+The roles and responsibilities of QA are:
+
+## Defining Testing Strategies
+- Defining processes for test plan and several phases of testing cycle.
+- Ensuring all development tasks meet quality criteria through test planning, test execution, quality assurance and issue tracking.
+- Ensure the domain team is focusing on automation along with manual testing.
+- Keep raising the bar and standards of all the quality processes with every project.
+- Review test strategies and see that all the various kinds of testing like unit, service integration tests, e2e functional, performance, etc. are getting covered.
+
+## Process improvements
+- Ensure that the several testing and validation processes are improved continuously.
+- Make sure the team continuously moves towards automation for all daily works.
+- Making sure Dev is also involved in writing tests and doing code reviews of QA tasks.
+
+
+    - Make sure every Dev involves in running unit, integration tests and e2e tests try builds before merging to master.
+
+
+- Work with the development team to ensure that the quality engineers get apt support like automation hooks or debug builds where ever and whenever possible.
+
+
+    - Ensure several quality improvement tools like code coverage, memory leaks are part of the development cycle, in case of conflicts resolve via team coach.
+    - Ensure all unit, integration and e2e tests run across pre-prod environment before deploying to production.
+    - Ensure pre-prod environment acts like quality gate keeper i.e any test fails should stop the deploy to production.
+
+
+## Defining Quality Metrics
+- Defining quality standards and metrics for the current project/product.
+- Make the team aware of the Quality matrix and resolve all the queries.
+- Create a list of milestones and checkpoints and set measurable criteria’s to check the quality on timely basis.
+
+## Managing Risks
+- Understanding and defining areas to calculate the overall risk to the project.
+- Creating strategies to mitigate those risks and take necessary measures to control the risks.
+- Awareness to all the stake holders for the various risks
+- Create backup plans for all the testing strategies.
+- Have team meetings at appropriate time to understand & review the current risks and motivate team to resolve the same.
+
 # Interaction Designers
 # Team Architect
 # Development Manager
