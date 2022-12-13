@@ -1,8 +1,14 @@
 # Facilitation Methods
-
-
 ## Design Studio
+The purpose of a design studio is to quickly iterate through design solutions. Use this technique when a team is first starting to design something and needs to try out a lot of ideas.
 
+### Steps
+1. Set the context and define the problem
+1. First round of sketching
+1. Review and critique
+1. Second round of sketching
+1. Review and critique
+1. Generate last sketch
 
 ## How Might We's Method
 The "How Might We" exercise is a brainstorming method that reframes problems as opportunities. By framing challenges as How Might We statements, you'll set yourself up for an innovative solution.
