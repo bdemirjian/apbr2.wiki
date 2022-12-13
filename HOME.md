@@ -1,4 +1,7 @@
 # Values & Principles
+## Introduction
+This wiki is my playbook for agile practices expanded.
+
 ## Teams Autonomy & Ownership
 We believe that people closest to the work are the best equipped to make the right decisions.
 
