@@ -1,18 +1,11 @@
 # Team Working Patterns
 The following are some basics of the Product Organizations culture and how we work.
 
-[Scrum of Scrums](https://quickbase.github.io/product-playbook/working-patterns/scrum-of-scrums.html)
-[Tactical Scrum Teams](https://quickbase.github.io/product-playbook/working-patterns/tactical-scrum-teams.html)
-[Finish Work in Flight First](https://quickbase.github.io/product-playbook/working-patterns/work-in-flight-first.html)
-[Continuous Integration, Delivery, and Feedback](https://quickbase.github.io/product-playbook/working-patterns/ci-cd-cf.html)
-[Two Day Rule of Thumb](https://quickbase.github.io/product-playbook/working-patterns/two-day-rule-of-thumb.html)
-[Two Hours Every Six Weeks](https://quickbase.github.io/product-playbook/working-patterns/two-hours-six-weeks.html)
-Teams
-Teams are autonomous, empowered, accountable, loosely coupled and tightly aligned Teams decide what to build, how to build it and how to work together. The team has a mission, an overall product strategy and short term goals. Autonomy is motivating, and motivated people build better stuff. When each team owns their own services it's easy to make changes and coordination costs are low. see [Conway's Law](http://www.melconway.com/Home/Conways_Law.html)
-Scrum Master now called Agile Coach, they are servant leaders
-Favor face-to-face conversations over rainbow i.e. avoid talking to the common higher-up and the higher-up then sharing the information to other person or team. Go direct.
-Reduce hand offs
-Some redundancy is OK. DRY within a domain, but GARY (Go Ahead, Repeat Yourself) across them. Sharing exposes stress points, coordination costs increase. We end up needing to add features to existing services and any changes cascade to service contracts.
+## Teams
+- Teams are autonomous, empowered, accountable, loosely coupled and tightly aligned Teams decide what to build, how to build it and how to work together. The team has a mission, an overall product strategy and short term goals. Autonomy is motivating, and motivated people build better stuff. When each team owns their own services it's easy to make changes and coordination costs are low. see [Conway's Law](http://www.melconway.com/Home/Conways_Law.html)
+- Favor face-to-face conversations over rainbow i.e. avoid talking to the common higher-up and the higher-up then sharing the information to other person or team. Go direct.
+- Reduce hand offs
+- Some redundancy is OK. DRY within a domain, but GARY (Go Ahead, Repeat Yourself) across them. Sharing exposes stress points, coordination costs increase. We end up needing to add features to existing services and any changes cascade to service contracts.
 ### Idea/Story Flow
 - Using design thinking and getting a story ready to inform the delivery sprint, narrow the level of uncertainty in the design and validate things learned in the delivery and then feed back the new uncertainty to the design an ongoing ebb & flow rather than serialized events. The goal is getting to early validation in discovery or production validation in delivery.
 - Software developers need to move towards being product developers, learn what people’s needs are and validate.
