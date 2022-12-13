@@ -23,12 +23,12 @@ We’ve all been in long, over-crowded meetings where it seems like nothing ever
 Consider using the PADWAC model to help keep things on track. 
 - P | The Pleasure-Displeasure Scale measures how pleasant or unpleasant one feels about something. For instance both anger and fear are unpleasant emotions, and both score on the displeasure side. However joy is a pleasant emotion.
 - A | The Arousal-Nonarousal Scale measures how energized or soporific one feels. It is not the intensity of the emotion -- for grief and depression can be low arousal intense feelings. While both anger and rage are unpleasant emotions, rage has a higher intensity or a higher arousal state. However boredom, which is also an unpleasant state, has a low arousal value.
-- C | The Dominance-Submissiveness Scale represents the controlling and dominant versus controlled or submissive one feels. For instance while both fear and anger are unpleasant emotions, anger is a dominant emotion, while fear is a submissive emotion.
+- D | The Dominance-Submissiveness Scale represents the controlling and dominant versus controlled or submissive one feels. For instance while both fear and anger are unpleasant emotions, anger is a dominant emotion, while fear is a submissive emotion.
 - W | What | The first step to resolve conflict is to identify the root of your agitation. Focus on one incident that bothers you and start from there. Avoid using words like “always” or “never”, and simply describe your concern without blaming or criticizing the action of the opposing person.
 - A | Ask | After you have clearly and logically raised the conflict, ask the person kindly of what you want them to do. Make sure you are clear with your request, if not, you are giving the other person to chime in and redirect the conversation to his/her favor.
 - C | Check-in | The last part of this model is to check in on the other person’s reaction, and the conversation usually ends with a question like “do you agree” or “is that okay for you”.
 Each element would be a section of a whiteboard or a flipchart page.
-
+- [PAD emotional model model](https://handwiki.org/wiki/Philosophy:PAD_emotional_state_model)
 - [8 additional models explained.](https://pumble.com/learn/communication/communication-models/)
 
 ### Parking Lot
