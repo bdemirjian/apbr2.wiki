@@ -69,16 +69,16 @@ Quality Assurance
 Design In short this is a cross functional set of activities and needs all team participants involved to understand dependencies and ramifications for the work that will potentially make its way into a sprint.
 
 # Execute & Implement
-Do Work
+## Do Work
 What is this step?
 This step talks about the regular, repeatable work cycle during which work is completed and made ready for review. It's what happens after we know the why and what of the work, we figure out the how and do it.
 
 In Scrum a core principle of the sprint is its cyclical nature: The sprint, as well as the processes within it, repeats over and over. You conduct constant inspections to assess progress toward the sprint goal. You hold a daily scrum meeting to inspects its progress toward the sprint goal adapting as necessary. At the end of the sprint, you use a retrospective meeting to assess performance and plan necessary adaptations. In Kanban/Scrumban it's continuous delivery, but also continuous inspection and improvement.
 
-Scrum
+## Scrum
 This methodology has timeboxed sprints its based on transparency, inspection and adaption. The process involves assigning certain numbers of jobs into sprints and committing the team to complete them by the end of the sprint. It is mainly optimized by looking back at previous experiences.
 
-Sprint Planning
+### Sprint Planning
 If the team is using scrum process (vs kanban) during Sprint Planning (Day 1 of the sprint). The team confirms the priorities of the backlog with the PO.
 
 The team pulls in stories from the product backlog that are ready and highest priority into the sprint backlog according to what they feel that can commit to completing in the sprint. The team self commits.
@@ -87,7 +87,7 @@ The team can break down the story into tasks and can estimate the hours it will 
 
 Meeting the commitment means all stories pulled in meet the criteria for done and have been accepted by the Product Owner by the end of the sprint.
 
-Sprints
+### Sprints
 Sprints last for 2 weeks or as determined by the team.
 
 As work is done, team members pull in the highest priority story from the top of the backlog, add their name to it and begin work on it.
@@ -95,7 +95,7 @@ As work is done, team members pull in the highest priority story from the top of
 Teams should strive to not make changes to the sprint during the sprint, and focus on completing the goals of the sprint.
 ![board](https://github.com/bdemirjian/apbr2/blob/main/images/agile-board.png?raw=true)
 
-Kanban/Scrumban
+## Kanban/Scrumban
 Scrumban process involves visualization of workflow and putting a limit onto how much work can be completed at any given time. The prime source of improvement possibilities comes from measuring the lead time, analyzing the cumulative flow diagram and aiming to do better in the future.
 
 This methodology does not have start/end of sprints like scrum but continuous delivery for scheduling. It is more appropriate in operational environments with a high degree of variability in priority. This is geared toward responsiveness to change, minimum overhead and rapid feedback.
@@ -109,7 +109,7 @@ Scrumban combines the principles of Scrum and Kanban into a pull-based system. T
 
 Kanban method encourages small continuous, incremental and evolutionary changes that stick. You may hear the word Kaizen when you read about Kanban. Kaizen is a word generally meaning continuous improvement. Changes can be made at any time.
 
-Daily Standups
+### Daily Standups
 In the spirit of agile visibility, inspection and adaptions we have to provide visibility about whats is going on. Each team members answers to the rest of the team (not to the scrum master):
 
 What did you yesterday?
@@ -121,19 +121,19 @@ They are meant to keep an eye on the flow of the work as a team, checking in whe
 
 NOTE: the standup can either go around by each person or by each story in the sprint backlog its up to the team. Some teams meet virtually and enter their answers the the standup question on hipchat and follow up with each other as needed.
 
-Product Backlog Grooming/Refinement
+## Product Backlog Grooming/Refinement
 A reoccurring event occurs during the sprint, The goal is to refine the highest priorities product backlog items. This refinement should be done to get stories to ready state, adding details and estimating effort. The scrum team determines how many times this happens and who and when.
 
-Sprint Cancellation
+## Sprint Cancellation
 In rare occasions the sprint goal becomes obsolete. PO decides to cancel the entire sprint, done stories and be released and incomplete stores are marked obsolete or put back into the product backlog.
 
-Sprint Review / Demo
+## Sprint Review / Demo
 At the end of the scrum sprint the team reviews how it went. Demos at the end of the sprint to the Product Owner and/or other internal customers and stakeholders. Report on work completed and the impediments that prevented stories not completed. The sum of the product backlog items delivered each sprint is demoed. Working code is shown, feedback is captured for future stories and most valuable thing to do next. The code is ready for release to production and can be released determined by the product owner. (TO DISCUSS - releasing to pre-prod/staging during sprint and deploying to production at story approval/end of sprint)
 
-Sprint Retrospective
+## Sprint Retrospective
 The goal of this event to make the next sprint more effective and enjoyable. We use the retrospective ceremony to reflect and find areas where we can improve the process, relationships and practices. The team discusses and brainstorms solutions. The outcome of the ceremony are found items that went well and didn't and what the team agreed to work on for continuous improvement. These get added as action items in the next sprint backlog for continuous improvement.
 
-Some ways to facilitate the retrospective:
+### Some ways to facilitate the retrospective:
 
 Everyone provides input on what went well, what needs to change. The team chooses 2-3 top things to improve for the next sprint.
 The team looks deeply at a particular theme like testing, done criteria, deploy, cycle time or communication etc. and discusses ways they can improve
@@ -155,7 +155,7 @@ The dev team members should be checking in with QA and designers regularly to ge
 The team should be committing changes to the working branches for the stories often to avoid large commits and code reviews.
 ![sprint loops](https://github.com/bdemirjian/apbr2/blob/main/images/SCRUMImageLoops.jpg?raw=true)
 
-Link to activities in this step?
+## Link to activities in this step?
 - [Team Working Patterns](https://quickbase.github.io/product-playbook/working-patterns/)
 - [Developers](https://quickbase.github.io/product-playbook/roles-responsibilities/developers.html)
 - [Interaction Designer](https://quickbase.github.io/product-playbook/roles-responsibilities/interaction-designer.html)
@@ -163,7 +163,7 @@ Link to activities in this step?
 - [Retro](https://quickbase.github.io/product-playbook/continuous-improvement/retrospective.html)
 - [Anti-Patterns](https://quickbase.github.io/product-playbook/appendix/anti-patterns.html)  
 
-Other Resources
+## Other Resources
 - [Kanban 101](https://prezi.com/mtpujeyj1mgr/kanban-101-a-primer/)
 - [Scrum Process](http://www.slideshare.net/srogers74/agile-software-development-overview-presentation/2-GoalsObjectives_Gain_an_understanding_of)
 - [Scrum Versus Kanban](https://www.scrumalliance.org/community/articles/2014/july/scrum-vs-kanban)
