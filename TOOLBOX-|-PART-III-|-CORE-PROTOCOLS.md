@@ -114,10 +114,30 @@ The Ask For Help protocol allows you to efficiently make use of the skills and k
 - Simply connecting with someone, even if he or she knows nothing of the subject you need help on can help you find answers within yourself, especially if you ask that person to [Investigate](http://algimantas.github.io/core-protocols/en/investigate) you.
 
 # Protocol Check
+Use Protocol Check when you believe a protocol is being used incorrectly in any way or when a [Core Commitment](http://algimantas.github.io/core-protocols/en/the-core-commitments) is being broken.
 
+## Steps
+1. Say “Protocol Check.”
+1. If you know the correct use of the protocol, state it. If you don’t, [ask for help](http://algimantas.github.io/core-protocols/en/ask-for-help).
+## Commitments
+- Say “Protocol Check” as soon as you become aware of the incorrect use of a protocol, or of a broken Core Commitment. Do this regardless of the current activity.
+- Be supportive of anyone using Protocol Check.
+- Do not shame or punish anyone using Protocol Check.
+- Ask for help as soon as you realize you are unsure of the correct protocol use.
 
 # Intention Check
+Use Intention Check to clarify the purpose of your own or another’s behavior. Use it when you aren’t expecting a positive outcome resulting from the current behavior. Intention Check assesses the integrity of your own and another’s intention in a given case.
 
+## Steps
+1. Ask “What is your/my intention with X?” where X equals some type of actual or pending behavior to the person whose intention you want to know.
+1. If it would be helpful, ask “What response or behavior did you want from whom as X?”
+## Commitments
+- Be aware of your own intention before checking the intention of another.
+[Investigate](http://algimantas.github.io/core-protocols/en/investigate) sufficiently to uncover the intention of the person or his actions.
+- Make sure you have the intention to resolve any possible conflict peacefully before intention checking someone else. If you do not have a peaceful intention, Check Out.
+- Do not be defensive when someone asks you what your intention is. If you can’t do this, [Check Out](http://algimantas.github.io/core-protocols/en/check-out).
+## Notes
+- If conflict arises that seems irresolvable, [Check Out][checkout] and [Ask For Help](http://algimantas.github.io/core-protocols/en/ask-for-help).
 
 # Decider
 
