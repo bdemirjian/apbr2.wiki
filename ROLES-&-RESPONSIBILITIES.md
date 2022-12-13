@@ -156,6 +156,23 @@ The roles and responsibilities of QA are:
 - Create backup plans for all the testing strategies.
 - Have team meetings at appropriate time to understand & review the current risks and motivate team to resolve the same.
 
-# Interaction Designers
 # Team Architect
+## Teams and Architect decision rights
+## The Team:
+The Team consists of professionals who do the work of delivering a potentially releasable Increment of “Done” product at the end of each Sprint. Only members of the Team create the Increment.
+
+Teams are structured and empowered by the organization to organize and manage their own work. The resulting synergy optimizes the Team’s overall efficiency and effectiveness.
+
+## Teams have the following characteristics:
+- They are self-organizing. No one (not even the Scrum Master) tells the Development Team how to turn Product Backlog into Increments of potentially releasable functionality;
+- Development Teams are cross-functional, with all of the skills as a team necessary to create a product Increment;
+- Scrum recognizes no titles for Development Team members other than Developer, regardless of the work being performed by the person; there are no exceptions to this rule;
+- Scrum recognizes no sub-teams in the Development Team, regardless of particular domains that need to be addressed like testing or business analysis; there are no exceptions to this rule; and,
+- Individual Development Team members may have specialized skills and areas of focus, but accountability belongs to the Development Team as a whole.
+
 # Development Manager
+Once teams have made the transition into self-organizing entities that work with a Team Coach to remove day-to-day roadblocks, managers no longer need to be supervising every step of the process. The elimination of these detail-oriented practices should free up a ton of time and give managers the ability to support teams in a new way. At this point they are in a great position to:
+
+- Influence senior management to empower their team: Does the team need special training or equipment? Well, managers often have the most direct access to budget-makers and make great liaisons to upper management. In the same way Team Coaches remove daily obstacles, managers have the opportunity to address greater, team-wide issues by getting approval for updated technology and tools. In addition, they may have a greater ability to see what other departments are doing and help the team gain access to resources that are already available elsewhere.
+- Support a culture of innovation and continuous improvement: Teams usually don’t perform at their best when failure could equal “fired”. In this rigid environment most employees will accept a flawed status-quo to avoid punishment, rather than take risks on a new idea or process. However, if team members feel as though managers embrace innovation, he or she will be able to leverage team expertise for improved efficiency.
+- Align teams with the corporate mission/strategy: Because managers are more closely connected with high-level personnel, they are also more connected with corporate initiatives. When the company-wide vision gets obscured as it trickles down, a manager’s job is to ensure the team understands their role in these greater goals. This concept is known as “systems thinking” and it can reinforce the team’s contributions to overall company success.
