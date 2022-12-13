@@ -17,7 +17,7 @@ when I have no superior alternative idea.
 I will seek to perceive more than I seek to be perceived.  
 I will use teams, especially when undertaking difficult tasks.  
 I will speak always and only when I believe it will improve the general results/effort ratio.  
-I will offer and accept only rational, results-oriented behavior and communication.
+I will offer and accept only rational, results-oriented behavior and communication.  
 I will disengage from less productive situations  
 - (a) When I cannot keep these commitments,
 - (b) When it is more important that I engage elsewhere.  
