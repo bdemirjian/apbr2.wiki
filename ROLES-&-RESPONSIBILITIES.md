@@ -11,8 +11,9 @@ By the end of the Sprint Planning, the Development Team should be able to explai
 Overview of Product Manager
 The product manager (PM) is often considered the CEO of the product and is responsible for the strategy, roadmap, and feature definition for that product or product line. The position may also include marketing, forecasting, and profit and loss (P&L) responsibilities. Here at <Your Company> the product manager is not responsible for the P&L. Understanding and participating in the marketing and forecasting are part of the PM role at <Your Company>.
 
-What it means practically?
+## What it means practically?
 Here at QuickBase the product manager works to understand the strategic direction that the product should take. This requires a great deal of collaboration among other disciplines to produce a product roadmap that is grounded in reality.
+![pm](https://github.com/bdemirjian/apbr2/blob/main/images/product-manager.jpg?raw=true)
 ## Links & Blogs that are helpful
 * [https://blog.ellenchisa.com/learning-in-product-6cb06292a98c#.ode66zsmh]
 * [http://svpg.com/product-manager-vs-product-owner-revisited/]
