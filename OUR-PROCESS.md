@@ -44,9 +44,9 @@ During this step the approver should be making the decision when enough work has
 The driver should be guiding the team through a series of activities that sufficiently builds deep customer empathy, generates divergent concepts, and validates proposed solutions with customers.
 
 Link to activities in this step?
-[How Might We's](https://quickbase.github.io/product-playbook/facilitation/hmw.html)
-[Design Studio](https://quickbase.github.io/product-playbook/facilitation/design-studio.html)
-[KJ Technique](https://quickbase.github.io/product-playbook/facilitation/kj-technique.html)
+- How Might We's
+- Design Studio
+- KJ Technique
 
 # Breaking Work Down
 What is this step?
@@ -119,7 +119,7 @@ Standups should last no more than 15 minutes and occur daily. Call a standup bec
 
 They are meant to keep an eye on the flow of the work as a team, checking in where they are in completing the teams commitments. We inspect the progress and trends toward achieving the goal, and if the trend shows we will not meet the goal we have a chance to adapt to meet it. The standup is not used for problem-solving, any details on specific issues should be parkinglot-ed for offline discussion with subset of the whole team as appropriate. Team should have courage to be open about any blockers they encounter and help they need.
 
-NOTE: the standup can either go around by each person or by each story in the sprint backlog its up to the team. Some teams meet virtually and enter their answers the the standup question on hipchat and follow up with each other as needed.
+NOTE: the standup can either go around by each person or by each story in the sprint backlog its up to the team. Some teams meet virtually and enter their answers the the standup question on hipchat / slack and follow up with each other as needed.
 
 ### Product Backlog Grooming/Refinement
 A reoccurring event occurs during the sprint, The goal is to refine the highest priorities product backlog items. This refinement should be done to get stories to ready state, adding details and estimating effort. The scrum team determines how many times this happens and who and when.
