@@ -47,7 +47,7 @@ These metrics provide information about the service the domain team is providing
 All teams keep these metrics (as applicable) which can feed into an overview of the success of the broader organization as a whole.
 
 Some examples of these type of metrics might be uptime/SLA, lead time, cycle time
-iamge here
+![cycle time](https://github.com/bdemirjian/apbr2/blob/main/images/cycletime.png?raw=true)
 Quality Coverage, API usage stats, NPS for the team, How well the feature scales, Number of releases to production, the time since last customer demo, amount of open issues, ease of support/documentation.
 
 
@@ -99,7 +99,7 @@ The higher ordered Product Backlog items are usually clearer and more detailed t
 - must be free of external dependencies (nothing beyond teams control)
 Teams may choose to distinguish ready stories from non-ready stories, for example have a 'Ready' list or flag for stories that are groomed but not yet pulled into a sprint or a 'Not-Ready' list or flag for stories that need refinement before being ready for a sprint.
 
-##Definition of Done
+## Definition of Done
 The definition of done is decided on beforehand by the team. It can be a standard across a group of common stories, or define specifically for unique ones.
 
 Done means the feature has been developed, tested and meets all the required acceptance tests.
