@@ -140,25 +140,143 @@ Use Intention Check to clarify the purpose of your own or another’s behavior. 
 - If conflict arises that seems irresolvable, [Check Out][checkout] and [Ask For Help](http://algimantas.github.io/core-protocols/en/ask-for-help).
 
 # Decider
+Use Decider anytime you want to move a group immediately and unanimously towards results.
 
+## Steps
+1. Proposer says “I propose [concise, actionable behavior].”
+1. Proposer says “1-2-3.”
+1. Voters, using either Yes (thumbs up), No (thumbs down), or Support-it (flat hand), vote simultaneously with other voters.
+1. Voters who absolutely cannot get in on the proposal declare themselves by saying “I am an absolute no. I won’t get in.” If this occurs, the proposal is withdrawn.
+1. Proposer counts the votes.
+1. Proposer withdraws the proposal if a combination of outliers (No votes) and Support-it votes is too great or if proposer expects not to successfully conclude Resolution (below). You can approximate “too great” by using the following heuristics:
+
+
+    - approximately 50% (or greater) of votes are Support-it, OR
+    - the anticipated gain if the proposal passes is less than the likely cost of [Resolution](http://algimantas.github.io/core-protocols/en/resolution) effort
+
+
+1. Proposer uses the [Resolution protocol](http://algimantas.github.io/core-protocols/en/resolution) with each outlier to bring him in by asking, “What will it take to get you in?”
+1. Proposer declares the proposal carried if all outliers change their votes to Yes or Support-it.
+1. The team is now committed to the proposed result.
+## Commitments
+- Propose no more than one item per proposal.
+- Remain present until the Decider protocol is complete; always remain aware of how your behavior either moves the group forward or slows it down.
+- Give your full attention to a proposal over and above all other activity.
+- Speak only when you are the proposer or are directed to speak by the proposer.
+- Keep the reasons you voted as you did to yourself during the protocol.
+- Reveal immediately when you are an absolute no voter and be ready to propose a better idea.
+- Be personally accountable for achieving the results of a Decider commitment even if it was made in your absence.
+- Keep informed about Decider commitments made in your absence.
+- Do not argue with an absolute no voter. Always ask him or her for a better idea.
+- Actively support the decisions reached.
+- Use your capacity to “stop the show” by declaring you “won’t get in no matter what” with great discretion and as infrequently as possible.
+- Insist at all times that the Decider and Resolution protocols be followed exactly as per specification, regardless of how many times you find yourself doing the insisting.
+- Do not pass during a Decider.
+- Unceasingly work toward forward momentum; have a bias toward action.
+Do not look at how others are voting to choose your own vote.
+- Avoid using Decider in large groups. Break up into small subgroups to make decisions, and use the large group to report status.
+## Notes
+- Vote No only when you really believe the contribution to forward momentum you will make to the group after slowing or stopping it in the current vote will greatly outweigh the (usually considerable) costs you are adding by voting No.
+- If you are unsure or confused by a proposal, support it and seek clarification offline after the proposal is resolved. If you have an alternate proposal after receiving more information, you can have faith that your team will support the best idea. (See “The Core Commitments”)
+- Voting No to make minor improvements to an otherwise acceptable proposal slows momentum and should be avoided. Instead, offer an additional proposal after the current one passes or, better yet, involve yourself in the implementation to make sure your idea gets in.
+- Withdraw weak proposals. If a proposal receives less than seventy percent (approximately) Yes votes, it is a weak proposal and should be withdrawn by the proposer. This decision is, however, at the discretion of the proposer.
+- Think of yourself as a potential solo outlier every time you vote No.
+- Vote Absolute No only when you are convinced you have a significant contribution to make to the direction or leadership of the group, or when integrity absolutely requires it of you.
 
 # Resolution
+When a [Decider](http://algimantas.github.io/core-protocols/en/decider) vote yields a small minority of outliers, the proposer quickly leads the team, in a highly structured fashion, to deal with the outliers. The Resolution protocol promotes forward momentum by focusing on bringing outliers in at least cost.
 
+## Steps
+1. Proposer asks outlier “What will it take to get you in?”
+1. Outlier states in a single, short, declarative sentence the precise modification required to be in.
+1. Proposer offers to adopt the outlier’s changes or withdraws the proposal.
+## Notes
+- If the outlier’s changes are simple, a simple Eye Check is performed to determine if everyone is still in.
+- If the outlier’s changes are complex, the proposer must withdraw the current proposal and then submit a new proposal that incorporates the outlier’s changes.
+- If the outlier begins to say why he voted No or to explain anything other than what it will take to get him in, the proposer must interrupt the outlier with “What will it take to get you in?”
 
 # Perfection Game
+The Perfection Game protocol will support you in your desire to aggregate the best ideas. Use it whenever you desire to improve something you’ve created.
 
+## Steps
+1. Perfectee performs an act or presents an object for perfection, optionally saying “Begin” and “End” to notify the Perfector of the start and end of the performance.
+1. Perfector rates the value of the performance or object on a scale of 1 to 10 based on how much value the Perfector believes he or she can add.
+1. Perfector says “What I liked about the performance or object was X,” and proceeds to list the qualities of the object the Perfector thought were of high quality or should be amplified.
+1. Perfector offers the improvements to the performance or object required for it to be rated a 10 by saying “To make it a ten, you would have to do X.”
+## Commitments
+- Accept perfecting without argument.
+- Give only positive comments: what you like and what it would take to “give it a 10.”
+- Abstain from mentioning what you don’t like or being negative in other ways.
+- Withhold points only if you can think of improvements.
+- Use ratings that reflect a scale of improvement rather than a scale of how much you liked the object.
+- If you cannot say something you liked about the object or specifically say how to make the object better, you must give it a 10.
+## Notes
+- A rating of 10 means you are unable to add value, and a rating of 5 means you will specifically describe how to make the object at least twice as good.
+- The important information to transmit in the Perfection Game protocol improves the performance or object. For example, “The ideal sound of a finger snap for me is one that is crisp, has sufficient volume, and startles me somewhat. To get a 10, you would have to increase your crispness.”
+- As a perfectee, you may only ask questions to clarify or gather more information for improvement. If you disagree with the ideas given to you, simply don’t include them.
 
 # Personal Alignment
+The Personal Alignment protocol helps you penetrate deeply into your desires and find what’s blocking you from getting what you want. Use it to discover, articulate, and achieve what you want. The quality of your alignment will be equal to the quality of your results.
 
+## Steps
+1. Want. Answer the question: “What specifically do I want?”
+1. Block. Ask yourself, “What is blocking me from having what I want?”
+1. Virtue. Figure out what would remove this block by asking yourself “What virtue—if I had it— would shatter this block of mine?”
+1. Shift. Pretend the virtue you identified is actually what you want.
+1. Again. Repeat steps 2 to 4 until this process consistently yields a virtue that is powerful enough to shatter your blocks and get you what you originally thought you wanted.
+1. Done. Now write down a personal alignment statement in the form “I want [virtue].” For example, “I want courage.”
+1. Signal/Response/Assignment. Create a signal to let others know when you are practicing your alignment, and provide a response they can give you to demonstrate support. For example, “When I say/do ‘X,’ will you say/do ‘Y’?” Optionally, turn it into an assignment by saying you will do X a certain number of times per day, where X equals an activity that requires you to practice living your alignment.
+1. Evidence. Write, in specific and measurable terms, the long-term evidence of practicing this alignment.
+1. Help. [Ask](http://algimantas.github.io/core-protocols/en/ask-for-help) each member of your group for help. They help by giving the response you would like when you give your signal that you are practicing your alignment.
+
+## Commitments
+- Identify an alignment that will result in your personal change and require no change from any other person.
+- Identify blocks and wants that are specific and personal.
+- Identify blocks that, if solved, would radically increase your effectiveness in life, work, and play.
+- Choose a virtue that is about you and preferably one word long. For example: integrity, passion, self-care, peace, fun.
+- Ask for help from people who know you and/or know alignments.
+- Identify evidence that is measurable by an objective third party.
+## Notes
+- The most popular personal alignments are “I want (Integrity, Courage, Passion, Peace, Self-Awareness or Self-Care)”.
+- If you are struggling with figuring out what you want, adopt the alignment “I want self-awareness.” There is no case where increased self-awareness would not be beneficial.
+- A personal block is something you find within yourself. It does not refer to circumstances or other people. Assume that you could have had what you want by now, that your block is a myth that somehow deprives you of your full potential.
+- Ideally, identify both immediate and long-term evidence of your alignment. Write down results that start now (or very soon), as well as results you’ll see at least five or more years in the future.
+- As a default signal, tell your teammates or others who are close to you that you are working on your alignment when you are practicing it. If they don’t know the protocol, just tell them what virtue you are working on and ask for their help.
+- When members of a team are completing their personal alignments together (asking each other for help), the final step of the process is most powerful if done as a ceremony.
 
 # Investigate
+Investigate allows you to learn about a phenomenon that occurs in someone else. Use it when an idea or behavior someone is presenting seems poor, confusing, or simply interesting.
+
+## Steps
+1. Act as if you were a detached but fascinated inquirer, asking questions until your curiosity is satisfied or you no longer want to ask questions.
+## Commitments
+- Ask well-formed questions.
+- Ask only questions that will increase your understanding.
+- Ask questions only if the subject is engaged and appears ready to answer more.
+- Refrain from offering opinions.
+- Do not ask leading questions where you think you know how he or she will answer.
+- If you cannot remain a detached, curious investigator with no agenda, stop using the protocol until you can come back to it and keep these commitments.
+## Notes
+- Do not theorize about the subject or provide any sort of diagnosis.
+- Consider using the following forms for your questions:
+
+    - What about X makes you Y Z?
+    - Would you explain a specific example?
+    - How does X go when it happens?
+    - What is the one thing you want most from solving X?
+    - What is the biggest problem you see regarding X now?
+    - What is the most important thing you could do right now to help you with X?
+
+- Ineffective queries include the following:
+
+    - Questions that lead or reflect an agenda.
+    - Questions that attempt to hide an answer you believe is true.
+    - Questions that invite stories.
+    - Questions that begin with “Why.”
 
 
-
-
-
-
-
+- Stick to your intention of gathering more information.
+- If you feel that you will explode if you can’t say what’s on your mind, you shouldn't speak at all. Consider [checking your intention](http://algimantas.github.io/core-protocols/en/intention-check) or [Check Out](http://algimantas.github.io/core-protocols/en/checkout).
 
 
 The Core Protocols V. 3.03
