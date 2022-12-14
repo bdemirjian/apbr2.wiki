@@ -1,7 +1,10 @@
 # Table of Contents
 [The Path to Ready](#the-path-to-ready)  
 [Metrics](#metrics)  
-[Backlog Management](backlog-management)  
+[Backlog Management](#backlog-management)  
+[](#)  
+[](#)  
+[](#)  
 
 # The Path to Ready
 ## Minimum and Maximum Definition of What
@@ -69,7 +72,7 @@ A Product Backlog is never complete, it is dynamic and evolves as we get feedbac
 
 The Product Backlog lists all features, functions, requirements, enhancements, and fixes that constitute the changes to be made to the product in future releases. Product Backlog items have the attributes of a description, order, estimate and value.
 
-Sprint Backlog
+## Sprint Backlog
 The Sprint Backlog is the set of Product Backlog items selected for the Sprint, plus a plan for delivering the product Increment and realizing the Sprint Goal. The Sprint Backlog makes visible all of the work that the Development Team identifies as necessary to meet the Sprint Goal.
 
 The Product Owner cannot add to the scope of the work being done during the Sprint.
