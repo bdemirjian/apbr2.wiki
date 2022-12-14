@@ -1,7 +1,13 @@
 # Table of Contents
-[](#)  
-[](#)  
-[](#)  
+[Teams Own Their Decisions](#Teams Own Their Decisions)  
+[Product Manager](#product-manager)  
+[Product Owner](#product-owner)  
+[Team Coach](#team-coach)  
+[Developers](#developers)  
+[QA](#qa)  
+[Team Architect](#team-architect)  
+[Development Manager](#development-manager)  
+
 
 # Teams Own Their Decisions
 Having set the Sprint Goal and selected the Product Backlog items for the Sprint, the Development Team decides how it will build this functionality into a “Done” product Increment during the Sprint. The Product Backlog items selected for this Sprint plus the plan for delivering them is called the Sprint Backlog.
