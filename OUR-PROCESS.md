@@ -4,7 +4,7 @@
 [Define the What & Why](#define-the-What-&-Why)  
 [Explore Options](#explore-options)  
 [Breaking Work Down](#breaking-work-down)  
-[Execute & Implement](#execute-&-implement)  
+[Execute and Implement](#execute-and-implement)  
 
 # Process Overview
 The following diagram maps out how customer pain points and insights become features that deliver value. Our work isn't always a linear process and we will sometimes need to take a step back before moving forward. Additionally, sometimes work can go straight into teams backlogs or a story mapping exercise if it's already well defined.
@@ -75,7 +75,7 @@ Product Development
 Quality Assurance
 Design In short this is a cross functional set of activities and needs all team participants involved to understand dependencies and ramifications for the work that will potentially make its way into a sprint.
 
-# Execute & Implement
+# Execute and Implement
 ## Do Work
 What is this step?
 This step talks about the regular, repeatable work cycle during which work is completed and made ready for review. It's what happens after we know the why and what of the work, we figure out the how and do it.
