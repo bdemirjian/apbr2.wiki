@@ -1,8 +1,3 @@
-# Table of Contents
-[The Path to Ready](#the-path-to-ready)  
-[Metrics](#metrics)  
-[Backlog Management](#backlog-management)  
-
 # The Path to Ready
 ## Minimum and Maximum Definition of What
 Before bringing a new problem to solve to the team, the Product Owner must define at least the following:
