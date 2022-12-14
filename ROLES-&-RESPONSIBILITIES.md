@@ -27,7 +27,7 @@ The product manager works to understand the strategic direction that the product
 ![pm](https://github.com/bdemirjian/apbr2/blob/main/images/product-manager.jpg?raw=true)
 ## Links & Blogs that are helpful
 [Scrum Versus Kanban](https://www.scrumalliance.org/community/articles/2014/july/scrum-vs-kanban)
-- [Learning in Product][https://blog.ellenchisa.com/learning-in-product-6cb06292a98c#.ode66zsmh]
+- [Learning in Product][https://blog.ellenchisa.com/learning-in-product-6cb06292a98c]
 - [Product Manager vs PO Revisited][http://svpg.com/product-manager-vs-product-owner-revisited/]
 ## A Dilbert may help
 ![dilbert](https://github.com/bdemirjian/apbr2/blob/main/images/product-manager-dilbert.jpg?raw=true)
