@@ -1,3 +1,8 @@
+# Table of Contents
+[](#)  
+[](#)  
+[](#)  
+
 # Teams Own Their Decisions
 Having set the Sprint Goal and selected the Product Backlog items for the Sprint, the Development Team decides how it will build this functionality into a “Done” product Increment during the Sprint. The Product Backlog items selected for this Sprint plus the plan for delivering them is called the Sprint Backlog.
 
