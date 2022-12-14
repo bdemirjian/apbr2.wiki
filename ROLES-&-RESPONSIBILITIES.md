@@ -26,8 +26,8 @@ The product manager (PM) is often considered the CEO of the product and is respo
 The product manager works to understand the strategic direction that the product should take. This requires a great deal of collaboration among other disciplines to produce a product roadmap that is grounded in reality.
 ![pm](https://github.com/bdemirjian/apbr2/blob/main/images/product-manager.jpg?raw=true)
 ## Links & Blogs that are helpful
-* ![Learning in Product][https://blog.ellenchisa.com/learning-in-product-6cb06292a98c#.ode66zsmh]
-* ![Product Manager vs PO Revisited][http://svpg.com/product-manager-vs-product-owner-revisited/]
+* [Learning in Product][https://blog.ellenchisa.com/learning-in-product-6cb06292a98c#.ode66zsmh]
+* [Product Manager vs PO Revisited][http://svpg.com/product-manager-vs-product-owner-revisited/]
 ## A Dilbert may help
 ![dilbert](https://github.com/bdemirjian/apbr2/blob/main/images/product-manager-dilbert.jpg?raw=true)
 
