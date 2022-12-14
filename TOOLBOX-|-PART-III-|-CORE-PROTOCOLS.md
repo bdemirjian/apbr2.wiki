@@ -28,7 +28,7 @@ I will seek to move forward toward a particular goal, by biasing my behavior tow
 I will use the Core Protocols (or better) when applicable.
 
 
-- (a) I will offer and accept timely and proper use of the [Protocol Check](http://algimantas.github.io/core-protocols/en/protocol-check) protocol without prejudice.
+- (a) I will offer and accept timely and proper use of the [Protocol Check](#protocol-check) protocol without prejudice.
 
 
 I will neither harm—nor tolerate the harming of—anyone for his or her fidelity to these commitments.  
@@ -47,8 +47,8 @@ Respect the right of others to pass without explanation.
 Support those who pass by not discussing them or their pass.
 Do not judge, shame, hassle, interrogate or punish anyone who passes.
 ## Notes
-In general, you will not be in good standing with your [Core Commitments](http://algimantas.github.io/core-protocols/en/the-core-commitments) if you pass most of the time.
-You can pass on any activity; however, if you have adopted the [Core Commitments](http://algimantas.github.io/core-protocols/en/the-core-commitments), you cannot pass on a [Decider](http://algimantas.github.io/core-protocols/en/decider) vote and you must say “I’m in” when [checking in](http://algimantas.github.io/core-protocols/en/check-in).
+In general, you will not be in good standing with your [Core Commitments](#the-core-commitments) if you pass most of the time.
+You can pass on any activity; however, if you have adopted the [Core Commitments](#the-core-commitments), you cannot pass on a [Decider](http://algimantas.github.io/core-protocols/en/decider) vote and you must say “I’m in” when [checking in](#check-in).
 You can pass even though you have already started something.
 
 # Check In
@@ -71,7 +71,7 @@ Except in large groups, if more than one person checks in, it is recommended tha
 HAPPY may be substituted for GLAD, and SCARED may be substituted for AFRAID.  
 
 # Check Out
-Check Out requires that your physical presence always signifies your engagement. You must Check Out when you are aware that you cannot maintain the [Core Commitments](http://algimantas.github.io/core-protocols/en/the-core-commitments) or whenever it would be better for you to be elsewhere.
+Check Out requires that your physical presence always signifies your engagement. You must Check Out when you are aware that you cannot maintain the [Core Commitments](#the-core-commitments) or whenever it would be better for you to be elsewhere.
 
 ## Steps
 Say “I’m checking out.”
@@ -79,7 +79,7 @@ Physically leave the group until you’re ready to Check In once again.
 Optionally, if it is known and relevant, you can say when you believe you’ll return.
 Those who are present for the Check Out may not follow the person, talk to or about the person checking out or otherwise chase him or her.
 ## Commitments
-Return as soon as you can and are able to keep the [Core Commitments](http://algimantas.github.io/core-protocols/en/the-core-commitments).
+Return as soon as you can and are able to keep the [Core Commitments](#the-core-commitments).
 Return and Check In without unduly calling attention to your return.  
 Do not judge, shame, hassle, interrogate, or punish anyone who checks out.  
 ## Notes
@@ -111,14 +111,14 @@ The Ask For Help protocol allows you to efficiently make use of the skills and k
 - You cannot “over-ask” a given person for help unless he or she has asked you to respect a particular limit.
 - If you don’t understand the value of what is offered, or feel that it wouldn’t be useful, or believe yourself to have considered and rejected the idea - offered previously, assume a curious stance instead of executing a knee-jerk “But . . .” rejection. (See the Investigate protocol.)
 - Asking in time of trouble means you waited too long to ask for help. Ask for help when you are doing well.
-- Simply connecting with someone, even if he or she knows nothing of the subject you need help on can help you find answers within yourself, especially if you ask that person to [Investigate](http://algimantas.github.io/core-protocols/en/investigate) you.
+- Simply connecting with someone, even if he or she knows nothing of the subject you need help on can help you find answers within yourself, especially if you ask that person to [Investigate](#investigate) you.
 
 # Protocol Check
 Use Protocol Check when you believe a protocol is being used incorrectly in any way or when a [Core Commitment](http://algimantas.github.io/core-protocols/en/the-core-commitments) is being broken.
 
 ## Steps
 1. Say “Protocol Check.”
-1. If you know the correct use of the protocol, state it. If you don’t, [ask for help](http://algimantas.github.io/core-protocols/en/ask-for-help).
+1. If you know the correct use of the protocol, state it. If you don’t, [ask for help](#ask-for-help).
 ## Commitments
 - Say “Protocol Check” as soon as you become aware of the incorrect use of a protocol, or of a broken Core Commitment. Do this regardless of the current activity.
 - Be supportive of anyone using Protocol Check.
@@ -135,9 +135,9 @@ Use Intention Check to clarify the purpose of your own or another’s behavior. 
 - Be aware of your own intention before checking the intention of another.
 [Investigate](http://algimantas.github.io/core-protocols/en/investigate) sufficiently to uncover the intention of the person or his actions.
 - Make sure you have the intention to resolve any possible conflict peacefully before intention checking someone else. If you do not have a peaceful intention, Check Out.
-- Do not be defensive when someone asks you what your intention is. If you can’t do this, [Check Out](http://algimantas.github.io/core-protocols/en/check-out).
+- Do not be defensive when someone asks you what your intention is. If you can’t do this, [Check Out](#check-out).
 ## Notes
-- If conflict arises that seems irresolvable, [Check Out][checkout] and [Ask For Help](http://algimantas.github.io/core-protocols/en/ask-for-help).
+- If conflict arises that seems irresolvable, [Check Out][checkout] and [Ask For Help](#ask-for-help).
 
 # Decider
 Use Decider anytime you want to move a group immediately and unanimously towards results.
@@ -152,10 +152,10 @@ Use Decider anytime you want to move a group immediately and unanimously towards
 
 
     - approximately 50% (or greater) of votes are Support-it, OR
-    - the anticipated gain if the proposal passes is less than the likely cost of [Resolution](http://algimantas.github.io/core-protocols/en/resolution) effort
+    - the anticipated gain if the proposal passes is less than the likely cost of [Resolution](#resolution) effort
 
 
-1. Proposer uses the [Resolution protocol](http://algimantas.github.io/core-protocols/en/resolution) with each outlier to bring him in by asking, “What will it take to get you in?”
+1. Proposer uses the [Resolution protocol](#resolution) with each outlier to bring him in by asking, “What will it take to get you in?”
 1. Proposer declares the proposal carried if all outliers change their votes to Yes or Support-it.
 1. The team is now committed to the proposed result.
 ## Commitments
@@ -184,7 +184,7 @@ Do not look at how others are voting to choose your own vote.
 - Vote Absolute No only when you are convinced you have a significant contribution to make to the direction or leadership of the group, or when integrity absolutely requires it of you.
 
 # Resolution
-When a [Decider](http://algimantas.github.io/core-protocols/en/decider) vote yields a small minority of outliers, the proposer quickly leads the team, in a highly structured fashion, to deal with the outliers. The Resolution protocol promotes forward momentum by focusing on bringing outliers in at least cost.
+When a [Decider](#decider) vote yields a small minority of outliers, the proposer quickly leads the team, in a highly structured fashion, to deal with the outliers. The Resolution protocol promotes forward momentum by focusing on bringing outliers in at least cost.
 
 ## Steps
 1. Proposer asks outlier “What will it take to get you in?”
@@ -276,7 +276,7 @@ Investigate allows you to learn about a phenomenon that occurs in someone else. 
 
 
 - Stick to your intention of gathering more information.
-- If you feel that you will explode if you can’t say what’s on your mind, you shouldn't speak at all. Consider [checking your intention](http://algimantas.github.io/core-protocols/en/intention-check) or [Check Out](http://algimantas.github.io/core-protocols/en/checkout).
+- If you feel that you will explode if you can’t say what’s on your mind, you shouldn't speak at all. Consider [checking your intention](#intention-check) or [Check Out](#checkout).
 
 
 The Core Protocols V. 3.03
