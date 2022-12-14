@@ -1,7 +1,7 @@
 # Table of Contents
-[The Path to Ready](#The-Path-to-Ready)
-[Metrics](#Metrics)
-[Backlog Management](Backlog-Management)
+[The Path to Ready](#The-Path-to-Ready)  
+[Metrics](#Metrics)  
+[Backlog Management](Backlog-Management)  
 
 # The Path to Ready
 ## Minimum and Maximum Definition of What
