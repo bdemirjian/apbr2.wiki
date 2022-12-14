@@ -47,8 +47,8 @@ Respect the right of others to pass without explanation.
 Support those who pass by not discussing them or their pass.
 Do not judge, shame, hassle, interrogate or punish anyone who passes.
 ## Notes
-In general, you will not be in good standing with your [Core Commitments](#the-core-commitments) if you pass most of the time.
-You can pass on any activity; however, if you have adopted the [Core Commitments](#the-core-commitments), you cannot pass on a [Decider](http://algimantas.github.io/core-protocols/en/decider) vote and you must say “I’m in” when [checking in](#check-in).
+In general, you will not be in good standing with your [The Core Commitments](#the-core-commitments) if you pass most of the time.
+You can pass on any activity; however, if you have adopted the [The Core Commitments](#the-core-commitments), you cannot pass on a [Decider](#decider) vote and you must say “I’m in” when [checking in](#check-in).
 You can pass even though you have already started something.
 
 # Check In
@@ -114,7 +114,7 @@ The Ask For Help protocol allows you to efficiently make use of the skills and k
 - Simply connecting with someone, even if he or she knows nothing of the subject you need help on can help you find answers within yourself, especially if you ask that person to [Investigate](#investigate) you.
 
 # Protocol Check
-Use Protocol Check when you believe a protocol is being used incorrectly in any way or when a [Core Commitment](http://algimantas.github.io/core-protocols/en/the-core-commitments) is being broken.
+Use Protocol Check when you believe a protocol is being used incorrectly in any way or when a [The Core Commitment](#the-core-commitments) is being broken.
 
 ## Steps
 1. Say “Protocol Check.”
@@ -133,7 +133,7 @@ Use Intention Check to clarify the purpose of your own or another’s behavior. 
 1. If it would be helpful, ask “What response or behavior did you want from whom as X?”
 ## Commitments
 - Be aware of your own intention before checking the intention of another.
-[Investigate](http://algimantas.github.io/core-protocols/en/investigate) sufficiently to uncover the intention of the person or his actions.
+[Investigate](#investigate) sufficiently to uncover the intention of the person or his actions.
 - Make sure you have the intention to resolve any possible conflict peacefully before intention checking someone else. If you do not have a peaceful intention, Check Out.
 - Do not be defensive when someone asks you what your intention is. If you can’t do this, [Check Out](#check-out).
 ## Notes
