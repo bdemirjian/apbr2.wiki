@@ -18,7 +18,7 @@ Our philosophy is that simplicity is the most important consideration in the cre
 Basically, learning grade and agile first.
 
 ## Time to Solution is How We Win
-Our competitive landscape is growing more crowded every year. Players with more money and more resources show up to challenge us every day. The way we differentiate ourselves from them is to focus on making it as easy and fast as possible to get to a working solution. If we easily achieve a solution in days, then we should aim for hours, if we achieve hours, then we should aim for minutes. Every minute we give back to the customer is another reason for them to stay with QuickBase.
+Our competitive landscape is growing more crowded every year. Players with more money and more resources show up to challenge us every day. The way we differentiate ourselves from them is to focus on making it as easy and fast as possible to get to a working solution. If we easily achieve a solution in days, then we should aim for hours, if we achieve hours, then we should aim for minutes. Every minute we give back to the customer is another reason for them to stay with our firm.
 
 ## Quality Matters
 Focusing on shipping and speed might give the impression that we don't value quality. That is simply not true. Quality keeps people coming back. Quality in software and experience are key to our success.
