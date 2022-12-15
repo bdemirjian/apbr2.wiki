@@ -44,7 +44,7 @@ For the Product Owner to succeed, the entire organization must respect his or he
 # Team Coach
 Team Coach & Enterprise Coach
 ## Enterprise Coach
-The Enterprise Coach has a focus on continuous improvement for the entire organization not just one or two teams. A person in this role has an understanding of the organization demands that are in place to bring about change. This generally requires broader exposure and experience with continuous improvement/Agile techniques. Those who are in this role at Quick Base are expected to act as Team Coaches for a minimum of one team so that they do now loose touch with the daily needs of PD/PM teams.
+The Enterprise Coach has a focus on continuous improvement for the entire organization not just one or two teams. A person in this role has an understanding of the organization demands that are in place to bring about change. This generally requires broader exposure and experience with continuous improvement/Agile techniques. Those who are in this role at our firm are expected to act as Team Coaches for a minimum of one team so that they do now loose touch with the daily needs of PD/PM teams.
 
 ## Team Coach:
 The Team Coach Master is responsible for ensuring Scrum is understood and enacted. Team Coaches do this by ensuring that the Scrum Team adheres to Scrum theory, practices, and rules.
