@@ -276,7 +276,7 @@ Investigate allows you to learn about a phenomenon that occurs in someone else. 
 
 
 - Stick to your intention of gathering more information.
-- If you feel that you will explode if you can’t say what’s on your mind, you shouldn't speak at all. Consider [checking your intention](#intention-check) or [Check Out](#checkout).
+- If you feel that you will explode if you can’t say what’s on your mind, you shouldn't speak at all. Consider [checking your intention](#intention-check) or [Check Out](#check-out).
 
 
 The Core Protocols V. 3.03
