@@ -6,7 +6,7 @@
     - what I feel.
 
 - (b) To always seek effective help.
-- (c) To decline to offer and refuse to accept incoherent emotional transmissions.
+- (c) To decline to offer and refuse to accept [incoherent emotional transmissions](#incoherent-emotional-transmissions).
 - (d) When I have or hear a better idea than the currently prevailing idea, I will immediately either
 propose it for decisive acceptance or rejection, and/or explicitly seek its improvement.
 - (e) I will personally support the best idea regardless of its source,
@@ -299,6 +299,10 @@ Research has narrowed this list of emotions down 4 key emotions:
 A coherent emotion is one which is representative of or promotes greater functionality.  There is no doubt that fear, guilt and shame all have constructive uses; helping us to avoid danger, and to maintain social norms, but if we experience too much of those it can be debilitating, especially if we no longer experience coherent anger and love.   Tyrants control their subjects by using those very emotions, which is a good enough reason it itself not to focus on them.  Coherent experience of the four primary emotions is the foundation of emotional fitness and good functionality so we focus on them only.
 
 *caveat | please note that I do not attempt to defend this definition, merely to provide it as possible guide.
+
+
+
+#Copyright
 
 The Core Protocols V. 3.03
 
