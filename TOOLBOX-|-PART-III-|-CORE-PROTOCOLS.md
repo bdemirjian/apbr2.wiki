@@ -278,6 +278,27 @@ Investigate allows you to learn about a phenomenon that occurs in someone else. 
 - Stick to your intention of gathering more information.
 - If you feel that you will explode if you can’t say what’s on your mind, you shouldn't speak at all. Consider [checking your intention](#intention-check) or [Check Out](#check-out).
 
+# APPENDIX
+## Incoherent Emotional Transmissions
+This may be a new term to you, it was to me. This [site](https://emotfit.com/coherent-vs-incoherent-emotion) cast more light than others on this topic.
+The following is my tldr;
+
+### Coherent Emotions
+These are the emotions that are inarguably healthy. A technical definition could be: Emotions that are most useful for promoting [emotional fitness](https://siimland.com/emotional-fitness/), or emotional agility.   
+characteristics include:
+- identifiable physiologically
+- recognizable socially
+- contributes the most to successful functional existence
+
+Research has narrowed this list of emotions down 4 key emotions:
+- Happiness
+- Sadness
+- Anger
+- Love
+
+A coherent emotion is one which is representative of or promotes greater functionality.  There is no doubt that fear, guilt and shame all have constructive uses; helping us to avoid danger, and to maintain social norms, but if we experience too much of those it can be debilitating, especially if we no longer experience coherent anger and love.   Tyrants control their subjects by using those very emotions, which is a good enough reason it itself not to focus on them.  Coherent experience of the four primary emotions is the foundation of emotional fitness and good functionality so we focus on them only.
+
+*caveat | please note that I do not attempt to defend this definition, merely to provide it as possible guide.
 
 The Core Protocols V. 3.03
 
