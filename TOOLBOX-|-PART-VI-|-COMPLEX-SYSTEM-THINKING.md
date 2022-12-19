@@ -16,11 +16,25 @@
 [lession](https://www.programiz.com/html/table)
 <table style="width:100%">
   <tr>
-    <th colspan="3">Ceremony Name</th>
-    <th>Contact</th>
-    <th>Country</th>
-  </tr>
-  <tr>
+    <th>Ceremony Name</th>
+</tr>
+<tr>
+    <th>Inputs</th>
+    <th>Activites</th>
+    <th>Outputs</th>
+</tr>
+<tr>
+<td>
+**Previous Day's Progress**
+Impediments
+</td>
+<td>
+The structure of the meeting is set by the Development Team and can be conducted in different ways if it focuses on progress toward the Sprint Goal.   </td>
+<td>
+Impediments or Actions that need to be addressed
+</td>
+</tr>
+<tr>
     <td>Alfreds Futterkiste</td>
     <td>Maria Anders</td>
     <td>Germany</td>
