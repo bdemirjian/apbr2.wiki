@@ -5,29 +5,30 @@
 <table style="width:100%">
   <tr>
     <th colspan="3">Ceremony Name</th>
-</tr>
-<tr>
+ </tr>
+ <tr>
     <th>Inputs</th>
     <th>Activites</th>
     <th>Outputs</th>
-</tr>
-<tr>
-<td>
+ </tr>
+ <tr>
+    <td>
 **Previous Day's Progress**
 Impediments
-</td>
-<td>
-The structure of the meeting is set by the Development Team and can be conducted in different ways if it focuses on progress toward the Sprint Goal.   </td>
-<td>
+    </td>
+    <td>
+The structure of the meeting is set by the Development Team and can be conducted in different ways if it focuses on progress toward the Sprint Goal.    
+    </td>
+    <td>
 Impediments or Actions that need to be addressed
-</td>
-</tr>
-<tr>
+    </td>
+ </tr>
+ <tr>
     <th>Tools & Templates</th>
     <th>Success Tips</th>
     <th>Learn More</th>
-</tr>
-  <tr>
+ </tr>
+ <tr>
     <td>
 Jira
     </td>
