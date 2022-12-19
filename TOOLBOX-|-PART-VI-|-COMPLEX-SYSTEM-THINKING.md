@@ -35,13 +35,13 @@ Impediments or Actions that need to be addressed
 </td>
 </tr>
 <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
-  </tr>
+    <th>Tools & Templates</th>
+    <th>Success Tips</th>
+    <th>Learn More</th>
+</tr>
   <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
+    <td>Jira</td>
+    <td>Rules: The Scrum Master ensures that the Development Team has the meeting, but the Development Team is responsible for conducting the Daily Scrum. </td>
+    <td>Blank</td>
   </tr>
 </table>
