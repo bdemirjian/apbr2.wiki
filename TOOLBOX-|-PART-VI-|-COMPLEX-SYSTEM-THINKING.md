@@ -44,7 +44,6 @@ Raise impediments at the Daily Scrum, but resolve them outside of the event
 Use a tool for distributed teams to visualize the work being discussed  
 Document actions in a central site for larger, distributed teams  
 "Walk the board", Ideally backwards  
-
     </td>
     <td>
 Blank 
