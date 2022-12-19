@@ -33,17 +33,17 @@ Impediments or Actions that need to be addressed
 Jira
     </td>
     <td>
-**Rules:**  
-The Scrum Master ensures that the Development Team has the meeting, but the Development Team is responsible for conducting the Daily Scrum. <br />
-The Scrum Master teaches the Development Team to keep the Daily Scrum within the 15-minute time-box.  
-The Daily Scrum IS NOT a status meeting. It is an internal meeting for the Development Team. If others are present, the Scrum Master ensures that they do not disrupt the meeting  
-**Tips:**
-15 minute time boxed meeting at the same time and place every day  
-Rotate the person who leads so everyone stays involved  
-Raise impediments at the Daily Scrum, but resolve them outside of the event  
-Use a tool for distributed teams to visualize the work being discussed  
-Document actions in a central site for larger, distributed teams  
-"Walk the board", Ideally backwards  
+**Rules:**<br /> 
+The Scrum Master ensures that the Development Team has the meeting, but the Development Team is responsible for conducting the Daily Scrum.<br />
+The Scrum Master teaches the Development Team to keep the Daily Scrum within the 15-minute time-box.<br />
+The Daily Scrum IS NOT a status meeting. It is an internal meeting for the Development Team. If others are present, the Scrum Master ensures that they do not disrupt the meeting <br />
+**Tips:**<br />
+15 minute time boxed meeting at the same time and place every day<br />
+Rotate the person who leads so everyone stays involved<br />
+Raise impediments at the Daily Scrum, but resolve them outside of the event<br />
+Use a tool for distributed teams to visualize the work being discussed<br />
+Document actions in a central site for larger, distributed teams<br />
+"Walk the board", Ideally backwards<br />
     </td>
     <td>
 Blank 
