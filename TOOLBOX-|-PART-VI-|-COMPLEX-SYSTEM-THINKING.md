@@ -34,7 +34,7 @@ Jira
     </td>
     <td>
 **Rules:**  
-The Scrum Master ensures that the Development Team has the meeting, but the Development Team is responsible for conducting the Daily Scrum.  
+The Scrum Master ensures that the Development Team has the meeting, but the Development Team is responsible for conducting the Daily Scrum. <br />
 The Scrum Master teaches the Development Team to keep the Daily Scrum within the 15-minute time-box.  
 The Daily Scrum IS NOT a status meeting. It is an internal meeting for the Development Team. If others are present, the Scrum Master ensures that they do not disrupt the meeting  
 **Tips:**
