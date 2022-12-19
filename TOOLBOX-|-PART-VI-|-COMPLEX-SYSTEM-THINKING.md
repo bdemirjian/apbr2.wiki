@@ -4,7 +4,7 @@
 [lession](https://www.programiz.com/html/table)
 <table style="width:100%">
   <tr>
-    <th colspan="3">Ceremony Name</th>
+    <th colspan="3">Daily Scrum</th>
  </tr>
  <tr>
 <td colspan="3">
