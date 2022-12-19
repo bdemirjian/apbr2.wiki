@@ -5,6 +5,15 @@
 <table style="width:100%">
   <tr>
     <th colspan="3">Ceremony Name</th>
+<td colspan="3">
+<b>Purpose</b>:  To inspect progress toward the Sprint Goal and to inspect how progress is trending toward completing the work in the Sprint Backlog.<br />
+<b>Objectives</b>:  <br /> 
+Review progress towards the Sprint Goal<br /> 
+Assess any risks to the Sprint Commitment<br /> 
+Make adjustments if required to the plan so the Sprint Commitment can be met<br /> 
+Hold each other accountable for achieving daily commitments<br /> 
+<b>Who Participates</b>:  Development Team.    Product Owner and Scrum Master are strongly encouraged to attend.    Stakeholders, managers, agile coaches, architects who are not involved can listen in.<br /> 
+</td>
  </tr>
  <tr>
     <th>Inputs</th>
