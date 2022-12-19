@@ -4,10 +4,10 @@
 [lession](https://www.programiz.com/html/table)
 <table style="width:100%">
   <tr>
-    <th>Ceremony Name</th>
+    <th colspan="3">Ceremony Name</th>
  </tr>
  <tr>
-<td>
+<td colspan="3">
 <b>Purpose</b>:  To inspect progress toward the Sprint Goal and to inspect how progress is trending toward completing the work in the Sprint Backlog.<br />
 <b>Objectives</b>:  <br /> 
 Review progress towards the Sprint Goal<br /> 
