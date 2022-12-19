@@ -16,7 +16,7 @@
 [lession](https://www.programiz.com/html/table)
 <table style="width:100%">
   <tr>
-    <th>Company</th>
+    <th rowspan="3">Ceremony Name</th>
     <th>Contact</th>
     <th>Country</th>
   </tr>
