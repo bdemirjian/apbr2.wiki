@@ -13,7 +13,7 @@
  </tr>
  <tr>
     <td>
-**Previous Day's Progress**
+<b>Previous Day's Progress</b>
 Impediments
     </td>
     <td>
