@@ -1,16 +1,4 @@
-# THIS IS A table TEST
-## Markdown table fail
-
-
-| Daily Scrum |
-|-------------|
-| **Purpose**: Blagh.... |
-| **Objectives**: Blahgss... |
-| **Who Participates**: blash |
-| **Inputs** | **Activities** | **Outputs** |
-|------------|------------|------------|
-| test | test2 | test3 |
-
+# SCRUM CEREMONY IO ANALYSIS
 
 ## html table success
 [lession](https://www.programiz.com/html/table)
@@ -40,8 +28,25 @@ Impediments or Actions that need to be addressed
     <th>Learn More</th>
 </tr>
   <tr>
-    <td>Jira</td>
-    <td>Rules: The Scrum Master ensures that the Development Team has the meeting, but the Development Team is responsible for conducting the Daily Scrum. </td>
-    <td>Blank</td>
+    <td>
+Jira
+    </td>
+    <td>
+**Rules:**  
+The Scrum Master ensures that the Development Team has the meeting, but the Development Team is responsible for conducting the Daily Scrum.  
+The Scrum Master teaches the Development Team to keep the Daily Scrum within the 15-minute time-box.  
+The Daily Scrum IS NOT a status meeting. It is an internal meeting for the Development Team. If others are present, the Scrum Master ensures that they do not disrupt the meeting  
+**Tips:**
+15 minute time boxed meeting at the same time and place every day  
+Rotate the person who leads so everyone stays involved  
+Raise impediments at the Daily Scrum, but resolve them outside of the event  
+Use a tool for distributed teams to visualize the work being discussed  
+Document actions in a central site for larger, distributed teams  
+"Walk the board", Ideally backwards  
+
+    </td>
+    <td>
+Blank 
+    </td>
   </tr>
 </table>
