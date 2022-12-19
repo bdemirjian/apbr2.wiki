@@ -13,11 +13,14 @@
  </tr>
  <tr>
     <td>
-<b>Previous Day's Progress</b>
-Impediments
+<b>Previous Day's Progress</b><br /> 
+Impediments<br /> 
     </td>
     <td>
-The structure of the meeting is set by the Development Team and can be conducted in different ways if it focuses on progress toward the Sprint Goal.    
+The structure of the meeting is set by the Development Team and can be conducted in different ways if it focuses on progress toward the Sprint Goal.<br /> 
+Some Development Teams will use questions, some will be more discussion based. Here is an example of what might be used: <br /> 
+What did I do yesterday that helped the Development Team meet the Sprint Goal?<br /> 
+What will I do today to help the Development Team meet the Sprint Goal?<br /> 
     </td>
     <td>
 Impediments or Actions that need to be addressed
@@ -33,11 +36,11 @@ Impediments or Actions that need to be addressed
 Jira
     </td>
     <td>
-**Rules:**<br /> 
+<b>Rules:</b><br /> 
 The Scrum Master ensures that the Development Team has the meeting, but the Development Team is responsible for conducting the Daily Scrum.<br />
 The Scrum Master teaches the Development Team to keep the Daily Scrum within the 15-minute time-box.<br />
 The Daily Scrum IS NOT a status meeting. It is an internal meeting for the Development Team. If others are present, the Scrum Master ensures that they do not disrupt the meeting <br />
-**Tips:**<br />
+<b>Tips:</b><br />
 15 minute time boxed meeting at the same time and place every day<br />
 Rotate the person who leads so everyone stays involved<br />
 Raise impediments at the Daily Scrum, but resolve them outside of the event<br />
