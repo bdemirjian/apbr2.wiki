@@ -16,7 +16,7 @@
 [lession](https://www.programiz.com/html/table)
 <table style="width:100%">
   <tr>
-    <th>Ceremony Name</th>
+    <th colspan="3">Ceremony Name</th>
 </tr>
 <tr>
     <th>Inputs</th>
