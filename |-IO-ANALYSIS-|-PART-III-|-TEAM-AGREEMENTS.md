@@ -70,15 +70,20 @@ Keep it simple and select a few things (e.g. understood by team, has acceptance 
     </td>
     <td>
 Scrum Inc: Definition of Ready<br />
-<br />
-<br />
-<br />
-<br />
+Mike Cohn's caution regarding Definition of Ready<br />
+Scrum.org: Definition of Ready<br />
+Scrum Alliance webinar: Making your User Stories Ready<br />
     </td>
   </tr>
 </table>
 
-* [html_table_help](https://www.programiz.com/html/table)
+## Links  
+
+* [Scrum Inc: Definition of Ready](https://www.scruminc.com/definition-of-ready/)
+* [Mike Cohn's caution regarding Definition of Ready](https://www.mountaingoatsoftware.com/blog/the-dangers-of-a-definition-of-ready)
+* [ Scrum.org: Definition of Ready](https://www.scrum.org/resources/blog/walking-through-definition-ready)
+* [Scrum Alliance Webinar: Defining Done, Ready, and NO](https://resources.scrumalliance.org/Collection/agile-scrum-webinar-replays)
+* [Scrum Alliance webinar: Making your User Stories Ready](https://resources.scrumalliance.org/Collection/agile-scrum-webinar-replays)
 
 
 
