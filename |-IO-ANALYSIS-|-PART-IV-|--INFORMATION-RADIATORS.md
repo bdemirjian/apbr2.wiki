@@ -135,7 +135,6 @@ Sprint Goal<br />
 Development flow states<br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
 The daily scrum event is a perfect place to gathering around the sprint board to plan for the day's work and for the team to make commitments to each other<br /> 
 Anytime work is pulled in a particular state, the Scrum board is updated to reflect the current state<br /> 
     </td>
