@@ -86,11 +86,77 @@ Scrum Alliance webinar: Making your User Stories Ready<br />
 
 
 
-
 # Definition of Done
 <table style="width:100%">
   <tr>
     <th colspan="3">Definition of Done</th>
+ </tr>
+ <tr>
+<td colspan="3">
+<b>Purpose</b>:  
+The team agrees on, and displays prominently somewhere in the team room, a list of criteria which must be met before a product increment “often a user story” is considered “done”. Failure to meet these criteria at the end of a sprint normally implies that the work should not be counted toward that sprint’s velocity.<br />
+<b>Who Participates</b>:  
+Whole Team<br /> 
+
+</td>
+ </tr>
+ <tr>
+    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
+ </tr>
+ <tr>
+    <td>
+Facilitator (Scrum Master/Agile Coach) suggested guidelines for Definition of Done<br /> 
+Team generated guidelines for Definition of Done<br /> 
+    </td>
+    <td>
+The best way to come up with a Definition of Done for your team is to sit together as a team and come up with a checklist that the whole team agrees upon.<br /> 
+1. Ask the questions, "What tasks would we always want to do?" and "What kind of checks would we always make?" before pushing code to real customers ("pushing to production").<br /> 
+2. Consider any previous times that some team members referred to work as "done" but other team members felt that it was "not done." What were the differences? Are those items that should be added to your Definition of Done?<br /> 
+3. If you have a dedicated Quality Assurance (QA) team that does all the testing of your products before release, what do they consider as important?<br /> 
+4. Many teams write automated checks (or tests) on their codebase so that they know if some new code breaks any of the logic of the old code. If you have automated tests that run on your codebase, you will probably want to include that "no new code breaks any old code." All tests should pass!<br /> 
+5. Do you have any automated systems that run on your code? Some tools like Code Climate can even provide you with a quality score and can scan your code for bad practices, such as repeated chunks of code! If you have such tools, they can be incorporated into your Definition of Done.<br /> 
+    </td>
+    <td>
+Definition of Done<br />
+Post them on a wall where everyone can see them<br />
+Team holds each other accountable to adhere to the Definition of Done<br />
+    </td>
+ </tr>
+ <tr>
+    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
+ </tr>
+ <tr>
+    <td>
+Canvas<br />
+Large sheet of post-it paper<br />
+Markers & Post-it notes<br />
+    </td>
+    <td>
+<b>Expected Benefits</b><br /> 
+The Definition of Done provides a checklist which usefully guides pre-implementation activities: discussion, estimation, design<br />
+The Definition of Done limits the cost of rework once a feature has been accepted as “done”<br />
+having an explicit contract limits the risk of misunderstanding and conflict between the development team and the customer or product owner<br />
+<b>Common Pitfalls</b><br />
+Obsessing over the list of criteria can be counter-productive; the list needs to define the minimum work generally required to get a product increment to the “done” state<br />
+Individual features or user stories may have specific “done” criteria in addition to the ones that apply to work in general<br />
+If the definition of done is merely a shared understanding, rather than spelled out and displayed on a wall, it may lose much of its effectiveness; a good part of its value lies in being an explicit contract known to all members of the team<br />
+    </td>
+    <td>
+An Exercise for Defining Done<br />
+    </td>
+  </tr>
+</table>
+
+## Links
+
+* [An Exercise for Defining Done](https://apetro.ghost.io/exercise-for-defining-done/)
+
+
+
+# Team Working Agreement
+<table style="width:100%">
+  <tr>
+    <th colspan="3">Team Working Agreement</th>
  </tr>
  <tr>
 <td colspan="3">
@@ -158,69 +224,3 @@ How to Guide<br />
 ## Links
 
 * [How to Guide](http://www.payton-consulting.com/agile-team-working-agreements-guide/)
-
-
-
-# Team Working Agreement
-<table style="width:100%">
-  <tr>
-    <th colspan="3">MTG</th>
- </tr>
- <tr>
-<td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
-
-</td>
- </tr>
- <tr>
-    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
- </tr>
- <tr>
-    <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-    </td>
-    <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
-    </td>
-    <td>
-<br />
-<br />
-<br />
-<br />
-    </td>
- </tr>
- <tr>
-    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
- </tr>
- <tr>
-    <td>
-<br />
-<br />
-    </td>
-    <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
-    </td>
-    <td>
-<br />
-    </td>
-  </tr>
-</table>
-
-* [html_table_help](https://www.programiz.com/html/table)
