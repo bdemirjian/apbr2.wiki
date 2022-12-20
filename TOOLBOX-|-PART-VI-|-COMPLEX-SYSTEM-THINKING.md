@@ -111,6 +111,7 @@ Product Backlog (updated)
     <td>
 Jira<br />
 <a href="[url](https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)">I.N.V.E.S.T Criteria</a>
+[Conway's Law](http://www.melconway.com/Home/Conways_Law.html)
     </td>
     <td>
 <b>Rules:</b><br /> 
