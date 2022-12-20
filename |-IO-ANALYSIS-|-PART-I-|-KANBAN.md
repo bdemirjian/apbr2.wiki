@@ -26,13 +26,10 @@ Don't worry if there are duplicates, you'll take care of them in the next step.<
 This is a great activity to do with your team using sticky notes.<br /> 
 <b>Step 1</b> Document all the distinct activities that must/should/can occur to take a work increment from start to finish<br /> 
 <b>Step 2</b> Group like work - Instruct your team to group work what is alike in nature. There may be some blurry boundaries, so do the best you can with what you know. You'll be able to refine it later.<br /> 
-<b>Step 3</b>Give these groups a name - Your team may come to a consensus right away, for instance the Code, Unit tests, Development group may easily be called Dev. If your team cannot agree or is split on what to call something, at the very least agree to call it a thing for the time being and move on to the next group. Assure them that you can refine a more appropriate name later on. <br /> 
+<b>Step 3</b> Give these groups a name - Your team may come to a consensus right away, for instance the Code, Unit tests, Development group may easily be called Dev. If your team cannot agree or is split on what to call something, at the very least agree to call it a thing for the time being and move on to the next group. Assure them that you can refine a more appropriate name later on. <br /> 
     </td>
     <td>
-<br />
-<br />
-<br />
-<br />
+Sample output of what you may see, see below<br />
     </td>
  </tr>
  <tr>
@@ -40,16 +37,13 @@ This is a great activity to do with your team using sticky notes.<br />
  </tr>
  <tr>
     <td>
-<br />
-<br />
+Getkanban game simulation is a great simulation that teams can play to familiarize themselves with Kanban principles and techniques<br />
+Make the Workflow Rules Explicit<br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
+If there are some blurry lines, work with your team to create a delineation between what's your team's responsibility and what's another team's responsibility.<br /> 
+Consider upstream and downstream team's and departments and begin to align expectations.<br />
+(This is just bonus and helpful to tackle now, if it's too overwhelming, start with what you know right now)<br />
     </td>
     <td>
 <br />
@@ -57,7 +51,6 @@ This is a great activity to do with your team using sticky notes.<br />
   </tr>
 </table>
 
-* [html_table_help](https://www.programiz.com/html/table)
 
 
 
