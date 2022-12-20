@@ -64,7 +64,6 @@ Consider upstream and downstream team's and departments and begin to align expec
 Understand the work states the team considers necessary to call a task complete<br />
 <b>Who Participates</b>:  
 Everyone who takes part in completing an increment of work<br /> 
-
 </td>
  </tr>
  <tr>
@@ -101,6 +100,7 @@ Don't let it get stale! Add/modify/delete Team Rules section as you evolve your 
     </td>
   </tr>
 </table>
+
 
 
 #Establish Cadence
@@ -166,6 +166,7 @@ Don't let it get stale! Add/modify/delete Team Rules section as you evolve your 
 </table>
 
 * [html_table_help](https://www.programiz.com/html/table)
+
 
 
 # Use Kanban
@@ -236,9 +237,6 @@ Don't let it get stale! Add/modify/delete Team Rules section as you evolve your 
 
 
 # Measure and Manage Flow
-
-
-# Use Kanban
 <table style="width:100%">
   <tr>
     <th colspan="3">MTG</th>
@@ -305,9 +303,6 @@ Don't let it get stale! Add/modify/delete Team Rules section as you evolve your 
 
 
 # Set WIP Limits
-
-
-# Use Kanban
 <table style="width:100%">
   <tr>
     <th colspan="3">MTG</th>
@@ -375,9 +370,6 @@ Don't let it get stale! Add/modify/delete Team Rules section as you evolve your 
 
 
 # Continuously Improve
-
-
-# Use Kanban
 <table style="width:100%">
   <tr>
     <th colspan="3">MTG</th>
