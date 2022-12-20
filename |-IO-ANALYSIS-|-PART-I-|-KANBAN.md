@@ -43,13 +43,15 @@ No existing predefined roles
 Generally roles emerge organically  
 * Service Request Manager
 * Service Delivery Manager or Kanban Board Owner
-* Stories completed per week
-* Average cycle time per story
-* Facilitates changes to the board
-* Explains proper use of the board and metrics
-* Maintains metrics 
-* Ensures changes are communicated to all affected parties
-* Ensures board and tool are kept in sync
+
+
+    * Stories completed per week
+    * Average cycle time per story
+    * Facilitates changes to the board
+    * Explains proper use of the board and metrics
+    * Maintains metrics 
+    * Ensures changes are communicated to all affected parties
+    * Ensures board and tool are kept in sync
 
 
 # Visualize the Workflow
