@@ -95,13 +95,16 @@ Team's Definition of Ready (DOR)<br />
 Prior to Backlog Refinement: <br />
 * PO rank order prioritizes backlog items<br /> 
 Notifies team what backlog items will be discussed in the next backlog refinement session<br /> 
-
-<br /> 
-What did I do yesterday that helped the Development Team meet the Sprint Goal?<br /> 
-What will I do today to help the Development Team meet the Sprint Goal?<br /> 
+During Backlog Refinement Event<br /> 
+For each backlog item:<br /> 
+Collaborate and discuss<br />
+Refine (e.g. modify, add details, acceptance criteria)<br />
+Size<br />
+Split or decompose into smaller chunks if size is too big<br />
+Does the backlog item meet the team's DOR?   If yes mark it as ready and move on to next backlog item.<br /> 
     </td>
     <td>
-Impediments or Actions that need to be addressed
+Product Backlog (updated)
     </td>
  </tr>
  <tr>
