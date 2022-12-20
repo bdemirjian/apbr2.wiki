@@ -1,5 +1,110 @@
 # Over View
 ![overview](https://github.com/bdemirjian/apbr2/blob/main/images/image2019-11-5_5-50-19.png?raw=true)
+
+# Roles & Responsibilities | Scrum Team
+## Product Owner
+Product Owner is a scrum development role for a person who represents the business or user community and is responsible for working with the user group to determine what features will be in the product release.
+
+### Business & Stakeholder
+
+* Responsible for understanding the strategic brand goals as well as the roadmap goals and objectives holistically
+* Able to articulate these goals and objectives to stakeholders as well as the scrum team
+* Reporting progress against roadmaps and release plans. This information is made transparent to all stakeholders.
+* Designating the appropriate time to conduct discovery / concepting
+
+### Product Definition
+
+* Working with cross functional collaborators (ux, marketing, sales)
+* Clearly articulating the objectives and key performance indicators of all initiatives or features to their team
+
+## Scrum Team Involvement
+
+* Clearly expressing Product Backlog items
+* Ordering the items in the Product Backlog to best achieve goals and missions
+* Optimizing the value of the work the Development Team performs
+* Ensuring that the Product Backlog is visible, transparent, and clear to all, and shows what the Scrum Team will work on next
+* Ensuring the Development Team understands items in the Product Backlog to the level needed.
+* Updates and manages the Product Backlog including writing stories, refining stories and prioritizing them
+* Represents the desires of the business/customer in the Product Backlog.
+* Clarifies selected Product Backlog items and makes trade-offs.
+* Leads backlog refinement events by identifying which stories to tackle each session.
+* Formulates the Sprint Goal and organizes the Product Backlog to achieve the Sprint Goal
+* Can cancel a Sprint if the team determines that the sprint goal cannot be achieved
+* Participates in the sprint review and retrospective.
+* Invites stakeholders to the sprint review.
+* Determines whether the sprint goal was met or not met during the Sprint Review
+* Accepts stories as complete that meet acceptance criteria and Definition of Done either prior to or during Sprint Review.
+* Attends and listens in on daily stand-ups.
+* Ensures the product backlog has backlog items for all the work (e..g. features, enablers, defects, tech debt reduction and risk/compliance)
+
+## Development Team
+
+The Development Team consists of professionals who do the work of delivering a potentially releasable Increment of “Done” product at the end of each Sprint. A “Done” increment is required at the Sprint Review. Only members of the Development Team create the Increment.   Development Teams are structured and empowered by the organization to organize and manage their own work. The resulting synergy optimizes the Development Team’s overall efficiency and effectiveness.   Development Teams have the following characteristics: 
+
+
+* They are self-organizing. No one (not even the Scrum Master) tells the Development Team how to turn Product Backlog into Increments of potentially releasable functionality
+* Development Teams are cross-functional, with all the skills as a team necessary to create a product Increment
+* Scrum recognizes no titles for Development Team members, regardless of the work being performed by the person
+* Scrum recognizes no sub-teams in the Development Team, regardless of domains that need to be addressed like testing, architecture, operations, or business analysis; and, 
+* Individual Development Team members may have specialized skills and areas of focus, but accountability belongs to the Development Team as a whole.
+
+## Scrum Master (Agile Team Coach)
+
+The Scrum Master is responsible for promoting and supporting Scrum as defined in the Scrum Guide. Scrum Masters do this by helping everyone understand Scrum theory, practices, rules, and values. The Scrum Master is a servant-leader for the Scrum Team. The Scrum Master helps those outside the Scrum Team understand which of their interactions with the Scrum Team are helpful and which aren’t. The Scrum Master helps everyone change these interactions to maximize the value created by the Scrum Team.  
+
+### Self
+
+* Facilitator and owner of the process by which the teams work
+* Work with the scrum team and the organization to improve the transparency of the plans and results/outcome of the team
+* Help members of the team to better understand Scrum principles, practices, values and outcomes
+* Be a servant leader for the team and foster servant-leadership amongst team members
+* Help those outside the team understand how to effectively interact with the team to support their self-organization and ongoing success
+* Ensure that Scrum Events are planned, scheduled, facilitated and shared as is appropriate
+* Embody and demonstrate an Agile Mindset including continuous improvement and learning in order to improve the team's self-organization and overall effectiveness
+* Encourage the team to adopt and practice Collective Ownership of code, procedures, plans and outcomes for their respective product component(s)
+* Facilitator, scheduler, champion, coach
+* Ensure that Agile Team, Scrum and Product metrics are timely, accurate and easily accessible to the greater Newfold community
+* Engages the team collaboratively to resolve conflict in addition to anticipating potential conflicts and precluding them from impacting the team
+
+### Service To Team
+
+* Actively coach the team and team members on Scrum practices, techniques, principles and values
+* Facilitate the team to create a Team Working Agreement, Definition of Ready and Definition of Done which will guide the team to higher levels of performance by establishing mutually agreeable operating guardrails
+* Facilitate working sessions, events, as needed
+* Lead the team in Scrum adoption and continuous improvement
+* Takes ownership of team's impediments and works transparently to facilitate resolution as quickly as possible
+* Facilitates transparent multi-iteration planning with the team to accommodate a 90-day planning window including outcomes
+* Help the team to provide a transparent view of backlog and delivery through 90 day planning and progress against that plan
+* Coaches the team to improve self-organization, for example: T-shaped skills and effective collaboration within the team and with other teams
+* Coaches the team to deliver increasingly higher-value outcomes and product increments
+* Facilitates the development of continuous improvement plans, goals and outcomes for the team and for the team's business partners
+* Functions as a mirror for the team to provide a candid assessment of the team's overall effectiveness including recommendations for improvement
+* Use available information including Agile and Scrum metrics to guide the team to define, execute and reflect on improvement goals and corresponding outcomes.
+Foster a culture of team-centric creativity, innovation and excellence
+
+## Daily Scrum
+
+### Service To Product Owner
+
+* Ensures that each team member understands and takes ownership of iteration, and multi-iteration product plans, goals and outcomes
+* Introduces increasingly effective techniques for Product Backlog Management working in concert with fellow Scrum Masters and Product Owners
+* Stays abreast of, introduces and champions Product Management planning, development, testing and delivery methods within the team and across teams as is appropriate
+* Teams with the Product Owner to improve the organization of the Product Backlog to maximize the value of the backlog for the team and for the Endurance community as a whole
+* Demonstrates an ongoing commitment to Agility and acts as a resource to the team and to the Endurance community as a whole
+* Teams with Product Owner to ensure that Product Backlog status is transparent and easily accessible
+* Collaborates with Product Management to ensure that Product Backlog status is transparent and easily accessible for the current 90-day increment in addition to post 90-days
+* Facilitating Scrum events as requested or needed
+
+## Service To Newfold
+
+* Leading and coaching the organization in its Scrum adoption;
+* Planning Scrum implementations within the organization;
+* Helping employees and stakeholders understand and enact Scrum and empirical product development;
+* Causing change that increases the productivity of the Scrum Team; and,
+* Working with other Agile Coaches to increase the effectiveness of the application of Scrum in the organization.
+
+
+
 # Daily Scrum
 <table style="width:100%">
   <tr>
