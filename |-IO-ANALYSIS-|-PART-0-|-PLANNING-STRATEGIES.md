@@ -63,12 +63,14 @@ This is an invaluable practice for any product, regardless of where the product 
 # Roadmap Planning
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Roadmap Planning</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  
+To provide a high-level visual summary that maps out the vision and direction of the product over time.   The roadmap communicates the why and the what behind what you are building.    It is the guiding strategic document as well as a plan for executing the strategy.  <br />
+<b>Who Participates</b>:  
+Product Manager, Product Designer, Technical Lead, Engineering Manager, Subject Matter Experts, Marketing, IT Lead, Other Product Managers, Agile Coach<br /> 
 
 </td>
  </tr>
@@ -77,27 +79,39 @@ This is an invaluable practice for any product, regardless of where the product 
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
+Product Vision Board<br /> 
+Press Release<br /> 
+Product Strategy<br /> 
+Test Strategy<br /> 
+Security and other Stds<br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+<b>Pre Workshop Activities</b>:<br /> 
+Develop agendas for workshop, invitations, meeting rooms, etc.<br /> 
+Prepare artifacts to be leveraged during the Roadmap workshop.  Examples:<br /> 
+Product Vision Board<br /> 
+Press Release<br />
+Interviews/results<br />
+Goals<br />
+Key Performance Indicators<br />
+Hypothesis Statements<br />
+Experiment results<br />
+Current/Future State Architecture & Infrastructure (NFRs, etc.)<br />
+Product Backlog<br />
+<b>Workshop Activities</b>:<br /> 
+Share product vision, mission, goals, KPIs, etc. to bring audience up to speed with the product<br />
+Discuss proposed Initiatives and/or Features.<br />
+Collaboratively develop model(s) to break down initiatives to features. <br /> 
+Diagram current and future state architecture and infrastructure diagrams.<br /> 
+Conduct Reach, Impact, Confidence, Effort (RICE) prioritization for all initiatives or features within an initiative <br /> 
+Plot them across notional timeline (produce a Roadmap)<br /> 
+<b>Post Workshop Activities</b>:<br /> 
+Update Jira/Confluence with results<br /> 
+Update at least quarterly<br /> 
     </td>
     <td>
-<br />
-<br />
-<br />
-<br />
+Roadmap<br />
+Product Backlog (updated)<br />
     </td>
  </tr>
  <tr>
@@ -106,23 +120,30 @@ This is an invaluable practice for any product, regardless of where the product 
  <tr>
     <td>
 <br />
-<br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
+Primary purpose of a roadmap is as a communications tool<br /> 
+Ensure your roadmaps contain not only features, but technology enablers and tech debt items<br />
+Leverage workshops to develop the roadmap<br />
+Start with your product vision (tip: use Roman's Product Vision board)<br />
+Describe and validate your product strategy<br />
+Focus on goals and benefits, by creating a goal oriented product roadmap<br />
+Tell a coherent story about the likely growth of your product and don't oversell it<br />
+Keep it simple! Resist the temptation to add too much details to your roadmap<br />
+Actively collaborate with stakeholders to ensure buy-in<br />
+Have the courage to say no, to prevent an overload of features in your roadmap<br />
+Think twice about adding timelines, dates or deadlines to your roadmap<br />
+Make sure your roadmap is measurable, by adding measurable goals and KPI's<br />
+Create a rough estimate for each feature (#people + required skills) to determine the viability of a feature<br />
+Review and adapt your product roadmap on a regular basis<br />
     </td>
     <td>
 <br />
     </td>
   </tr>
 </table>
-
-* [html_table_help](https://www.programiz.com/html/table)
+## Links
+* [product roadmap examples](https://www.scrum.org/resources/blog/tips-agile-product-roadmaps-product-roadmap-examples)
 
 
 
