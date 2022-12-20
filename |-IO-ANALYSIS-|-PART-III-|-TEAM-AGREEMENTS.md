@@ -56,10 +56,23 @@ Avoid using the Definition of Ready as a stage-gate. Keep in mind it's a guideli
 It may be useful to add an automation to your JIRA project that will pre-fill your JIRA tickets on creation with your team's definition of Ready<br />
 <b>Common Definition of Ready guidelines*:</b><br />
 User story or description of business value<br />
-<br />
-<br />
+Acceptance criteria or conditions of satisfaction<br />
+UX/UI prototypes<br />
+Assumptions<br />
+Technical comments<br />
+Relative sizing estimates or Story Points<br />
+Testing guidance<br />
+Generally follows the INVEST criteria<br />
+Replication steps (for bugs/defects)<br />
+Expected outcome (usually for bugs/defects)<br />
+Keep it simple and select a few things (e.g. understood by team, has acceptance criteria, has been sized)<br />
+*Note: these are just the ones I've encountered, feel free to add to this list <br />
     </td>
     <td>
+Scrum Inc: Definition of Ready<br />
+<br />
+<br />
+<br />
 <br />
     </td>
   </tr>
