@@ -111,28 +111,43 @@ Product Backlog (updated)
     <td>
 Jira<br />
 I.N.V.E.S.T Criteria<br />
-
     </td>
     <td>
 <b>Rules:</b><br /> 
-The Scrum Master ensures that the Development Team has the meeting, but the Development Team is responsible for conducting the Daily Scrum.<br />
-The Scrum Master teaches the Development Team to keep the Daily Scrum within the 15-minute time-box.<br />
-The Daily Scrum IS NOT a status meeting. It is an internal meeting for the Development Team. If others are present, the Scrum Master ensures that they do not disrupt the meeting <br />
+Refinement usually consumes no more than 10% of the capacity of the Development Team<br />
+The Development Team is responsible for all estimates. The Product Owner may influence the Development Team by helping it understand and select trade-offs, but the people who will perform the work make the final estimate.<br />
 <b>Tips:</b><br />
-15 minute time boxed meeting at the same time and place every day<br />
-Rotate the person who leads so everyone stays involved<br />
-Raise impediments at the Daily Scrum, but resolve them outside of the event<br />
-Use a tool for distributed teams to visualize the work being discussed<br />
-Document actions in a central site for larger, distributed teams<br />
-"Walk the board", Ideally backwards<br />
+If the work cannot be done in the 10% suggested timeframe, the team may need to ask the PO/PM to do additional work providing more information for the team to be able to be more efficient with their time.<br />
+The PO/PM is expected to present enough work to last about 2 Sprints *beyond* the current sprint.<br />
+Strongly consider doing some informal backlog refinement before the full team backlog refinement<br />
+Remind the Dev Team to review the PBI's to be discussed about 24 hours prior to the refinement session<br />
+As a Scrum Team, agree on a "Definition of Ready"<br />
+Have a goal of having two sprints worth of work that meet the DOR<br />
+Time box the amount of time spent on each story<br />
+Try to never schedule backlog refinement during the first or last 20% of the Sprint<br />
+Try to have an initial set of acceptance tests defined before the meeting occurs<br />
+Make sure everyone understands that estimates are not final until a PBI has been accepted into a sprint<br />
+Assign action items for any big risks or unknowns.<br />
+Remember that backlog items (and/or User Stories) are a collaboration between the PO and the Dev Team<br />
+Don't be afraid to discuss a couple of items that are farther down the backlog<br />
+Don't be afraid to introduce late breaking PBI's. Try to minimize them, but embrace them when they happen<br />
     </td>
     <td>
-  Blank
+Definition of Ready DoR<br />
+Definition of Done DoD<br />
+Estimate a Story<br />
+What's in a story?<br />
+Card, Conversation, Confirmation<br />
     </td>
   </tr>
 </table>
 
 * Links: 
 * [I.N.V.E.S.T Criteria](https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)
+* [Definition of Ready DoR](https://guide.quickscrum.com/scrum-guide/definition-of-ready/)
+* [Definition of Done DoD](
+* [Estimate a Story](
+* [What's in a story?](
+* [Card, Conversation, Confirmation](
 
 ## Next Mgt
