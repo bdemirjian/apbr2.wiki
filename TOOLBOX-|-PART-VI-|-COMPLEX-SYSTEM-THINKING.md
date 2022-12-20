@@ -370,11 +370,11 @@ Project Retrospectives: A Handbook for Team Reviews<br />
 </table>
 
 ### Links
-*[one-easy-way-to-improve-your-next-retrospective](https://vitalitychicago.com/blog/one-easy-way-to-improve-your-next-retrospective/)
-*[narrowing-list-with-n3](https://blog.gembaacademy.com/2007/04/25/narrowing-list-with-n3/)
-*[fun retros](https://www.funretrospectives.com/)
-*[scrum-values-exercise-retro](https://www.scrum.org/forum/scrum-forum/7236/scrum-values-exercise-retro)
-*[what-is-a-sprint-retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective)
+* [one-easy-way-to-improve-your-next-retrospective](https://vitalitychicago.com/blog/one-easy-way-to-improve-your-next-retrospective/)
+* [narrowing-list-with-n3](https://blog.gembaacademy.com/2007/04/25/narrowing-list-with-n3/)
+* [fun retros](https://www.funretrospectives.com/)
+* [scrum-values-exercise-retro](https://www.scrum.org/forum/scrum-forum/7236/scrum-values-exercise-retro)
+* [what-is-a-sprint-retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective)
 * [Project Retrospectives: A Handbook for Team Reviews](https://www.amazon.com/Project-Retrospectives-Handbook-Reviews-Dorset-ebook/dp/B00DY3KQJU/ref=sr_1_1?keywords=project+norm+kerth&qid=1571862907&s=books&sr=1-1)
 
 
