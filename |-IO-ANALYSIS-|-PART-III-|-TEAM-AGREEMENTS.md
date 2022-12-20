@@ -9,7 +9,6 @@
 A team-generated set of guidelines for PBIs to be considered or accepted into the sprint backlog<br />
 <b>Who Participates</b>:  
 Whole Team<br /> 
-
 </td>
  </tr>
  <tr>
@@ -91,12 +90,14 @@ Scrum Alliance webinar: Making your User Stories Ready<br />
 # Definition of Done
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Definition of Done</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  
+Any group structure needs to define how they will work together and what's expected. They can be assumed or learned through trial-and-error. The most effective approach is to set time to purposely draft desired positive behaviors in the working agreement as a team. <br />
+<b>Who Participates</b>:  
+Scrum Team<br /> 
 
 </td>
  </tr>
@@ -105,27 +106,32 @@ Scrum Alliance webinar: Making your User Stories Ready<br />
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
+Facilitator suggested guidelines for working effectively<br /> 
+Team generated guidelines for working effectively<br /> 
+List of behaviors that are ok and not okay on the team (generally keeping positive is helpful, but if there is a strong boundary it's okay to make it explicit)<br /> 
+<b>Considerations:</b><br /> 
+Do we want to establish core hours? If so, what would they be?<br />
+When is our daily standup? What happens if you can't make it?<br /> 
+Cellphones and meetings, what's respectful for the team?<br /> 
+What's our definition of done?<br /> 
+How will we make decisions? Majority-rules? Consensus?<br />
+What happens when we disagree? How will we resolve it?<br /> 
+How can we show each other respect?<br /> 
+What if we're feeling unheard? How can we get help?<br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+<b>Team working agreement creation</b><br /> 
+Creation method will depend on how familiar the team is with working agreements<br /> 
+If the team has no experience with creating a working agreement, you may need to generate general guidelines and have them choose the ones they'd like to enforce on the team (if they're really into it they may rewrite them to fit their context!)<br /> 
+If the team has some experience but is having a hard time coming up with a solid list, you may need to "prime the pump" by bringing in some suggested agreements (don't worry if they don't want to add them to the agreement, it's theirs not yours)<br /> 
+If the team has a lot of experience with creating a working agreement, try something new template or method, like the working agreement canvas. This may generate some new or specific agreements they haven't previously considered.<br /> 
+<b>Updates to working agreement</b><br />
+When a change happens on the team, whether you gained or lost teammates or the team learned something new – update the team agreement<br />
+It's meant to be a living document – refer to it frequently and update it as needed<br /> 
     </td>
     <td>
-<br />
-<br />
-<br />
-<br />
+Post them on a wall where everyone can see them<br />
+Hold teammates accountable for the behaviors they committed to do<br />
     </td>
  </tr>
  <tr>
@@ -133,24 +139,25 @@ Scrum Alliance webinar: Making your User Stories Ready<br />
  </tr>
  <tr>
     <td>
-<br />
-<br />
+Link Scrum Inc Working Agreement canvas<br />
+Large sheet of post-it paper<br />
+Markers<br />
+Post-it notes<br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
+Working agreements provide value to the team if they are referred to frequently and expected<br /> 
+The agreement needs to be public and visible to the team: put it on the wall, print it out on a card, link it on the dashboard, whatever will help your team keep it visible<br />
+The Scrum values are a great foundation to base your agreements on<br />
     </td>
     <td>
-<br />
+How to Guide<br />
     </td>
   </tr>
 </table>
 
-* [html_table_help](https://www.programiz.com/html/table)
+## Links
+
+* [How to Guide](http://www.payton-consulting.com/agile-team-working-agreements-guide/)
 
 
 
