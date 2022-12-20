@@ -110,7 +110,7 @@ Product Backlog (updated)
  <tr>
     <td>
 Jira<br />
-<a href="[url](https://www.agilealliance.org/glossary/invest/#q=~(infinite~false~filters~(postType~(~%27page~%27post~%27aa_book~%27aa_event_session~%27aa_experience_report~%27aa_glossary~%27aa_research_paper~%27aa_video)~tags~(~%27invest))~searchTerm~%27~sort~false~sortDirection~%27asc~page~1))">I.N.V.E.S.T Criteria</a>
+<a href="[url](https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)">I.N.V.E.S.T Criteria</a>
     </td>
     <td>
 <b>Rules:</b><br /> 
