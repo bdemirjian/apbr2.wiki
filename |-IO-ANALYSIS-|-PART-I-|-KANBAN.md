@@ -1,13 +1,16 @@
-# KANBAN
+# Getting Started with Kanban
+
+# Visualize the Workflow
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Visualize the Workflow</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
-
+<b>Purpose</b>:  
+Understand the current flow of work and translate discoveries to a kanban board<br />
+<b>Who Participates</b>:  
+Everyone who takes part in completing an increment of work<br /> 
 </td>
  </tr>
  <tr>
@@ -15,21 +18,15 @@
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
+Start with what you do now<br /> 
+You'll note the scale with vary, be patient and let your team document as much as they can.<br /> 
+Don't worry if there are duplicates, you'll take care of them in the next step.<br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+This is a great activity to do with your team using sticky notes.<br /> 
+<b>Step 1</b> Document all the distinct activities that must/should/can occur to take a work increment from start to finish<br /> 
+<b>Step 2</b> Group like work - Instruct your team to group work what is alike in nature. There may be some blurry boundaries, so do the best you can with what you know. You'll be able to refine it later.<br /> 
+<b>Step 3</b>Give these groups a name - Your team may come to a consensus right away, for instance the Code, Unit tests, Development group may easily be called Dev. If your team cannot agree or is split on what to call something, at the very least agree to call it a thing for the time being and move on to the next group. Assure them that you can refine a more appropriate name later on. <br /> 
     </td>
     <td>
 <br />
