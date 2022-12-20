@@ -59,6 +59,8 @@ Use a tool for distributed teams to visualize the work being discussed<br />
 Document actions in a central site for larger, distributed teams<br />
 "Walk the board", Ideally backwards<br />
     </td>
-
+    <td>
+  
+    </td>
   </tr>
 </table>
