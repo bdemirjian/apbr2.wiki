@@ -60,7 +60,7 @@ Document actions in a central site for larger, distributed teams<br />
 "Walk the board", Ideally backwards<br />
     </td>
     <td>
-  
+  Blank
     </td>
   </tr>
 </table>
