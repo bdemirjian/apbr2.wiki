@@ -63,6 +63,9 @@ Document actions in a central site for larger, distributed teams<br />
   </tr>
 </table>
 
+
+
+
 ## Backlog refinement
 intro if any.
 
@@ -78,9 +81,7 @@ intro if any.
 </td>
  </tr>
  <tr>
-    <th>Inputs</th>
-    <th>Activites</th>
-    <th>Outputs</th>
+    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
  </tr>
  <tr>
     <td>
@@ -104,9 +105,7 @@ Product Backlog (updated)
     </td>
  </tr>
  <tr>
-    <th>Tools & Templates</th>
-    <th>Success Tips</th>
-    <th>Learn More</th>
+    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
  </tr>
  <tr>
     <td>
