@@ -143,7 +143,7 @@ Review and adapt your product roadmap on a regular basis<br />
   </tr>
 </table>
 ## Links  
-* [product roadmap examples](https://www.scrum.org/resources/blog/tips-agile-product-roadmaps-product-roadmap-examples)
+* [product_roadmap_examples](https://www.scrum.org/resources/blog/tips-agile-product-roadmaps-product-roadmap-examples)
 
 
 
