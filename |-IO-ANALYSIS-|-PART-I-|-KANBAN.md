@@ -1,5 +1,26 @@
 # Getting Started with Kanban
 
+## When does adopting Kanban make sense?
+
+* When there is an unpredictable arrival rate of new work into the queue and/or when there is variable staffing
+* Ability to release anytime (within constraints)
+* Ability to change priorities on the fly and actually adapt to change quicker
+* No need for iteration time boxes
+* No longer need to decompose stories to tasks
+* No need for task estimates or tracking
+* Visualized flow enables faster planning and tracking
+
+## Challenges with Kanban
+Change in Mindset - Your team will need to think in terms of constraints and throughput  
+Standardization and Consistency - Adopting Kanban also means allowing teams to discover what works for them. If there are external parties (i.e. ineffective managers) who insist on standardization, this may be a pitfall in your Kanban adoption. Great managers mitigate this risk.  
+
+## Not a Silver Bullet
+* Not a replacement for good management and technical practices
+* Still very people, team and context dependent
+* Must augment Kanban with continuous improvement techniques such as Theory of Constraints
+
+
+
 # Visualize the Workflow
 <table style="width:100%">
   <tr>
