@@ -1,5 +1,5 @@
 # SCRUM CEREMONY IO ANALYSIS
-
+![overview](https://github.com/bdemirjian/apbr2/blob/main/images/image2019-11-5_5-50-19.png?raw=true)
 # Daily Scrum
 <table style="width:100%">
   <tr>
