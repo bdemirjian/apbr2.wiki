@@ -17,7 +17,7 @@ Product Owner is a scrum development role for a person who represents the busine
 * Working with cross functional collaborators (ux, marketing, sales)
 * Clearly articulating the objectives and key performance indicators of all initiatives or features to their team
 
-## Scrum Team Involvement
+### Scrum Team Involvement
 
 * Clearly expressing Product Backlog items
 * Ordering the items in the Product Backlog to best achieve goals and missions
