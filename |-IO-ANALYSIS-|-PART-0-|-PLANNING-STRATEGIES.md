@@ -56,7 +56,6 @@ This is an invaluable practice for any product, regardless of where the product 
   </tr>
 </table>
 
-* [html_table_help](https://www.programiz.com/html/table)
 
 
 
@@ -138,7 +137,7 @@ Create a rough estimate for each feature (#people + required skills) to determin
 Review and adapt your product roadmap on a regular basis<br />
     </td>
     <td>
-<br />
+see product roadmap examples<br />
     </td>
   </tr>
 </table>
