@@ -261,16 +261,19 @@ Velocity<br />
 Attendees include the Scrum Team and key stakeholders invited by the Product Owner<br /> 
 The Product Owner explains what Product Backlog items have been “Done” and what has not been “Done”<br /> 
 The Development Team discusses what went well during the Sprint, what problems it ran into, and how those problems were solved<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+The Development Team demonstrates the work that it has “Done” and answers questions about the Increment<br /> 
+The Product Owner expresses whether the Sprint Goal was met or not.  <br />
+The Product Owner discusses the Product Backlog as it stands. He or she projects likely target and delivery dates based on progress to date (if needed<br />
+The entire group collaborates on what to do next, so that the Sprint Review provides valuable input to subsequent Sprint Planning.<br />
+Review of how the marketplace or potential use of the product might have changed what is the most valuable thing to do next.<br />
+Review of the timeline, budget, potential capabilities, and marketplace for the next anticipated releases of functionality or capability of the product. <br />
+Product Owner updates the Release Plan either during or immediately after the Sprint Review<br />
     </td>
     <td>
-<br />
-<br />
-<br />
-<br />
+Sprint Goal Met?<br />
+Product Backlog (updated)<br />
+Release Plan (updated)<br />
+Velocity (updated)<br />
     </td>
  </tr>
  <tr>
@@ -278,22 +281,27 @@ The Development Team discusses what went well during the Sprint, what problems i
  </tr>
  <tr>
     <td>
-<br />
-<br />
+Jira<br />
+Definition of Done (DoD)<br />
     </td>
     <td>
 <b>Rules:</b><br /> 
-<br />
-<br />
+This is an informal meeting, not a status meeting, and the presentation of the Increment is intended to elicit feedback and foster collaboration<br />
+This is at most a two-hour meeting for two week Sprints<br />
+The Scrum Master ensures that the event takes place and that attendees understand its purpose<br />
+The Scrum Master teaches everyone involved to keep it within the timebox <br />
 <b>Tips:</b><br />
-<br />
-<br />
+A story that does not meet DoD can be carried over to next Sprint if Product Owner decides it is still needed<br />
     </td>
     <td>
-<br />
+ Creating Reality-Based Forecasts<br />
     </td>
   </tr>
 </table>
+
+### Links
+* [Creating Reality-Based Forecasts](https://vitalitychicago.com/blog/using-reality-based-forecasting-agile-project-management/)
+
 
 
 ## Sprint Retrospective
