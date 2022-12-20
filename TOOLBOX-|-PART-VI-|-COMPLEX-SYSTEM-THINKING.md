@@ -1,6 +1,6 @@
 # SCRUM CEREMONY IO ANALYSIS
 
-## Daily Scrum
+# Daily Scrum
 <table style="width:100%">
   <tr>
     <th colspan="3">Daily Scrum</th>
@@ -63,7 +63,7 @@ Document actions in a central site for larger, distributed teams<br />
 
 
 
-## Backlog refinement
+# Backlog refinement
 intro if any.
 
 <table style="width:100%">
@@ -139,7 +139,7 @@ Card, Conversation, Confirmation<br />
   </tr>
 </table>
 
-* Links: 
+## Links: 
 * [I.N.V.E.S.T Criteria](https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)
 * [Definition of Ready DoR](https://guide.quickscrum.com/scrum-guide/definition-of-ready/)
 * [Definition of Done DoD](https://guide.quickscrum.com/scrum-guide/definition-of-done/)
@@ -153,9 +153,7 @@ Card, Conversation, Confirmation<br />
 
 
 
-## Sprint Planning
-
-
+# Sprint Planning
 <table style="width:100%">
   <tr>
     <th colspan="3">Sprint Planning</th>
@@ -229,9 +227,8 @@ Cancelling a Sprint<br />
 </table>
 
 
-## Sprint Review
 
-
+# Sprint Review
 <table style="width:100%">
   <tr>
     <th colspan="3">Sprint Review</th>
@@ -299,14 +296,12 @@ A story that does not meet DoD can be carried over to next Sprint if Product Own
   </tr>
 </table>
 
-### Links
+## Links
 * [Creating Reality-Based Forecasts](https://vitalitychicago.com/blog/using-reality-based-forecasting-agile-project-management/)
 
 
 
-## Sprint Retrospective
-
-
+# Sprint Retrospective
 <table style="width:100%">
   <tr>
     <th colspan="3">Sprint Retrospective</th>
@@ -317,7 +312,6 @@ A story that does not meet DoD can be carried over to next Sprint if Product Own
 To discuss what went well, identify how we can improve, and identify what we will commit to improve in the next Sprint (or time interval)<br />
 <b>Who Participates</b>:  
 Whole Team<br /> 
-
 </td>
  </tr>
  <tr>
@@ -369,7 +363,7 @@ Project Retrospectives: A Handbook for Team Reviews<br />
   </tr>
 </table>
 
-### Links
+## Links
 * [one-easy-way-to-improve-your-next-retrospective](https://vitalitychicago.com/blog/one-easy-way-to-improve-your-next-retrospective/)
 * [narrowing-list-with-n3](https://blog.gembaacademy.com/2007/04/25/narrowing-list-with-n3/)
 * [fun retros](https://www.funretrospectives.com/)
