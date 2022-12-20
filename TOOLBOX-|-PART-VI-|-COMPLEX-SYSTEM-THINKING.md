@@ -3,10 +3,10 @@
 ## html table success
 [lession](https://www.programiz.com/html/table)
 The Scrum ceremonies...
-Daily Scrum
+## Daily Scrum
 <table style="width:100%">
   <tr>
-    <th colspan="3">## Daily Scrum</th>
+    <th colspan="3">Daily Scrum</th>
  </tr>
  <tr>
 <td colspan="3">
@@ -67,10 +67,12 @@ Document actions in a central site for larger, distributed teams<br />
   </tr>
 </table>
 
-Backlog refinement
+## Backlog refinement
+intro if any.
+
 <table style="width:100%">
   <tr>
-    <th colspan="3">## Backlog Refinement</th>
+    <th colspan="3">Backlog Refinement</th>
  </tr>
  <tr>
 <td colspan="3">
