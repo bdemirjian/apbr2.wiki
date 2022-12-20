@@ -155,8 +155,10 @@ see product roadmap examples<br />
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  
+To develop an intermediate plan for the next 3-12 sprints, foster collaboration, and identify key dependencies or milestones.   <br />
+<b>Who Participates</b>:  
+Whole Team<br /> 
 
 </td>
  </tr>
@@ -165,27 +167,46 @@ see product roadmap examples<br />
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
+Product Roadmap<br /> 
+Product Backlog<br /> 
+Product Vision<br /> 
+Architecture Diagrams<br /> 
+Test Strategy<br /> 
+Mockups, Prototypes, Maps<br /> 
+Velocity<br /> 
+Conditions of Satisfaction<br /> 
     </td>
     <td>
 <b>Topic 1</b><br /> 
 <br /> 
 <br /> 
 <br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+<b>Pre Workshop</b><br /> 
+Develop agenda for workshop, invitations, meeting rooms, etc.<br />
+<b>Prepare artifacts to be leveraged during the workshop</b><br />
+Product Vision<br /> 
+Product Roadmap<br /> 
+Architecture Vision & Development Practices<br /> 
+Customer or User Experience Designs, mockups<br />
+Prioritized list of features and outcomes<br />
+Business Context<br />
+Key Themes For Release<br />
+<b>Release Planning Workshop</b><br />
+Set the stage.   Update team(s) with any information that is pertinent to next release<br />
+Map out a high level timeline for next 3-12 sprints<br />
+Identify key milestones or events<br />
+Discuss, prioritize, size, split and map features to high level timeline<br />
+Add enabler work to the high level timeline (CI/CD pipeline, equipment, tools, infrastructure, environments, etc.)<br />
+Identify dependencies<br />
+R.O.A.M. the risks<br />
+Confidence Vote (fist of five)<br />
+<b>Post Workshop</b><br />
+Update Backlog with results<br />
+Update the Release Plan after every Sprint<br />
     </td>
     <td>
-<br />
-<br />
-<br />
-<br />
+Release Plan<br />
+Product Backlog (updated)<br />
     </td>
  </tr>
  <tr>
@@ -193,21 +214,37 @@ see product roadmap examples<br />
  </tr>
  <tr>
     <td>
-<br />
-<br />
+Jira<br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
+Have the Development Team select and pull features and enablers from the backlog and plot them across time.   They will have a general understanding of their capacity and technical dependencies.   Then have the development team explain to the Product Owner the logic behind the plan (the whys).   Make any adjustments.<br /> 
+Do as little planning as is necessary<br />
+Start release planning when you realize you need it, even if it’s near the end of the release effort<br />
+Plan using stickies on the walls. If you must transcribe them into an online tool, do that later, after the meeting.<br />
+Don’t forget that each scrum team only commits to results for the next sprint. Everything else is merely an attempt to understand what could or should happen.<br />
+Release planning is not about committing to a list of features to be released on a certain date.<br />
+Include internal suppliers (other product team leads, IT, etc.), vendors and other third parties who are relevant and involved in your release planning meeting<br />
+Revisit the release plan after each sprint and update it<br />
+Don’t give in to the urge to publish a release plan as a separate document<br />
+There’s no prescribed time box for release planning because it will vary with the size of the team and the expected length of the release effort<br />
+Ensure your Release Plans include not only Epics/Stories, but technology enablers and tech debt items<br />
+Keep it simple! Resist the temptation to add too many details to your release plan<br />
+Actively collaborate with stakeholders to ensure buy-in<br />
+Have the courage to say no, to prevent an overload of epics/stories<br />
+Focus on dependencies<br />
+Tackle the complex or high risk stories in early sprints<br />
+Do not plan any stories for the last sprint or two<br />
     </td>
     <td>
-<br />
+Planning a release in scrum<br />
+Release Planning<br />
+SAFe PI Planning<br />
     </td>
   </tr>
 </table>
 
-* [html_table_help](https://www.programiz.com/html/table)
+## Links  
+
+* [Planning a release in scrum](https://innolution.com/essential-scrum/table-of-contents/chapter-18-release-planning-longer-term-planning)
+* [Release Planning](https://guide.quickscrum.com/scrum-guide/release-planning/)
+* [SAFe PI Planning](https://www.scaledagileframework.com/pi-planning/)
