@@ -64,8 +64,6 @@ Document actions in a central site for larger, distributed teams<br />
 
 
 # Backlog Refinement
-intro if any.
-
 <table style="width:100%">
   <tr>
     <th colspan="3">Backlog Refinement</th>
@@ -370,68 +368,3 @@ Project Retrospectives: A Handbook for Team Reviews<br />
 * [scrum-values-exercise-retro](https://www.scrum.org/forum/scrum-forum/7236/scrum-values-exercise-retro)
 * [what-is-a-sprint-retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective)
 * [Project Retrospectives: A Handbook for Team Reviews](https://www.amazon.com/Project-Retrospectives-Handbook-Reviews-Dorset-ebook/dp/B00DY3KQJU/ref=sr_1_1?keywords=project+norm+kerth&qid=1571862907&s=books&sr=1-1)
-
-
-# Blank
-<table style="width:100%">
-  <tr>
-    <th colspan="3">MTG</th>
- </tr>
- <tr>
-<td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
-
-</td>
- </tr>
- <tr>
-    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
- </tr>
- <tr>
-    <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-    </td>
-    <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
-    </td>
-    <td>
-<br />
-<br />
-<br />
-<br />
-    </td>
- </tr>
- <tr>
-    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
- </tr>
- <tr>
-    <td>
-<br />
-<br />
-    </td>
-    <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
-    </td>
-    <td>
-<br />
-    </td>
-  </tr>
-</table>
-
-* [html_table_help](https://www.programiz.com/html/table)
