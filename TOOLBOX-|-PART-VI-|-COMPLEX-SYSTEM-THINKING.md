@@ -145,9 +145,9 @@ Card, Conversation, Confirmation<br />
 * Links: 
 * [I.N.V.E.S.T Criteria](https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)
 * [Definition of Ready DoR](https://guide.quickscrum.com/scrum-guide/definition-of-ready/)
-* [Definition of Done DoD](
-* [Estimate a Story](
-* [What's in a story?](
-* [Card, Conversation, Confirmation](
+* [Definition of Done DoD](https://guide.quickscrum.com/scrum-guide/definition-of-done/)
+* [Estimate a Story](https://www.leandog.com/blog/how-to-estimate-agile-stories-relative-sizing)
+* [What's in a story?](https://dannorth.net/whats-in-a-story/)
+* [Card, Conversation, Confirmation](https://ronjeffries.com/xprog/articles/expcardconversationconfirmation/)
 
 ## Next Mgt
