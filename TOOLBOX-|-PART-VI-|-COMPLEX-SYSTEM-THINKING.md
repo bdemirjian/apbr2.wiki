@@ -234,7 +234,7 @@ Cancelling a Sprint<br />
 
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Sprint Review</th>
  </tr>
  <tr>
 <td colspan="3">
@@ -309,12 +309,14 @@ A story that does not meet DoD can be carried over to next Sprint if Product Own
 
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Sprint Retrospective</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  
+To discuss what went well, identify how we can improve, and identify what we will commit to improve in the next Sprint (or time interval)<br />
+<b>Who Participates</b>:  
+Whole Team<br /> 
 
 </td>
  </tr>
@@ -323,27 +325,26 @@ A story that does not meet DoD can be carried over to next Sprint if Product Own
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
+Action items from previous Sprint<br /> 
+Sprint Review Results<br /> 
+Dashboard Metrics<br /> 
     </td>
     <td>
 <b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+Set the Stage, use Retrospective Prime Directive<br /> 
+Review status of actions identified in previous sprint<br /> 
+Did they get completed?  What is left to do?   Is it still necessary to continue to work on it?<br /> 
+Review past Sprint results, dashboard and metrics.<br /> 
+Brainstorm: <br />
+What went well?<br />
+What have we learned?<br />
+How can we improve?<br />
+What still puzzles us?<br />
+Decide on the top actions to improve next<br />
+Solicit volunteers to "own" each action item.<br /> 
     </td>
     <td>
-<br />
-<br />
-<br />
-<br />
+Action items with owners identified<br />
     </td>
  </tr>
  <tr>
@@ -351,23 +352,30 @@ A story that does not meet DoD can be carried over to next Sprint if Product Own
  </tr>
  <tr>
     <td>
-<br />
-<br />
+Jira<br />
+Wiki<br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
+To quickly generate consensus from the team on action items to take, do an N/3 prioritization.<br />
+Create stories for top improvement ideas for next Sprint and rank order them to the top ahead of all other work<br />
+Occasionally change the format and/or location of the retrospective to keep things fresh and interesting.  Try some of these fun retrospectives<br />
+Consider conducting a Scrum Values Exercise periodically.<br /> 
     </td>
     <td>
-<br />
+what-is-a-sprint-retrospective<br />
+Agile Retrospectives: Making Good Teams Great<br />
+Project Retrospectives: A Handbook for Team Reviews<br />
     </td>
   </tr>
 </table>
 
+### Links
+*[one-easy-way-to-improve-your-next-retrospective](https://vitalitychicago.com/blog/one-easy-way-to-improve-your-next-retrospective/)
+*[narrowing-list-with-n3](https://blog.gembaacademy.com/2007/04/25/narrowing-list-with-n3/)
+*[fun retros](https://www.funretrospectives.com/)
+*[scrum-values-exercise-retro](https://www.scrum.org/forum/scrum-forum/7236/scrum-values-exercise-retro)
+*[what-is-a-sprint-retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective)
+* [Project Retrospectives: A Handbook for Team Reviews](https://www.amazon.com/Project-Retrospectives-Handbook-Reviews-Dorset-ebook/dp/B00DY3KQJU/ref=sr_1_1?keywords=project+norm+kerth&qid=1571862907&s=books&sr=1-1)
 
 
 # Blank
