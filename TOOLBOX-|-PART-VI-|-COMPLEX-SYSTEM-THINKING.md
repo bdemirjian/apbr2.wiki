@@ -20,9 +20,7 @@ Hold each other accountable for achieving daily commitments<br />
 </td>
  </tr>
  <tr>
-    <th>Inputs</th>
-    <th>Activites</th>
-    <th>Outputs</th>
+    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
  </tr>
  <tr>
     <td>
@@ -40,9 +38,7 @@ Impediments or Actions that need to be addressed
     </td>
  </tr>
  <tr>
-    <th>Tools & Templates</th>
-    <th>Success Tips</th>
-    <th>Learn More</th>
+    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
  </tr>
  <tr>
     <td>
