@@ -150,4 +150,83 @@ Card, Conversation, Confirmation<br />
 * [What's in a story?](https://dannorth.net/whats-in-a-story/)
 * [Card, Conversation, Confirmation](https://ronjeffries.com/xprog/articles/expcardconversationconfirmation/)
 
-## Next Mgt
+
+
+
+
+
+
+## Sprint Planning
+
+
+<table style="width:100%">
+  <tr>
+    <th colspan="3">Sprint Planning</th>
+ </tr>
+ <tr>
+<td colspan="3">
+<b>Purpose</b>:  To determine what can be delivered in the next increment and plan how the work to achieve the increment will be achieved.<br />
+<b>Who Participates</b>:  Scrum Team (Product Owner, Development Team and Scrum Master), Subject Matter Experts (SMEs) <br /> 
+
+</td>
+ </tr>
+ <tr>
+    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
+ </tr>
+ <tr>
+    <td>
+Release Plan<br /> 
+Product Backlog<br /> 
+Product Increment (last Sprint)<br /> 
+Projected Capacity for next Sprint<br /> 
+Velocity<br /> 
+    </td>
+    <td>
+<b>Topic 1</b><br /> 
+The Development Team works to forecast the functionality that will be developed during the Sprint. <br />
+The Product Owner discusses the objective that the Sprint should achieve and the Product Backlog items that, if completed in the Sprint, would achieve the Sprint Goal<br /> 
+Notifies team what backlog items will be discussed in the next backlog refinement session<br /> 
+The entire Scrum Team collaborates on understanding the work of the Sprint<br /> 
+The Scrum Team crafts the Sprint Goal<br /> 
+<b>Topic 2</b><br /> 
+The Development Team decides how it will build this functionality into a “Done” product increment during the Sprint.  The Product Backlog items selected for this Sprint plus the plan for delivering them is called the Sprint Backlog. <br />
+The Development Team usually starts by designing the system and the work needed to convert the Product Backlog into a working product Increment (create the Sprint Backlog)<br />
+Work planned for the first days of the Sprint by the Development Team is decomposed by the end of this meeting, often to units of one day or less.<br />
+The Development Team self-organizes to undertake the work in the Sprint Backlog, both during Sprint Planning and as needed throughout the Sprint. <br />
+The Development Team may also invite other people to attend to provide technical or domain advice. <br /> 
+By the end of the Sprint Planning, the Development Team should be able to explain to the Product Owner and Scrum Master how it intends to work as a self-organizing team to accomplish the Sprint Goal and create the anticipated Increment. <br /> 
+    </td>
+    <td>
+Sprint Goal<br />
+Product Backlog (updated)<br />
+Release Plan (updated)<br />
+Sprint Backlog<br />
+    </td>
+ </tr>
+ <tr>
+    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
+ </tr>
+ <tr>
+    <td>
+Jira<br />
+Definition of Done DoD<br />
+    </td>
+    <td>
+<b>Rules:</b><br /> 
+Topic 1 - The number of items selected from the Product Backlog for the Sprint is solely up to the Development Team. <br />
+Topic 2 - The Product Owner can help to clarify the selected Product Backlog items and make trade-offs. If the Development Team determines it has too much or too little work, it may renegotiate the selected Product Backlog items with the Product Owner. <br />
+<b>Tips:</b><br />
+Sprint Planning is time-boxed to a maximum of four hours for a two-week Sprint<br />
+The Scrum Master ensures that the event takes place and that attendants understand its purpose<br />
+The Scrum Master teaches the Scrum Team to keep it within the time-box<br />
+Remind team of overall vision, mission, goal or release plan.  Discuss any new information that may impact the plan<br />
+Confirm team capacity for next Sprint (Holidays, time off, training or other events)<br />
+Review the definition of DONE and make any appropriate updates based on technology, skill, or team member changes since the last sprint.<br />
+Confirm any assumptions or dependencies discovered during planning and record<br />
+Team and Product Owner agree upon the best plan they can make given what they know right now<br />
+    </td>
+    <td>
+Cancelling a Sprint<br />
+    </td>
+  </tr>
+</table>
