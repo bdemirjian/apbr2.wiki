@@ -1,12 +1,14 @@
 # Definition of Ready
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Definition of Ready</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  
+A team-generated set of guidelines for PBIs to be considered or accepted into the sprint backlog<br />
+<b>Who Participates</b>:  
+Whole Team<br /> 
 
 </td>
  </tr>
@@ -15,27 +17,30 @@
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
+Product Backlog Items<br /> 
+Relevant retro action items<br /> 
+Refinement<br /> 
+User stories<br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+Refinement<br /> 
+Newly formed teams may use the first refinement session to outline what information would be useful to be able to work on an increment<br /> 
+Write their ideas down and make it visible<br /> 
+For subsequent refinements, the team uses their Definition of Ready guideline to assess the content of the ticket <br /> 
+Add or modify the team definition of ready as needed<br /> 
+<b>Retrospective</b><br />
+Teams may take some time in their retro when it's timely, to assess their definition of ready by asking questions like:<br />
+Is it working for us?<br /> 
+How did the guideline help our team?<br />
+Did the guideline harm or hinder the sprint?<br />
+Were we still able to practice concurrent engineering?<br />
+Is the content in our sprint backlog items "just enough"?<br />
+Evaluate recently completed stories by asking, is this statement true? "I had just enough information to begin the work and anymore would have been wasteful."<br />
+Adjust your Definition of Ready accordingly<br />
     </td>
     <td>
-<br />
-<br />
-<br />
-<br />
+A visible and regularly used Definition of Ready<br />
+Product Backlog Items (updated)<br />
     </td>
  </tr>
  <tr>
@@ -43,14 +48,14 @@
  </tr>
  <tr>
     <td>
-<br />
+Jira<br />
 <br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
+Avoid using the Definition of Ready as a stage-gate. Keep in mind it's a guideline that can be useful for teams to seek clarification on a particular increment. It's up to the team's discretion if a certain guideline is not needful to have prior to pulling it into a sprint. If they were wrong, then use that as a learning opportunity for the team to carefully consider the Definition of Ready next time.  <br /> 
+It may be useful to add an automation to your JIRA project that will pre-fill your JIRA tickets on creation with your team's definition of Ready<br />
+<b>Common Definition of Ready guidelines*:</b><br />
+User story or description of business value<br />
 <br />
 <br />
     </td>
