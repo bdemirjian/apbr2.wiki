@@ -115,13 +115,14 @@ Build rapport with your development team in order to understand and manager risk
 # Sprint Board
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Sprint Board</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
-
+<b>Purpose</b>:  
+The sprint board (or task board or scrum board) is where the team displays the status of their work and is updated frequently. It serves as a snapshot view of where the work is progressing and where there may be impediments. <br />
+<b>Who Participates</b>:  
+The Development team are the only ones allowed to move tasks and work is pulled in based on availability and skill<br /> 
 </td>
  </tr>
  <tr>
@@ -129,27 +130,17 @@ Build rapport with your development team in order to understand and manager risk
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
+Sprint Backlog<br /> 
+Sprint Goal<br /> 
+Development flow states<br /> 
     </td>
     <td>
 <b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+The daily scrum event is a perfect place to gathering around the sprint board to plan for the day's work and for the team to make commitments to each other<br /> 
+Anytime work is pulled in a particular state, the Scrum board is updated to reflect the current state<br /> 
     </td>
     <td>
-<br />
-<br />
-<br />
-<br />
+List of potentially shippable product increments<br /> 
     </td>
  </tr>
  <tr>
@@ -157,16 +148,13 @@ Build rapport with your development team in order to understand and manager risk
  </tr>
  <tr>
     <td>
-<br />
-<br />
+JIRA or similar project management systems have templates for your board<br />
+Stickies, painters' tape, sharpies<br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
+Pull system rather than push system<br />
+Differentiate between development flow and work tasks<br />
+Encourage internal stakeholders to view the Scrum board for any questions on sprint progress. Use it as a shield for the team from frequent status interruptions by management or others<br />
     </td>
     <td>
 <br />
@@ -174,19 +162,20 @@ Build rapport with your development team in order to understand and manager risk
   </tr>
 </table>
 
-* [html_table_help](https://www.programiz.com/html/table)
 
 
 
 # Impediments List
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Impediments List</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>: 
+ Impediments are a forms of waste and disrupt or hinder the development flow, the impediments list allows you to track the progress towards resolution<br />
+<b>Who Participates</b>: 
+Development team but Scrum Master responsible to raise the impediment to an appropriate level and drive for resolution<br /> 
 
 </td>
  </tr>
@@ -195,27 +184,20 @@ Build rapport with your development team in order to understand and manager risk
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
+Impediments raised in the daily scrum noted <br /> 
+<b>Handy information to gather</b>:<br /> 
+What is the impediment/blocker?<br /> 
+How does it impact the work?<br /> 
+How does it affect the roadmap if not resolved?<br /> 
+Who/what people/systems are affected?<br /> 
+Who is the best person to raise the impediment to for resolution?<br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+Impediment list for the day created <br /> 
+List reviewed with person with power to resolve<br /> 
     </td>
     <td>
-<br />
-<br />
-<br />
-<br />
+Resolutions sought for impediments<br />
     </td>
  </tr>
  <tr>
@@ -223,21 +205,23 @@ Build rapport with your development team in order to understand and manager risk
  </tr>
  <tr>
     <td>
-<br />
-<br />
+Pen & Paper<br />
+JIRA or similar project management system<br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
+List impediments on a visible board to that everyone is aware that the impediment is slowing down or blocking a development team<br /> 
+A Scrum of Scrum board provides visibility of impediments not able to be resolved by the development team.<br />
+Impediments are triaged in the Scrum of Scrums at the Pod-level and evaluated if it's necessary to escalate the impediment to the Executive Action Team (E.A.T) sync, attended by local leadership.<br />
+If the impediment is particularly severe, then it may be escalated to the Burlington(HQ) Executive Action Team (B.E.A.T) sync attended by the Senior Leadership Team (SLT).<br />
+If executed well, impediments raised in the morning by the development team are resolved (or at least raised to the appropriate visibility) 2 hours later.<br />
     </td>
     <td>
-<br />
+7 wastes of software development<br />
+Pod structure and how it can be used to leverage management to resolve impediments<br />
     </td>
   </tr>
 </table>
 
-* [html_table_help](https://www.programiz.com/html/table)
+## Links
+
+* [infoq on Impediments](https://www.infoq.com/articles/poppendieck-implementing-lean/)
