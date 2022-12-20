@@ -38,7 +38,6 @@ Sample output of what you may see, see below<br />
  <tr>
     <td>
 Getkanban game simulation is a great simulation that teams can play to familiarize themselves with Kanban principles and techniques<br />
-Make the Workflow Rules Explicit<br />
     </td>
     <td>
 If there are some blurry lines, work with your team to create a delineation between what's your team's responsibility and what's another team's responsibility.<br /> 
@@ -54,7 +53,57 @@ Consider upstream and downstream team's and departments and begin to align expec
 
 
 
-# SCRUM
+# Make the Workflow Rules Explicit
+<table style="width:100%">
+  <tr>
+    <th colspan="3">Make the Workflow Rules Explicit</th>
+ </tr>
+ <tr>
+<td colspan="3">
+<b>Purpose</b>:  
+Understand the work states the team considers necessary to call a task complete<br />
+<b>Who Participates</b>:  
+Everyone who takes part in completing an increment of work<br /> 
+
+</td>
+ </tr>
+ <tr>
+    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
+ </tr>
+ <tr>
+    <td>
+Use the grouping of work created in the previous step and create exit criteria for a work state prior to moving on to the next work state. <br /> 
+A simple question to get a discussion rolling is, "When can a work item move to the next state?"<br /> 
+    </td>
+    <td>
+Create a “Team Rules” section on the board><br /> 
+Use this section to outline common tasks performed for each work state<br /> 
+Identify exit criteria for each work state until you reach DONE<br /> 
+    </td>
+    <td>
+Work states<br />
+Team Rules<br />
+    </td>
+ </tr>
+ <tr>
+    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
+ </tr>
+ <tr>
+    <td>
+<br />
+    </td>
+    <td>
+Don't let it get stale! Add/modify/delete Team Rules section as you evolve your flow<br />
+"A lot of times – implicit or explicit policies or rules are often the biggest constraint to flow (productivity) for knowledge work.   These are the hardest to break – but also provide this biggest boost to productivity." – Ron Holliday<br />
+    </td>
+    <td>
+<br />
+    </td>
+  </tr>
+</table>
+
+
+#Establish Cadence
 <table style="width:100%">
   <tr>
     <th colspan="3">MTG</th>
@@ -117,3 +166,70 @@ Consider upstream and downstream team's and departments and begin to align expec
 </table>
 
 * [html_table_help](https://www.programiz.com/html/table)
+
+
+# Use Kanban
+<table style="width:100%">
+  <tr>
+    <th colspan="3">MTG</th>
+ </tr>
+ <tr>
+<td colspan="3">
+<b>Purpose</b>:  <br />
+<b>Who Participates</b>:  <br /> 
+
+</td>
+ </tr>
+ <tr>
+    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
+ </tr>
+ <tr>
+    <td>
+<br /> 
+<br /> 
+<br /> 
+<br /> 
+<br /> 
+    </td>
+    <td>
+<b>Topic 1</b><br /> 
+<br /> 
+<br /> 
+<br /> 
+<b>Topic 2</b><br /> 
+<br />
+<br />
+<br /> 
+    </td>
+    <td>
+<br />
+<br />
+<br />
+<br />
+    </td>
+ </tr>
+ <tr>
+    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
+ </tr>
+ <tr>
+    <td>
+<br />
+<br />
+    </td>
+    <td>
+<b>Rules:</b><br /> 
+<br />
+<br />
+<b>Tips:</b><br />
+<br />
+<br />
+    </td>
+    <td>
+<br />
+    </td>
+  </tr>
+</table>
+
+## Links  
+* [html_table_help](https://www.programiz.com/html/table)
+
