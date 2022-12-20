@@ -229,7 +229,74 @@ Cancelling a Sprint<br />
 </table>
 
 
-## Sprint Planning
+## Sprint Review
+
+
+<table style="width:100%">
+  <tr>
+    <th colspan="3">MTG</th>
+ </tr>
+ <tr>
+<td colspan="3">
+<b>Purpose</b>:  
+To inspect the Increment and adapt the Product Backlog if needed. During the Sprint Review, the Scrum Team and stakeholders collaborate about what was done in the Sprint. Based on that and any changes to the Product Backlog during the Sprint, attendees collaborate on the next things that could be done to optimize value. <br />
+<b>Who Participates</b>:  
+Scrum Team (Product Owner, Development Team and Scrum Master), Stakeholders, Subject Matter Experts (SMEs)<br /> 
+
+</td>
+ </tr>
+ <tr>
+    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
+ </tr>
+ <tr>
+    <td>
+Product Increment<br /> 
+Sprint Goal<br /> 
+Product Backlog<br /> 
+Release Plan<br /> 
+Velocity<br /> 
+    </td>
+    <td>
+<b>The Sprint Review includes the following elements: </b><br /> 
+Attendees include the Scrum Team and key stakeholders invited by the Product Owner<br /> 
+The Product Owner explains what Product Backlog items have been “Done” and what has not been “Done”<br /> 
+The Development Team discusses what went well during the Sprint, what problems it ran into, and how those problems were solved<br /> 
+<b>Topic 2</b><br /> 
+<br />
+<br />
+<br /> 
+    </td>
+    <td>
+<br />
+<br />
+<br />
+<br />
+    </td>
+ </tr>
+ <tr>
+    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
+ </tr>
+ <tr>
+    <td>
+<br />
+<br />
+    </td>
+    <td>
+<b>Rules:</b><br /> 
+<br />
+<br />
+<b>Tips:</b><br />
+<br />
+<br />
+    </td>
+    <td>
+<br />
+    </td>
+  </tr>
+</table>
+
+
+## Sprint Retrospective
 
 
 <table style="width:100%">
@@ -288,11 +355,73 @@ Cancelling a Sprint<br />
 <br />
     </td>
     <td>
-Cancelling a Sprint<br />
+<br />
     </td>
   </tr>
 </table>
 
 
 
-* [lession](https://www.programiz.com/html/table)
+# Blank
+<table style="width:100%">
+  <tr>
+    <th colspan="3">MTG</th>
+ </tr>
+ <tr>
+<td colspan="3">
+<b>Purpose</b>:  <br />
+<b>Who Participates</b>:  <br /> 
+
+</td>
+ </tr>
+ <tr>
+    <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
+ </tr>
+ <tr>
+    <td>
+<br /> 
+<br /> 
+<br /> 
+<br /> 
+<br /> 
+    </td>
+    <td>
+<b>Topic 1</b><br /> 
+<br /> 
+<br /> 
+<br /> 
+<b>Topic 2</b><br /> 
+<br />
+<br />
+<br /> 
+    </td>
+    <td>
+<br />
+<br />
+<br />
+<br />
+    </td>
+ </tr>
+ <tr>
+    <th>Tools & Templates</th>    <th>Success Tips</th>    <th>Learn More</th>
+ </tr>
+ <tr>
+    <td>
+<br />
+<br />
+    </td>
+    <td>
+<b>Rules:</b><br /> 
+<br />
+<br />
+<b>Tips:</b><br />
+<br />
+<br />
+    </td>
+    <td>
+<br />
+    </td>
+  </tr>
+</table>
+
+* [html_table_help](https://www.programiz.com/html/table)
