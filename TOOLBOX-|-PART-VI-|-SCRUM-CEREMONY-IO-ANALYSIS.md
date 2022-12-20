@@ -1,4 +1,4 @@
-# SCRUM CEREMONY IO ANALYSIS
+# Over View
 ![overview](https://github.com/bdemirjian/apbr2/blob/main/images/image2019-11-5_5-50-19.png?raw=true)
 # Daily Scrum
 <table style="width:100%">
@@ -63,7 +63,7 @@ Document actions in a central site for larger, distributed teams<br />
 
 
 
-# Backlog refinement
+# Backlog Refinement
 intro if any.
 
 <table style="width:100%">
