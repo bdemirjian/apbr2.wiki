@@ -1,5 +1,7 @@
 # Getting Started with Kanban
 
+![overview](https://raw.githubusercontent.com/bdemirjian/apbr2/ad0a590b433be01f4f37a73c8823fdab5fa01b3c/images/Kanban%20Overview.svg)
+
 ## When does adopting Kanban make sense?
 
 * When there is an unpredictable arrival rate of new work into the queue and/or when there is variable staffing
