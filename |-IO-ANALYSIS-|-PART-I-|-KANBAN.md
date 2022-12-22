@@ -1,6 +1,6 @@
 # Getting Started with Kanban
 
-![overview](https://raw.githubusercontent.com/bdemirjian/apbr2/ad0a590b433be01f4f37a73c8823fdab5fa01b3c/images/Kanban%20Overview.svg)
+![overview](https://www.proscrumtraining.com/wp-content/uploads/2017/10/AdobeStock_62717506.jpeg)
 
 ## When does adopting Kanban make sense?
 
