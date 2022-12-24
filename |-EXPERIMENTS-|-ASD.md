@@ -14,9 +14,9 @@ Consider it a reverse-lookup on how far out in time teams are effectively planni
 Influences how far in time we can effectively plan.
 
 
-** Leadership | Incentive Programs
+## Leadership | Incentive Programs
 
-In some cases leadership goals are orthongonal to long-term planning. If not notorious miscommunication should be expected.
+In some cases leadership goals are orthogonal to long-term planning. If not notorious miscommunication should be expected.
 
 
 ### Links
