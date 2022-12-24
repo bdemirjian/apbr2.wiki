@@ -8,7 +8,7 @@
 ## Stratified Systems Theory
 Consider it a reverse-lookup on how far out in time teams are effectively planning and respecting said plans. The limits of this thinking are:
   
-### Organization | Goals and Mission Volatility
+### Organization | Mission and Goal Volatility
 
 
 Influences how far in time we can effectively plan.
@@ -16,7 +16,7 @@ Influences how far in time we can effectively plan.
 
 ### Leadership | Incentive Programs
 
-In some cases leadership goals are orthogonal to long-term planning. If not notorious miscommunication should be expected.
+As long as leadership incentives are aligned with the Goals, we positioned for success.
 
 
 ### Links
