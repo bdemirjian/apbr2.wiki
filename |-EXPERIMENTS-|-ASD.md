@@ -6,7 +6,11 @@
 
 
 ## Stratified Systems Theory
-As a reverse-lookup on understanding of teams how far they are willing to plan in time and respect said plans.
+Consider it a reverse-lookup on how far out in time teams are effectively planning and respecting said plans. The limits of this thinking are:
+  
+* Organization | Goals and Mission Volatility</ br>
+Influences what 
+
 
 ### Links
 * [Stratified Systems Theory](https://ptesconsulting.com/the-stratified-systems-theory/)
