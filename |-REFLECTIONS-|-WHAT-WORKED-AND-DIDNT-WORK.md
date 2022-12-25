@@ -25,6 +25,8 @@ Feed-back is simply by adding a tally mark to that meme you have witnessed in th
 
 ## FINDINGS
 ### Data Collection Methods
+Data is crowd-sourced from volunteer participants. 
+They used the dry erase marker to add tally marks near the meme they recognize.
 Weekly recording and clearing of votes to avoid bias.
 
 ## OUTCOMES
