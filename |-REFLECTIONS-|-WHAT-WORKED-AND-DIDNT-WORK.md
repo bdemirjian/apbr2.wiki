@@ -9,11 +9,18 @@ The Westrum Topology as described in the book [Accelerate](https://www.amazon.co
 ## APPLICATION
 In cataloging observations and making inquiries into failure modes, various trends reveal themselves. 
 I choose to take the risk of making memes of these trends.
-To secure feed-back I mount these on the main route to the restroom.
+To secure feed-back I mounted these on the main route to the restrooms, that the R&D teams would take.
+NOT the route executive row took to the restrooms.
 Feed-back is simply by adding a tally mark to that meme you have witnessed in the last week.
 ### Westrum Topology Panels
+#### Pathological
+* Pathological (power-oriented) organizations are characterized by large amounts of fear and threat. People often hoard information or withhold it for political reasons, or distort it to make themselves look better.
+* Pathological panel image
 
+* Bureaucratic (rule-oriented) organizations protect departments. Those in the department want to maintain their “turf,” insist on their own rules, and generally do things by the book—their book.
+* Bureaucratic panel image
  
+* Generative (performance-oriented) organizations focus on the mission. How do we accomplish our goal? Everything is subordinated to good performance, to doing what we are supposed to do.
 
 
 # SCALING
