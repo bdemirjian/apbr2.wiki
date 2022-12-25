@@ -1,9 +1,19 @@
 # !!!Caution!!! | This Page is under heavy construction!!
 # CULTURAL
-## APPLICATION
-### Context
+
+## CONTEXT
+It is November 2019 I have just joined Endurance International Group, a 4.5k person hosting holding company.
 Using my new "employee" status, I decided to experiment some of the ideas I had recently learned about organizational cultures. 
-The Westrum Topology as described in the book [Accelerate](https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339/ref=sr_1_1?crid=30HJTFWESSQNH&keywords=accelerate+book&qid=1671980621&sprefix=accelerate+book%2Caps%2C180&sr=8-1), 
+The Westrum Topology as described in the book [Accelerate](https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339/ref=sr_1_1?crid=30HJTFWESSQNH&keywords=accelerate+book&qid=1671980621&sprefix=accelerate+book%2Caps%2C180&sr=8-1), is palatable to my leadership in the right place and in the right way.
+
+## APPLICATION
+In cataloging observations and making inquiries into failure modes, various trends reveal themselves. 
+I choose to take the risk of making memes of these trends.
+To secure feed-back I mount these on the main route to the restroom.
+Feed-back is simply by adding a tally mark to that meme you have witnessed in the last week.
+### Westrum Topology Panels
+
+ 
 
 
 # SCALING
