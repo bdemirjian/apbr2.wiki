@@ -20,7 +20,7 @@ Feed-back is simply by adding a tally mark to that meme you have witnessed in th
 * Bureaucratic (rule-oriented) organizations protect departments. Those in the department want to maintain their “turf,” insist on their own rules, and generally do things by the book—their book.
 ![bureaucratic](https://github.com/bdemirjian/apbr2/blob/main/images/westrum_bureaucratic.jpg?raw=true)
  
-* Generative (performance-oriented) organizations focus on the mission. How do we accomplish our goal? Everything is subordinated to good performance, to doing what we are supposed to do.
+* Generative (performance-oriented) organizations focus on the mission. How do we accomplish our goal? Everything is subordinated to good performance, to doing what each of us are supposed to do.
 ![generative](https://github.com/bdemirjian/apbr2/blob/main/images/westrum_generative_vote.jpg?raw=true)
 
 ## FINDINGS
