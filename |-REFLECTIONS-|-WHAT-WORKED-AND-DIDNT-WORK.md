@@ -26,8 +26,17 @@ Feed-back is simply by adding a tally mark to that meme you have witnessed in th
 ## FINDINGS
 ### Data Collection Methods
 Weekly recording and clearing of votes to avoid bias.
-The results were unflattering of leadership, they were "tagged" as Pathological in many of their decisions.
-The trend presentation to leadership impacted them, so much that they made this their priority item for the next Quarter. The agile and product teams work to aid in pushing decisions further down the hierarchy.
+
+## OUTCOMES
+The results were unflattering of leadership, they were "tagged" as Pathological in many of their decisions. 
+Leadership chose to run an experiment in a single business unit for the next quarter, they wanted to see how far down the hierarchy we could push decisions. 
+The agile and product teams were tasked with developing, implementing this experiment.
+
+## HALTED EXPERIMENTS
+The merger of endurance group international and web.com changed the context. 
+The impact of Covid-19 upon our co-located environment further changed the context.
+Other less pronounced changes, such as losses of agile champions, and elevation of traditionalists pushed the context.
+
 
 # SCALING
 ## APPLICATION
