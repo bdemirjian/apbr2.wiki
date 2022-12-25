@@ -11,7 +11,7 @@ In cataloging observations and making inquiries into failure modes, various tren
 I choose to take the risk of making memes of these trends.
 To secure feed-back I mounted these on the main route to the restrooms, that the R&D teams would take.
 NOT the route executive row took to the restrooms.
-Feed-back is simply by adding a tally mark to that meme you have witnessed in the last week.
+Feed-back is simply by adding a tally mark to that meme you have witnessed in the last quarter.
 ### Westrum Topology Panels
 #### Pathological
 * Pathological (power-oriented) organizations are characterized by large amounts of fear and threat. People often hoard information or withhold it for political reasons, or distort it to make themselves look better.
@@ -22,6 +22,10 @@ Feed-back is simply by adding a tally mark to that meme you have witnessed in th
  
 * Generative (performance-oriented) organizations focus on the mission. How do we accomplish our goal? Everything is subordinated to good performance, to doing what we are supposed to do.
 ![generative](https://github.com/bdemirjian/apbr2/blob/main/images/westrum_generative_vote.jpg?raw=true)
+
+## OUTCOME
+After collecting data for a quarter, w/ a weekly refresh, aka wipe down of the tallies, I was able to share with our leadership the results of this "reflection".
+The trend presentation to leadership impacted them, so much that they made this their priority item for the next Quarter. The agile and product teams work to aid in pushing decisions further down the hierarchy.
 
 # SCALING
 ## APPLICATION
