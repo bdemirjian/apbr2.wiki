@@ -35,7 +35,7 @@ The agile and product teams were tasked with developing, implementing this exper
 ## HALTED EXPERIMENTS
 The merger of endurance group international and web.com changed the context. 
 The impact of Covid-19 upon our co-located environment further changed the context.
-Other less pronounced changes, such as losses of agile champions, and elevation of traditionalists pushed the context.
+Other less pronounced changes, such as losses of agile champions, and elevation of traditionalists pushed the context to the point where my immediate supervisors advised cancellation. I agreed and we moved to seek other opportunities.
 
 
 # SCALING
