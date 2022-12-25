@@ -38,27 +38,33 @@ The impact of Covid-19 upon our co-located environment further changed the conte
 Other less pronounced changes, such as losses of agile champions, and elevation of traditionalists pushed the context to the point where my immediate supervisors advised cancellation. I agreed and we moved to seek other opportunities.
 
 
+
 # SCALING
-### CONTEXT
+## CONTEXT
 Post merger of two 2,000 person plus tech organizations forming a combined force a year later of 3,500. The new leadership team self-identified as a mix of short-term thinkers and medium-term thinkers. Most of these business units requested road mapping planning sessions each quarter.
-The new organization consists of a number of people who were very recently elevated into these positions due to the merger.
-The investors 
-## APPLICATION
-### Stratified Systems Theory
+The new organization consists of a number of people who were very recently elevated into these positions due to the merger. 
+
+## Stratified Systems Theory
 This theory provides a potential floor for | How Leadership of Your Organization is Planning
 ![sst](https://github.com/bdemirjian/apbr2/blob/main/images/strat_sys_theory.png?raw=true)
 
-Consider it a reverse-lookup on how far out in time teams are effectively planning and able to respect said plans. 
+We chose to consider it a kind of reverse-lookup on how far out in time teams are effectively planning and able to respect said plans. 
 The limits of this thinking are:
-  
 * Organization | Mission and Goal Volatility
 Influences how far in time we can effectively plan.
 
 * Leadership | Incentive Programs
 As long as leadership incentives are aligned with the Goals, we positioned for success.
 
+## APPLICATION
+As one of only two enterprise coaches, I worked with my counter-part to track those business units that requested road mapping and then followed up monthly to evaluate how they maintained their road map with the reality on the ground.
+We then used this information and compared it to the self-identified short-term thinker leaders and found a strong correlation.
 
-#### Links
+## OUTCOMES
+We, the enterprise coaches, now are selective in and how we apply our road mapping expertise to optimize the outcomes. The other business unit leaders are currently respecting this position.
+
+
+### Links
 * [Stratified Systems Theory](https://ptesconsulting.com/the-stratified-systems-theory/)
 
 
