@@ -39,13 +39,12 @@ Other less pronounced changes, such as losses of agile champions, and elevation 
 
 
 # SCALING
-## APPLICATION
-### Context
+### CONTEXT
 Post merger of two 2,000 person plus tech organizations forming a combined force a year later of 3,500. The new leadership team self-identified as a mix of short-term thinkers and medium-term thinkers. Most of these business units requested road mapping planning sessions each quarter.
 The new organization consists of a number of people who were very recently elevated into these positions due to the merger.
 The investors 
-
-## Stratified Systems Theory
+## APPLICATION
+### Stratified Systems Theory
 This theory provides a potential floor for | How Leadership of Your Organization is Planning
 ![sst](https://github.com/bdemirjian/apbr2/blob/main/images/strat_sys_theory.png?raw=true)
 
@@ -58,9 +57,8 @@ Influences how far in time we can effectively plan.
 * Leadership | Incentive Programs
 As long as leadership incentives are aligned with the Goals, we positioned for success.
 
-back up data
 
-### Links
+#### Links
 * [Stratified Systems Theory](https://ptesconsulting.com/the-stratified-systems-theory/)
 
 
