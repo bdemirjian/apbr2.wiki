@@ -23,8 +23,10 @@ Feed-back is simply by adding a tally mark to that meme you have witnessed in th
 * Generative (performance-oriented) organizations focus on the mission. How do we accomplish our goal? Everything is subordinated to good performance, to doing what we are supposed to do.
 ![generative](https://github.com/bdemirjian/apbr2/blob/main/images/westrum_generative_vote.jpg?raw=true)
 
-## OUTCOME
-After collecting data for a quarter, w/ a weekly refresh, aka wipe down of the tallies, I was able to share with our leadership the results of this "reflection".
+## FINDINGS
+### Data Collection Methods
+Weekly recording and clearing of votes to avoid bias.
+The results were unflattering of leadership, they were "tagged" as Pathological in many of their decisions.
 The trend presentation to leadership impacted them, so much that they made this their priority item for the next Quarter. The agile and product teams work to aid in pushing decisions further down the hierarchy.
 
 # SCALING
