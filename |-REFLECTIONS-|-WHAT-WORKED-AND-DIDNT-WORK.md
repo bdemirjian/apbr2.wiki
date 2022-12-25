@@ -4,8 +4,10 @@
 
 
 # SCALING
-## APPLICATION 
-Post merger of two 2,000 person plus tech organizations forming a combined force a year later of 3,500. The new organization was much less coherent than either of the prior orgs. The leadership self-identified as a mix of short-term thinkers and medium-term thinkers. Most of these business units requested  road mapping planning sessions each quarter.
+## APPLICATION
+### Context
+Post merger of two 2,000 person plus tech organizations forming a combined force a year later of 3,500. The new leadership team self-identified as a mix of short-term thinkers and medium-term thinkers. Most of these business units requested road mapping planning sessions each quarter.
+The new organization was formed of a number of people who were elevated into these positions due to the merger.
 
 ## Stratified Systems Theory
 This theory provides a potential floor for | How Leadership of Your Organization is Planning
