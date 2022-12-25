@@ -1,13 +1,17 @@
 # !!!Caution!!! | This Page is under heavy construction!!
 # CULTURAL
-
+## APPLICATION
+### Context
+Using my new "employee" status, I decided to experiment some of the ideas I had recently learned about organizational cultures. 
+The Westrum Topology as described in the book [Accelerate](https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339/ref=sr_1_1?crid=30HJTFWESSQNH&keywords=accelerate+book&qid=1671980621&sprefix=accelerate+book%2Caps%2C180&sr=8-1), 
 
 
 # SCALING
 ## APPLICATION
 ### Context
 Post merger of two 2,000 person plus tech organizations forming a combined force a year later of 3,500. The new leadership team self-identified as a mix of short-term thinkers and medium-term thinkers. Most of these business units requested road mapping planning sessions each quarter.
-The new organization was formed of a number of people who were elevated into these positions due to the merger.
+The new organization consists of a number of people who were very recently elevated into these positions due to the merger.
+The investors 
 
 ## Stratified Systems Theory
 This theory provides a potential floor for | How Leadership of Your Organization is Planning
