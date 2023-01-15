@@ -31,3 +31,6 @@ The Fundamental "Rules" of the sessions that happen during OpenSpace conferences
 ### To attend an OpenSpace
 - Use the 'Law of two feet.' If you feel that you are not contributing or benefiting from a presentation, please feel free to move on to something else.
 - Allow the discussion convener to steer his or her topic. If you have an opposing opinion that needs a full time slot you should feel free to add your own OpenSpace slot to discuss the topic.
+
+## Agility Health Checks
+These tools allow teams to measure how they are doing against valued dimensions. By taking and using these tools teams are able to focus a portion of their energies toward management goals. An example artifact that would inform the reader as to where and how a group was progressing.
