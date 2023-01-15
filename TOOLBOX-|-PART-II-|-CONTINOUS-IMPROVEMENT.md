@@ -34,3 +34,4 @@ The Fundamental "Rules" of the sessions that happen during OpenSpace conferences
 
 ## Agility Health Checks
 These tools allow teams to measure how they are doing against valued dimensions. By taking and using these tools teams are able to focus a portion of their energies toward management goals. An example artifact that would inform the reader as to where and how a group was progressing.
+![agh](https://raw.githubusercontent.com/bdemirjian/apbr2/d7975455a8118af299a2767ac1182571a665d8e4/images/agility_health_assessment.png)
