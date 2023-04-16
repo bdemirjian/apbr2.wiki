@@ -54,7 +54,7 @@ The follow are different categories of stories in use at our org.
 
 - Active, action initiated by a user with a specific purpose 
 
-- Has acceptance criteria built into the story.
+- Acceptance criteria built into the story.
 
  
 
@@ -72,7 +72,11 @@ The follow are different categories of stories in use at our org.
 
 ### Typical Use Cases
 
-- Allows a functionality to be described from a systemic point of view 
+- Allows a functionality to be described from a systemic point of view (the following are examples)
+    - When an order is submitted…
+    - When searching by postal code…
+    - When no matches are found…
+    - When looking at recent orders...
 
 ### Sentence Structure
 
