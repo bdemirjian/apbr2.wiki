@@ -72,14 +72,14 @@ Challenges
 
 **When... I want to... So I can**
 
+
+### Notes
+
 - 'When', 'what' and 'why' are clearly stated. 'Who' is a broad set of users/personas 
 
 - Passive, action in response to a trigger with a specific target outcome 
 
-more
-
- 
-
+### for more information
 info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alternative-to-user-stories
 
  
@@ -95,6 +95,9 @@ info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alter
 ### Sentence Structure
 
 **In order to [solve problem], we will [describe solution]**
+
+
+### Notes
 
 - 'What' and 'why' are clearly stated. 'Who' is a broad set of users/personas 
 
