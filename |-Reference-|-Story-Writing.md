@@ -112,7 +112,7 @@ info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alter
 
 ### Sentence Structure
 
-**<action> the <result> <by|for|of|to> a(n) <object>**
+**[action] the [result] [by|for|of|to] a(n) [object]**
 
 - 'What' is clearly stated 
 
