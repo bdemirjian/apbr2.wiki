@@ -40,8 +40,12 @@ These are a few real examples of user stories that describe the desired function
 
 - It can be difficult to describe the need from a specific persona's point of view 
 
-more information
-https://www.mountaingoatsoftware.com/agile/user-stories 
+### for more information
+
+
+https://www.mountaingoatsoftware.com/agile/user-stories
+
+ 
 ---
  
 
@@ -98,6 +102,8 @@ https://www.mountaingoatsoftware.com/agile/user-stories
 - Passive, action in response to a trigger with a specific target outcome 
 
 ### for more information
+
+
 info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alternative-to-user-stories
 
  
