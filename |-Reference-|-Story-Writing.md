@@ -94,7 +94,7 @@ info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alter
 
 ### Sentence Structure
 
-**In order to <<solve problem>>, we will <<describe solution>>**
+**In order to [solve problem], we will [describe solution]**
 
 - 'What' and 'why' are clearly stated. 'Who' is a broad set of users/personas 
 
@@ -114,11 +114,19 @@ info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alter
 
 **[action] the [result] [by|for|of|to] a(n) [object]**
 
+### Example Use Cases
+- Estimate the closing price of stock
+- Generate a unique identifier for a transaction
+- Change the text displayed on a kiosk
+- Merge the data for duplicate transactions
+
+### Notes
+
 - 'What' is clearly stated 
 
  
 
-Challenges
+### Challenges
 
  
 
