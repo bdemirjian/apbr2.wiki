@@ -16,7 +16,7 @@ The follow are different categories of stories in use at our org.
 
 ### Sentence Structure
 
-**As a... I want to... So that** 
+**As a... I want to... So that...** 
 
 -  'Who', 'what' and 'why' are clearly stated 
 
