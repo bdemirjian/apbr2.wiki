@@ -110,15 +110,16 @@ info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alter
 
 - Can be useful for 'Maintenance' type work items where the work is known and trivial 
 
+    - Estimate the closing price of stock
+    - Generate a unique identifier for a transaction
+    - Change the text displayed on a kiosk
+    - Merge the data for duplicate transactions
+
 ### Sentence Structure
 
 **[action] the [result] [by|for|of|to] a(n) [object]**
 
-### Example Use Cases
-- Estimate the closing price of stock
-- Generate a unique identifier for a transaction
-- Change the text displayed on a kiosk
-- Merge the data for duplicate transactions
+
 
 ### Notes
 
