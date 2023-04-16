@@ -44,7 +44,7 @@ Challenges
 
 ### Sentence Structure
 
-- When... I want to... So I can 
+When... I want to... So I can 
 
 - 'When', 'what' and 'why' are clearly stated. 'Who' is a broad set of users/personas 
 
