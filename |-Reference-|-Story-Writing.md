@@ -108,7 +108,7 @@ info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alter
 
 ### Typical Use Cases
 
-- Can be useful for 'Maintenance' type work items where the work is known and trivial, the following are some examples. 
+- Can be useful for 'Maintenance' type work items where the work is known and trivial (the following are some examples). 
 
     - Estimate the closing price of stock
     - Generate a unique identifier for a transaction
