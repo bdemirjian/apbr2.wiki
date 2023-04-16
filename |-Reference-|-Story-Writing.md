@@ -31,6 +31,32 @@ Challenges
 - It can be difficult to describe the need from a specific persona's point of view 
 
  
+---
+ 
+
+## Advanced User Story
+
+### Typical Use Cases
+
+- Product development
+
+### Sentence Structure
+
+**As a... I want to... So that... I will know I am done when...** 
+
+-  'Who', 'what' and 'why' are clearly stated 
+
+- Active, action initiated by a user with a specific purpose 
+
+- Has acceptance criteria built into the story.
+
+ 
+
+Challenges
+
+ 
+
+- It can be difficult to describe the need from a specific persona's point of view 
 
  
 
