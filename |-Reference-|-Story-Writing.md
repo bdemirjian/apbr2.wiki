@@ -18,6 +18,9 @@ The follow are different categories of stories in use at our org.
 
 **As a... I want to... So that...** 
 
+
+### Notes
+
 -  'Who', 'what' and 'why' are clearly stated 
 
 - Active, action initiated by a user with a specific purpose 
@@ -43,6 +46,9 @@ Challenges
 ### Sentence Structure
 
 **As a... I want to... So that... I will know I am done when...** 
+
+
+### Notes
 
 -  'Who', 'what' and 'why' are clearly stated 
 
