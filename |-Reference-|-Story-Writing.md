@@ -16,7 +16,7 @@ The follow are different categories of stories in use at our org.
 
 ### Sentence Structure
 
-As a... I want to... So that 
+**As a... I want to... So that** 
 
 -  'Who', 'what' and 'why' are clearly stated 
 
@@ -44,7 +44,7 @@ Challenges
 
 ### Sentence Structure
 
-When... I want to... So I can 
+**When... I want to... So I can **
 
 - 'When', 'what' and 'why' are clearly stated. 'Who' is a broad set of users/personas 
 
@@ -68,7 +68,7 @@ info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alter
 
 ### Sentence Structure
 
-In order to <<solve problem>>, we will <<describe solution>> 
+**In order to <<solve problem>>, we will <<describe solution>> **
 
 - 'What' and 'why' are clearly stated. 'Who' is a broad set of users/personas 
 
@@ -86,7 +86,7 @@ In order to <<solve problem>>, we will <<describe solution>>
 
 ### Sentence Structure
 
-<<action>> the <<result>> <<by|for|of|to>> a(n) <<object>> 
+**<<action>> the <<result>> <<by|for|of|to>> a(n) <<object>> **
 
 - 'What' is clearly stated 
 
