@@ -1,0 +1,115 @@
+[[_TOC_]]
+
+# Story Writing Guidance
+
+The follow are different categories of stories in use at FM Global
+
+ 
+
+---
+
+ 
+
+## User Story
+
+### Typical Use Cases
+
+- Product development
+
+### Sentence Structure
+
+As a... I want to... So that 
+
+-  'Who', 'what' and 'why' are clearly stated 
+
+- Active, action initiated by a user with a specific purpose 
+
+ 
+
+Challenges
+
+ 
+
+- It can be difficult to describe the need from a specific persona's point of view 
+
+ 
+
+ 
+
+---
+
+## Job Story (similar do BDD (Behavior Driven Development)) 
+
+### Typical Use Cases
+
+- Allows a functionality to be described from a systemic point of view 
+
+### Sentence Structure
+
+- When... I want to... So I can 
+
+- 'When', 'what' and 'why' are clearly stated. 'Who' is a broad set of users/personas 
+
+- Passive, action in response to a trigger with a specific target outcome 
+
+more
+
+ 
+
+info: https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alternative-to-user-stories
+
+ 
+
+---
+
+## Problem Story 
+
+### Typical Use Cases
+
+- Can be a good fit for Tech Stories 
+
+### Sentence Structure
+
+In order to <<solve problem>>, we will <<describe solution>> 
+
+- 'What' and 'why' are clearly stated. 'Who' is a broad set of users/personas 
+
+- Active, the action is purposefully initiated by 'the system'  
+
+ 
+
+---
+
+## FDD (Feature Driven Development) Story 
+
+### Typical Use Cases
+
+- Can be useful for 'Maintenance' type work items where the work is known and trivial 
+
+### Sentence Structure
+
+<<action>> the <<result>> <<by|for|of|to>> a(n) <<object>> 
+
+- 'What' is clearly stated 
+
+ 
+
+Challenges
+
+ 
+
+- 'Why' and 'who/when' are not well defined 
+
+- Very similar to traditional 'do what you're told' approach where the development team has no input on the solution.
+
+ 
+
+---
+
+# Additional Resources
+
+https://scaledagileframework.com/product-owner/
+
+https://www.mountaingoatsoftware.com/agile/user-stories
+
+https://www.mountaingoatsoftware.com/blog/why-the-three-part-user-story-template-works-so-well
