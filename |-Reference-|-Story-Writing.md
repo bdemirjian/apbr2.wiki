@@ -1,6 +1,6 @@
 # Story Writing Guidance
 
-The follow are different categories of stories in use at FM Global
+The follow are different categories of stories in use at our org.
 
  
 
