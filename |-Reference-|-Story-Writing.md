@@ -26,6 +26,13 @@ These are a few real examples of user stories that describe the desired function
 - As a site visitor, I can access old news that is no longer on the home page, so I can access things I remember from the past or that others mention to me.
 - As a site visitor, I can see a list of all upcoming “Certification Courses” and can page through them if there are a lot, so I can choose the best course for me.
 
+### And some simplistic examples also.
+
+- A user can post her resume to the web site.
+- A user can search for jobs.
+- A company can post new job openings.
+- A user can limit who can see her résumé.
+
 ### Notes
 
 -  'Who', 'what' and 'why' are clearly stated 
