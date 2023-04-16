@@ -180,3 +180,4 @@ https://scaledagileframework.com/product-owner/
 https://www.mountaingoatsoftware.com/agile/user-stories
 
 https://www.mountaingoatsoftware.com/blog/why-the-three-part-user-story-template-works-so-well
+https://www.atlassian.com/agile/project-management/user-stories
