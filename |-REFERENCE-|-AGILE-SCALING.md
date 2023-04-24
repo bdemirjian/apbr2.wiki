@@ -81,6 +81,11 @@ This approach is more prevalent in on the European Continent.
 
 ![kanban overview](https://github.com/bdemirjian/apbr2/blob/main/images/kanban_overview.png)
 
+Nice callout to hazards and controls.
+![kanbahn visualize](https://resources.kanban.university/wp-content/uploads/2021/02/kan-bahn5-scaled.jpg)
+
+[Kanban University for more info](https://kanban.university/)
+
 
 ---
 # Trade off Analysis
