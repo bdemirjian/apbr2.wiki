@@ -65,6 +65,9 @@ download the story in this [pdf](https://blog.crisp.se/wp-content/uploads/2012/1
 notes..
 
 ---
+# DSDM
+This approach is more prevalent in on the European Continent.
+![dsdm image](https://image.slidesharecdn.com/introduction-to-dsdm-1197069944578741-3/95/slide-14-1024.jpg)
 
-
+notes
 
