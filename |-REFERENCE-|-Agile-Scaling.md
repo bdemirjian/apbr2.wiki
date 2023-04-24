@@ -30,7 +30,9 @@ Structured Agile FramEwork or SAFE.
 Per structural agile frameworks...
 ![test](https://scaledagile.com/wp-content/uploads/2021/01/SAFe_5.1_Full_SAFe_WEB.png)
 
-## Note this image is dated as of April 2023 Safe 6.0 has been generally available.
+## Note  
+
+This image is dated as of April 2023 Safe 6.0 has been generally available.
 
 ---
 # Scrum @ Scale
