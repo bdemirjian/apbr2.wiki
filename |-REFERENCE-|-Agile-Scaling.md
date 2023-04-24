@@ -82,9 +82,6 @@ notes
 | Scaling Method | Pros | Cons|
 |:---|:---:|:---:|
 |SAFe | Uses #people (50-125)
-Lots of traction
-Government is now adopting it
-Architecture
-Training materials
+Lots of traction  Government is now adopting it  Architecture  Training materials
 | Test 3|
 | | | |
