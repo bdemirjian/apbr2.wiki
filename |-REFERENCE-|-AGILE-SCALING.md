@@ -47,17 +47,20 @@ This image is dated as of April 2023 Safe 6.0 has been generally available.
 
 
 ## Scrum @ Scale Notes  
-- This model relies heavily on the Scrum of Scrum as a scaling tool, notice the SoSes..
+This model relies heavily on the Scrum of Scrum as a scaling tool, notice the SoSes..
+
 ![scrum of scrums](https://scrumatscale.com/wp-content/uploads/2020/06/1-1024x512-1.png)
+
 and scaling it a bit...
 
 ![scrum of scrums2](https://scrumatscale.com/wp-content/uploads/2020/06/2-1024x512-1.png)
 
-- Here we can see how this model can scale to fit organizational needs.
+Here we can see how this model can scale to fit organizational needs.
 
 ![scaling it](https://scrumatscale.com/wp-content/uploads/2020/06/4-1024x512-1.png)
 
 And scaling it up to double digit count of teams...
+
 ![scaling it2](https://scrumatscale.com/wp-content/uploads/2020/06/5-1024x512-1.png)
 
 [More on Scrum@Scale](https://www.scrumatscale.com/scrum-at-scale-guide-online/)
