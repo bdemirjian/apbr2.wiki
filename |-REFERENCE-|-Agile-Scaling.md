@@ -80,7 +80,7 @@ notes
 ---
 # Trade off Analysis
 | Scaling Method | Pros | Cons|
-|:---|---|:---:|
+|:---|---|---|
 |SAFe | Uses #people (50-125) <br /> Lots of traction <br /> Government is now adopting it <br /> Architecture <br /> Training materials | Most expensive<br /> Inflexible <br /> Not customizable<br /> Overkill for most <br /> Government is now adopting it |
 | Scrum@Scale | It truly does scale <br /> SoS, PO Sync <br /> | Not every team can operate with sprint boundaries |
 | Large Scale Scrum (LeSS) | Simple <br /> Good info on website | Not much adoption <br /> Missing portfolio management |
