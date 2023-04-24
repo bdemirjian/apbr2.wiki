@@ -1,4 +1,12 @@
 # Agile Scaling Model Review
+My review and analysis of the scaling models I have been exposed to and used in my experience.
+
+# Scaling factors
+There are few sources on this. These are what I have found useful.
+
+| Scott Ambler’s Agile Software Development At Scale | Atlassian |
+|----|----|
+| • Team size <br /> • Geographical distribution <br /> • Entrenched culture <br /> • System complexity <br /> • Legacy systems <br /> • Regulatory compliance <br /> • Organizational distribution <br /> • Degree of governance <br /> • Enterprise focus <br /> • Project or Product?* | • Defined roles and organizational structure changes <br /> • Customer-centric organization and development <br /> • Agile/scrum practices and cadence <br /> • Adoption maturity (Take time to change) <br /> • Dependency improvements <br /> • Bottom-up & top-down buy-in (Actually change) <br /> • People, Lean, and systems thinking |
 
 # Introduction
 [This Article](https://medium.com/tech-sojourna/7-things-wrong-with-deloittes-agile-tube-map-641192e20068) does this topic justice!
