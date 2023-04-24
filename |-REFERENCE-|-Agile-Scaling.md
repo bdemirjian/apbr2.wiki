@@ -45,4 +45,15 @@ and scaling it a bit...
 And scaling it up to double digit teams...
 ![scaling it2](https://scrumatscale.com/wp-content/uploads/2020/06/5-1024x512-1.png)
 
+---
+# Large Scale Scrum 
+
+![less base](https://less.works/img/framework/xwhy-less-framework.png.pagespeed.ic.VsjqK3Rglz.png)
+Less roles explained
+![less roles](https://less.works/img/management/less-role-responsibilities.png)
+notes
+and expanded
+![less "HUGE"](https://less.works/img/less-huge/less-huge-framework.png.pagespeed.ce.CBhvvKAwAV.png)
+
+
 
