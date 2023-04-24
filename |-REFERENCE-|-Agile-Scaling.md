@@ -36,7 +36,7 @@ Per Scrum inc.
 ![scrum of scrums](https://scrumatscale.com/wp-content/uploads/2020/06/1-1024x512-1.png)
 and scaling it a bit...
 
-https://scrumatscale.com/wp-content/uploads/2020/06/2-1024x512-1.png
+![scrum of scrums2](https://scrumatscale.com/wp-content/uploads/2020/06/2-1024x512-1.png)
 
 - Here we can see how this model can scale to fit organizational needs.
 
