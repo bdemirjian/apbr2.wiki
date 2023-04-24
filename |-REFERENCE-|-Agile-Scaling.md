@@ -15,4 +15,4 @@ This is the typical subway map used to manifest the agile landscape.
 As you will note from the article above, this image has numerous issues.
 
 To select some examples to evaluate let us start with Structured Agile FramEwork or SAFE.
-![test](https://scaledagile.com/wp-content/uploads/2021/01/SAFe_6_Full_SAFe_WEB.png)
+![test](https://scaledagile.com/wp-content/uploads/2021/01/SAFe_5.1_Full_SAFe_WEB.png)
