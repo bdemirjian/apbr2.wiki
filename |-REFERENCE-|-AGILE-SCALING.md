@@ -22,7 +22,12 @@ This is the typical subway map used to manifest the agile landscape.
 ![agile landscape](https://github.com/bdemirjian/apbr2/blob/main/images/deloitte%20agile%20landscape%20v3.jpg)
 
 As you will note from the article above, this image has numerous issues.
+Such as this
+![subway mess1](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*XwAiDKNBKHZCwogNWv8w2w.png)
+and this...
+![subway mess2](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*stpF0JK2j6DfOZygTLURGw.png)
 
+That said, this image with all of its warts does seem to capture much of the landscape as the article states.
 
 ---
 # Safe
