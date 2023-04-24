@@ -22,6 +22,8 @@ This is the typical subway map used to manifest the agile landscape.
 ![agile landscape](https://github.com/bdemirjian/apbr2/blob/main/images/deloitte%20agile%20landscape%20v3.jpg)
 
 As you will note from the article above, this image has numerous issues.
+
+
 ---
 # Safe
 Structured Agile FramEwork or SAFE.
@@ -33,7 +35,7 @@ Per structural agile frameworks...
 ![scrum at scale cycle](https://www.scrumatscale.com/wp-content/uploads/2020/08/ScrumAtScale-Loop-W.png)
 
 
-## Scrum @ Scale Notes
+## Scrum @ Scale Notes  
 - This model relies heavily on the Scrum of Scrum as a scaling tool, see...
 ![scrum of scrums](https://scrumatscale.com/wp-content/uploads/2020/06/1-1024x512-1.png)
 and scaling it a bit...
