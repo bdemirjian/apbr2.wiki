@@ -80,6 +80,11 @@ notes
 ---
 # Trade off Analysis
 | Scaling Method | Pros | Cons|
-|---|---|---|
+|:---|:---:|:---:|
+|SAFe | Uses #people (50-125)
+Lots of traction
+Government is now adopting it
+Architecture
+Training materials
+| Test 3|
 | | | |
-|test 1 | test 2| Test 3|
