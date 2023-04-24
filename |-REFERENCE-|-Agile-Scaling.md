@@ -1,6 +1,6 @@
 # Agile Scaling Model Review
 
-## Introduction
+# Introduction
 [This Article](https://medium.com/tech-sojourna/7-things-wrong-with-deloittes-agile-tube-map-641192e20068) does this topic justice!
 
 Some key quotes and ideas presented include:
@@ -14,24 +14,24 @@ This is the typical subway map used to manifest the agile landscape.
 
 As you will note from the article above, this image has numerous issues.
 ---
-## Safe
+# Safe
 Structured Agile FramEwork or SAFE.
 Per structural agile frameworks...
 https://scaledagile.com/wp-content/uploads/2021/01/SAFe_5.1_Full_SAFe_WEB.png
 ![test](https://scaledagile.com/wp-content/uploads/2021/01/SAFe_5.1_Full_SAFe_WEB.png)
 
-### Safe Notes 
+## Safe Notes 
 - ??
 
 ---
-## Scrum @ Scale
+# Scrum @ Scale
 Per Scrum inc.
 ...
 
 ![scrum at scale cycle](https://www.scrumatscale.com/wp-content/uploads/2020/08/ScrumAtScale-Loop-W.png)
 
 
-### Scrum @ Scale Notes
+## Scrum @ Scale Notes
 - This model relies heavily on the Scrum of Scrum as a scaling tool, see...
 ![scrum of scrums](https://scrumatscale.com/wp-content/uploads/2020/06/1-1024x512-1.png)
 and scaling it a bit...
@@ -42,11 +42,11 @@ and scaling it a bit...
 
 ![scaling it](https://scrumatscale.com/wp-content/uploads/2020/06/4-1024x512-1.png)
 
-And scaling it up to double digit teams...
+And scaling it up to double digit count of teams...
 ![scaling it2](https://scrumatscale.com/wp-content/uploads/2020/06/5-1024x512-1.png)
 
 ---
-# Large Scale Scrum 
+# LESS | Large Scale Scrum 
 
 ![less base](https://less.works/img/framework/xwhy-less-framework.png.pagespeed.ic.VsjqK3Rglz.png)
 Less roles explained
@@ -76,3 +76,10 @@ notes
 notes
 ![kanban overview](https://github.com/bdemirjian/apbr2/blob/main/images/kanban_overview.png)
 - notes
+
+---
+# Trade off Analysis
+| Scaling Method | Pros | Cons|
+|---|---|---|
+| | | |
+|test 1 | test 2| Test 3|
