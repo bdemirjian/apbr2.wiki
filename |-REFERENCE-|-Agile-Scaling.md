@@ -20,7 +20,7 @@ Per structural agile frameworks...
 https://scaledagile.com/wp-content/uploads/2021/01/SAFe_5.1_Full_SAFe_WEB.png
 ![test](https://scaledagile.com/wp-content/uploads/2021/01/SAFe_5.1_Full_SAFe_WEB.png)
 
-## Safe Notes 
+### Safe Notes 
 - ??
 
 ---
@@ -29,3 +29,16 @@ Per Scrum inc.
 ...
 
 ![scrum at scale cycle](https://www.scrumatscale.com/wp-content/uploads/2020/08/ScrumAtScale-Loop-W.png)
+
+
+### Scrum @ Scale Notes
+- This model relies heavily on the Scrum of Scrum as a scaling tool, see...
+![scrum of scrums](https://scrumatscale.com/wp-content/uploads/2020/06/1-1024x512-1.png)
+and scaling it a bit...
+
+https://scrumatscale.com/wp-content/uploads/2020/06/2-1024x512-1.png
+
+- Here we can see how this model can scale to fit organizational needs.
+
+![scaling it](https://scrumatscale.com/wp-content/uploads/2020/06/4-1024x512-1.png)
+![scaling it2](https://scrumatscale.com/wp-content/uploads/2020/06/5-1024x512-1.png)
