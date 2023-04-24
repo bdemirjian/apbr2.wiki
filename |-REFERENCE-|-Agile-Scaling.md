@@ -17,17 +17,10 @@ As you will note from the article above, this image has numerous issues.
 # Safe
 Structured Agile FramEwork or SAFE.
 Per structural agile frameworks...
-https://scaledagile.com/wp-content/uploads/2021/01/SAFe_5.1_Full_SAFe_WEB.png
 ![test](https://scaledagile.com/wp-content/uploads/2021/01/SAFe_5.1_Full_SAFe_WEB.png)
-
-## Safe Notes 
-- ??
 
 ---
 # Scrum @ Scale
-Per Scrum inc.
-...
-
 ![scrum at scale cycle](https://www.scrumatscale.com/wp-content/uploads/2020/08/ScrumAtScale-Loop-W.png)
 
 
@@ -58,24 +51,20 @@ and expanded
 ---
 # Spotify
 
-das
 ![test](https://github.com/bdemirjian/apbr2/blob/main/images/spotify%20model.png)
 download the story in this [pdf](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf).
-
-notes..
 
 ---
 # DSDM
 This approach is more prevalent in on the European Continent.
 ![dsdm image](https://image.slidesharecdn.com/introduction-to-dsdm-1197069944578741-3/95/slide-14-1024.jpg)
 
-notes
 
 ---
 # Kanban
-notes
+
 ![kanban overview](https://github.com/bdemirjian/apbr2/blob/main/images/kanban_overview.png)
-- notes
+
 
 ---
 # Trade off Analysis
