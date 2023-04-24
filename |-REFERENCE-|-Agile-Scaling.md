@@ -55,5 +55,9 @@ notes
 and expanded
 ![less "HUGE"](https://less.works/img/less-huge/less-huge-framework.png.pagespeed.ce.CBhvvKAwAV.png)
 
+---
+# Spotify
 
+das
+![test](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf)
 
