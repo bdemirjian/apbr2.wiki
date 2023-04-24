@@ -1,5 +1,5 @@
 # Agile Scaling Model Review
-My review and analysis of the scaling models I have been exposed to and used in my experience.
+My review and analysis of the scaling models I have been exposed to and used.
 
 # Scaling factors
 There are few sources on this. These are what I have found useful.
