@@ -81,5 +81,9 @@ notes
 # Trade off Analysis
 | Scaling Method | Pros | Cons|
 |:---|---|:---:|
-|SAFe | Uses #people (50-125) <br /> Lots of traction <br /> Government is now adopting it <br /> Architecture <br /> Training materials | Test 3|
-| | | |
+|SAFe | Uses #people (50-125) <br /> Lots of traction <br /> Government is now adopting it <br /> Architecture <br /> Training materials | Most expensive<br /> Inflexible <br /> Not customizable<br /> Overkill for most <br /> Government is now adopting it |
+| Scrum@Scale | It truly does scale <br /> SoS, PO Sync <br /> | Not every team can operate with sprint boundaries |
+| Large Scale Scrum (LeSS) | Simple <br /> Good info on website | Not much adoption <br /> Missing portfolio management |
+| Spotify | Gets rid of middle management fast | Missing Architecture & Infrastructure <br /> CI/CD pipelines |
+| DSDM | Strong adoption in Europe <br /> Iteration cycles for <br /> - discovery <br /> - development <br /> - implementation | Not well known in U.S. <br /> Missing portfolio management <br /> Common mode of operation not possible |
+| Kanban | It scales easily<br /> Easy to learn <br /> Business can adopt <br /> Common mode of operation possible | Analysis paralysis |
