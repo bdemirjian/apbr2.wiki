@@ -9,9 +9,10 @@ There are few sources on this. These are what I have found useful.
 | • Team size <br /> • Geographical distribution <br /> • Entrenched culture <br /> • System complexity <br /> • Legacy systems <br /> • Regulatory compliance <br /> • Organizational distribution <br /> • Degree of governance <br /> • Enterprise focus <br /> • Project or Product?* | • Defined roles and organizational structure changes <br /> • Customer-centric organization and development <br /> • Agile/scrum practices and cadence <br /> • Adoption maturity (Take time to change) <br /> • Dependency improvements <br /> • Bottom-up & top-down buy-in (Actually change) <br /> • People, Lean, and systems thinking |
 
 Here is an early image from his 2007 report on scaling factors.
-![scott ibm scaling factors](https://cdn.ttgtmedia.com/rms/misc/ScottAmblerQA.jpg)
+![scott ibm scaling factors](https://cdn.ttgtmedia.com/rms/misc/ScottAmblerQA.jpg)  
+
 And this is the Scrum Scaling model he produced.
-![scott scrum scaling](https://www.mytechiebits.com/static/aa5c729b50959021a0b306dd50a3acc2/be17c/Agile-Architecture2.png)
+![scott scrum scaling](https://www.mytechiebits.com/static/aa5c729b50959021a0b306dd50a3acc2/be17c/Agile-Architecture2.png)  
 
 # Introduction
 [This Article](https://medium.com/tech-sojourna/7-things-wrong-with-deloittes-agile-tube-map-641192e20068) does this topic justice!
