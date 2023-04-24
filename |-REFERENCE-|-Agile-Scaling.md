@@ -71,3 +71,8 @@ This approach is more prevalent in on the European Continent.
 
 notes
 
+---
+# Kanban
+notes
+![kanban overview](https://github.com/bdemirjian/apbr2/blob/main/images/kanban_overview.png)
+- notes
