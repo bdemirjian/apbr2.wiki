@@ -15,7 +15,7 @@ And this is the Scrum Scaling model he produced.
 ![scott scrum scaling](https://www.mytechiebits.com/static/aa5c729b50959021a0b306dd50a3acc2/be17c/Agile-Architecture2.png)  
 
 # Introduction
-This image serves as a kinda road map through time and space as to where these "frameworks" have grown and spawned new ideas, and some dead-ends (this ![article]((https://medium.com/tech-sojourna/7-things-wrong-with-deloittes-agile-tube-map-641192e20068) does a great job highlighting these)
+This image serves as a kinda road map through time and space as to where these "frameworks" have grown and spawned new ideas, and some dead-ends (this ![article](https://medium.com/tech-sojourna/7-things-wrong-with-deloittes-agile-tube-map-641192e20068) does a great job highlighting these)
 
 
 ---
