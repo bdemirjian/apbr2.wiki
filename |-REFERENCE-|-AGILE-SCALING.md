@@ -34,13 +34,15 @@ Per structural agile frameworks...
 
 This image is dated as of April 2023 Safe 6.0 has been generally available.
 
+[More info on Safe](https://scaledagileframework.com/)
+
 ---
 # Scrum @ Scale
 ![scrum at scale cycle](https://www.scrumatscale.com/wp-content/uploads/2020/08/ScrumAtScale-Loop-W.png)
 
 
 ## Scrum @ Scale Notes  
-- This model relies heavily on the Scrum of Scrum as a scaling tool, see...
+- This model relies heavily on the Scrum of Scrum as a scaling tool, notice the SoSes..
 ![scrum of scrums](https://scrumatscale.com/wp-content/uploads/2020/06/1-1024x512-1.png)
 and scaling it a bit...
 
@@ -53,6 +55,8 @@ and scaling it a bit...
 And scaling it up to double digit count of teams...
 ![scaling it2](https://scrumatscale.com/wp-content/uploads/2020/06/5-1024x512-1.png)
 
+[More on Scrum@Scale](https://www.scrumatscale.com/scrum-at-scale-guide-online/)
+
 ---
 # LESS | Large Scale Scrum 
 
@@ -63,10 +67,13 @@ notes
 and expanded
 ![less "HUGE"](https://less.works/img/less-huge/less-huge-framework.png.pagespeed.ce.CBhvvKAwAV.png)
 
+[More information on LESS](https://less.works/)
+
 ---
 # Spotify
 
 ![test](https://github.com/bdemirjian/apbr2/blob/main/images/spotify%20model.png)
+
 download the story in this [pdf](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf).
 
 ---
