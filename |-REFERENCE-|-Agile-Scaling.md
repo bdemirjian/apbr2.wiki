@@ -59,5 +59,12 @@ and expanded
 # Spotify
 
 das
-![test](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf)
+![test](https://github.com/bdemirjian/apbr2/blob/main/images/spotify%20model.png)
+download the story in this [pdf](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf).
+
+notes..
+
+---
+
+
 
