@@ -41,4 +41,8 @@ and scaling it a bit...
 - Here we can see how this model can scale to fit organizational needs.
 
 ![scaling it](https://scrumatscale.com/wp-content/uploads/2020/06/4-1024x512-1.png)
+
+And scaling it up to double digit teams...
 ![scaling it2](https://scrumatscale.com/wp-content/uploads/2020/06/5-1024x512-1.png)
+
+
