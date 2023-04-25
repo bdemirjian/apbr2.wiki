@@ -97,6 +97,7 @@ This approach is more prevalent in on the European Continent.
 Kanban is a popular framework used to implement agile and DevOps software development. It requires real-time communication of capacity and full transparency of work. Work items are represented visually on a kanban board, allowing team members to see the state of every piece of work at any time.
 
 ![kanban overview](https://github.com/bdemirjian/apbr2/blob/main/images/kanban_overview.png)
+[More info on kanban](https://github.com/bdemirjian/apbr2/wiki/%7C-IO-ANALYSIS-%7C-PART-I-%7C-KANBAN)
 
 Nice callout to hazards and controls.
 ![kanbahn visualize](https://resources.kanban.university/wp-content/uploads/2021/02/kan-bahn5-scaled.jpg)
