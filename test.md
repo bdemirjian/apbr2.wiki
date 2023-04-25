@@ -3,6 +3,7 @@ background-color: white;
 
 ![test](https://less.works/img/management/less-role-responsibilities.png)
 
+---
 
 
-<img src="https://less.works/img/management/less-role-responsibilities.png" width=50% height=50%>
+<img src="https://less.works/img/management/less-role-responsibilities.png">
