@@ -6,4 +6,4 @@ background-color: white;
 ---
 
 
-<img src="https://less.works/img/management/less-role-responsibilities.png" [background-color= "white"](background-color: rgb(300, 300, 300)>
+<img src="https://less.works/img/management/less-role-responsibilities.png" background-color: rgb(300, 300, 300)>
