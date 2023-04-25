@@ -30,8 +30,7 @@ and this...
 That said, this image with all of its warts does seem to capture much of the landscape as the article states.
 
 ---
-# Safe
-Structured Agile FramEwork or SAFE.
+# Safe | Structured Agile Framework
 Per structural agile frameworks...
 ![test](https://scaledagile.com/wp-content/uploads/2021/01/SAFe_5.1_Full_SAFe_WEB.png)
 
@@ -85,7 +84,9 @@ and expanded
 download the story in this [pdf](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf).
 
 ---
-# DSDM
+# DSDM | Dynamic Systems Dynamic Methods
+
+
 This approach is more prevalent in on the European Continent.
 ![dsdm image](https://image.slidesharecdn.com/introduction-to-dsdm-1197069944578741-3/95/slide-14-1024.jpg)
 
@@ -93,6 +94,7 @@ This approach is more prevalent in on the European Continent.
 
 ---
 # Kanban
+Kanban is a popular framework used to implement agile and DevOps software development. It requires real-time communication of capacity and full transparency of work. Work items are represented visually on a kanban board, allowing team members to see the state of every piece of work at any time.
 
 ![kanban overview](https://github.com/bdemirjian/apbr2/blob/main/images/kanban_overview.png)
 
