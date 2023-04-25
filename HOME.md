@@ -4,7 +4,9 @@ This wiki is my playbook for agile practices expanded.
 
 # Context & Footguns
 Everything in this wiki is intended to be applied fit-to-context with hippocratic-style goodness. This is the "warnings before the spell" caveat. There a a number of foot-guns in this wiki.
-![foot-gun](https://cloud-fundamentals.com/blog/iam-footguns-security-basics/footgun.jpg#floatleft)
+
+![foot-gun](https://cloud-fundamentals.com/blog/iam-footguns-security-basics/footgun.jpg#floatleft)  
+
 or, 
 something which is designed in a way where it’s remarkably easy to shoot yourself in the foot with. In other words, “a podiatric penetration purposed pistol”.
 
