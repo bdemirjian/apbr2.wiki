@@ -209,10 +209,6 @@ Publish on Kanban board<br />
 <br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
 Remember to determine the last responsible moment you would need to hold an event for feedback or otherwise, and find a regular cadence that gives you some buffer room<br />
 <br />
     </td>
