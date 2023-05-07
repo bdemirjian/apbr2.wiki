@@ -8,9 +8,9 @@ My name is Brad Demirjian I am a seasoned agile coach. The following is a pseudo
 # Context & Footguns
 Everything in this wiki is intended to be applied fit-to-context with Hippocratic-style goodness. This is the "warnings before the spell" caveat. 
 
-![dr strange](https://i.imgflip.com/3bp6ki.jpg){width=250}
+
 There are a number of foot-guns in this wiki.
-<img src="https://i.imgflip.com/3bp6ki.jpg" data-canonical-src="https://i.imgflip.com/3bp6ki.jpg" width="200"/>
+<img src="https://i.imgflip.com/3bp6ki.jpg" data-canonical-src="https://i.imgflip.com/3bp6ki.jpg" width="400"/>
 
 ![foot-gun](https://cloud-fundamentals.com/blog/iam-footguns-security-basics/footgun.jpg#floatleft)  
 
