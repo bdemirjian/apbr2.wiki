@@ -10,7 +10,7 @@ Everything in this wiki is intended to be applied fit-to-context with Hippocrati
 
 ![dr strange](https://i.imgflip.com/3bp6ki.jpg){width=250}
 There are a number of foot-guns in this wiki.
-<img src="https://i.imgflip.com/3bp6ki.jpg" data-canonical-src="https://i.imgflip.com/3bp6ki.jpg" width="200" height="400" />
+<img src="https://i.imgflip.com/3bp6ki.jpg" data-canonical-src="https://i.imgflip.com/3bp6ki.jpg" width="200"/>
 
 ![foot-gun](https://cloud-fundamentals.com/blog/iam-footguns-security-basics/footgun.jpg#floatleft)  
 
