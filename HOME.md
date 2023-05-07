@@ -1,5 +1,4 @@
-# Values & Principles
-## Introduction
+# Introduction
 Hello,
 
 My name is Brad Demirjian I am a seasoned agile coach. The following is a pseudo-live collection of my learnings and more. Typically, I am working to make the long-term solution viable with the comfortable and un-scalable short-term solution currently in use. I have found success in business unit level transformations and M&A related integration efforts.
