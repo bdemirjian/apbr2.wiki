@@ -159,10 +159,10 @@ Don't let it get stale! Add/modify/delete Team Rules section as you evolve your 
 
 
 
-#Establish Cadence
+# Establish Cadence
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Establish Cadence</th>
  </tr>
  <tr>
 <td colspan="3">
@@ -229,12 +229,12 @@ Remember to determine the last responsible moment you would need to hold an even
 # Use Kanban
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Use Kanban</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  N/A<br />
+<b>Who Participates</b>: N/A<br /> 
 
 </td>
  </tr>
@@ -243,20 +243,17 @@ Remember to determine the last responsible moment you would need to hold an even
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
+<b>Scenario 1:</b> Existing teams can begin using a kanban board as soon as work states and team rules are identified<br /> 
+<b>Scenario 2:</b> For new teams that may not know what their process flow is it may take a bit longer to discover what works for them<br /> 
 <br /> 
 <br /> 
 <br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
+<b>Existing teams: </b> Create cards for backlog items and place them in the work states they are currently in<br /> 
+<b>New teams: </b> Select the top stories from the backlog and create cards for them and place on the board<br /> 
+Begin conducting daily stand-ups, walking the board from right to left <br />
+Identify blockers and impediments<br />
 <br /> 
     </td>
     <td>
@@ -279,8 +276,8 @@ Remember to determine the last responsible moment you would need to hold an even
 <br />
 <br />
 <b>Tips:</b><br />
-<br />
-<br />
+Be patient in the beginning, the work states will change and the team rules will evolve. This is a good thing and should be drawing you closer to your objectives with a kanban system. <br />
+Remember to always discuss the changes as a team and tweak the flow and the rules<br />
     </td>
     <td>
 <br />
