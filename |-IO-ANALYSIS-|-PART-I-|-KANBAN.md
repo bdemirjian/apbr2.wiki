@@ -272,11 +272,7 @@ Identify blockers and impediments<br />
 <br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-Be patient in the beginning, the work states will change and the team rules will evolve. This is a good thing and should be drawing you closer to your objectives with a kanban system. <br />
+Be patient in the beginning, the work states will change and the team rules will evolve. This is a good thing and should be drawing you closer to your objectives with a kanban system.<br />
 Remember to always discuss the changes as a team and tweak the flow and the rules<br />
     </td>
     <td>
