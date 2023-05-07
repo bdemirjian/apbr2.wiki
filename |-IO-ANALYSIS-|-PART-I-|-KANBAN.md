@@ -244,6 +244,7 @@ Remember to determine the last responsible moment you would need to hold an even
  <tr>
     <td>
 <b>Scenario 1:</b> Existing teams can begin using a kanban board as soon as work states and team rules are identified<br /> 
+<br />
 <b>Scenario 2:</b> For new teams that may not know what their process flow is it may take a bit longer to discover what works for them<br /> 
 <br /> 
 <br /> 
@@ -273,6 +274,7 @@ Identify blockers and impediments<br />
     </td>
     <td>
 Be patient in the beginning, the work states will change and the team rules will evolve. This is a good thing and should be drawing you closer to your objectives with a kanban system.<br />
+<br />
 Remember to always discuss the changes as a team and tweak the flow and the rules<br />
     </td>
     <td>
