@@ -1,11 +1,14 @@
 # Values & Principles
 ## Introduction
-This wiki is my playbook for agile practices expanded.
+Hello,
+
+My name is Brad Demirjian I am a seasoned agile coach. The following is a pseudo-live collection of my learnings and more. Typically, I am working to make the long-term solution viable with the comfortable and un-scalable short-term solution currently in use. I have found success in business unit level transformations and M&A related integration efforts.
+
 
 # Context & Footguns
-Everything in this wiki is intended to be applied fit-to-context with hippocratic-style goodness. This is the "warnings before the spell" caveat. 
+Everything in this wiki is intended to be applied fit-to-context with Hippocratic-style goodness. This is the "warnings before the spell" caveat. 
 
-![dr strange](https://i.imgflip.com/3bp6ki.jpg)
+![dr strange](https://i.imgflip.com/3bp6ki.jpg){width=250}
 There are a number of foot-guns in this wiki.
 
 ![foot-gun](https://cloud-fundamentals.com/blog/iam-footguns-security-basics/footgun.jpg#floatleft)  
@@ -17,7 +20,7 @@ Something which is designed in a way where it’s remarkably easy to shoot yours
 We believe that people closest to the work are the best equipped to make the right decisions.
 
 ## Focus on the Customer Value, Always
-With all of the factors and decisions that go into building software, it is easy to lose sight about what we are fundamentally here to do. That is to make customers happy. Every piece of work, every conversation and every bit of research should be tied to how we can make our customers more successful in their organizations.
+With all the factors and decisions that go into building software, it is easy to lose sight of what we are fundamentally here to do. That is to make customers happy. Every piece of work, every conversation, and every bit of research should be tied to how we can make our customers more successful in their organizations.
 
 ## Shipping Beats Perfection
 Real product value is only achieved when real customers are using it. Real learning comes with real customers using our product. It is always better to ship and learn than to not ship and worry.
