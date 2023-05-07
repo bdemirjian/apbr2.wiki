@@ -252,6 +252,7 @@ Remember to determine the last responsible moment you would need to hold an even
     </td>
     <td>
 <b>Existing teams: </b> Create cards for backlog items and place them in the work states they are currently in<br /> 
+<br />
 <b>New teams: </b> Select the top stories from the backlog and create cards for them and place on the board<br /> 
 Begin conducting daily stand-ups, walking the board from right to left <br />
 Identify blockers and impediments<br />
@@ -283,20 +284,17 @@ Remember to always discuss the changes as a team and tweak the flow and the rule
   </tr>
 </table>
 
-## Links  
-* [html_table_help](https://www.programiz.com/html/table)
-
 
 
 # Measure and Manage Flow
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Measure and Manage Flow</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  The flow of work should consistently move forward. Use data to measure your current state and what you'd like to experiment with to improve the kanban system.<br />
+<b>Who Participates</b>: Kanban board manager with input from team<br /> 
 
 </td>
  </tr>
@@ -305,24 +303,21 @@ Remember to always discuss the changes as a team and tweak the flow and the rule
  </tr>
  <tr>
     <td>
-<br /> 
-<br /> 
+Manually compile data<br /> 
+Use project management software to automatically generate reports<br /> 
 <br /> 
 <br /> 
 <br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
+<b>Reports to Consider</b><br /> 
+Cumulative flow diagram - bottlenecks/flow<br /> 
+Lead time - how long does it take from the request made to request completed<br /> 
+Throughput - how many work items are we able to complete in a given time period<br /> 
 <br /> 
     </td>
     <td>
-<br />
+Manage risks, issues, callouts, defects, blockers<br />
 <br />
 <br />
 <br />
@@ -337,10 +332,6 @@ Remember to always discuss the changes as a team and tweak the flow and the rule
 <br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
 <br />
 <br />
     </td>
@@ -350,19 +341,17 @@ Remember to always discuss the changes as a team and tweak the flow and the rule
   </tr>
 </table>
 
-## Links  
-* [html_table_help](https://www.programiz.com/html/table)
 
 
 # Set WIP Limits
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Set WIP Limits</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  Work In Progress limits constrain the kanban system to the throughput of the bottleneck (because bottlenecks in a pipeline reduce flow). Limiting WIP will expose bottlenecks and prevent overproduction.<br />
+<b>Who Participates</b>:  Kanban board manager with input from team<br /> 
 
 </td>
  </tr>
@@ -371,24 +360,21 @@ Remember to always discuss the changes as a team and tweak the flow and the rule
  </tr>
  <tr>
     <td>
-<br /> 
+At the end of the day, count the total work items in each work state and observe the results<br /> 
 <br /> 
 <br /> 
 <br /> 
 <br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+For a given time period, run an exercise with your team to reflect and analyze the work in progress. <br /> 
+<b>Questions to Consider</b><br /> 
+What did you discover?<br />
+Where are the bottlenecks?<br />
+Is it possible to allocate additional resources to alleviate the bottleneck and increase throughput?<br /> 
     </td>
     <td>
-<br />
+Based on your exercise, update the Kanban board with Work In Progress (WIP) limits<br />
 <br />
 <br />
 <br />
@@ -403,33 +389,26 @@ Remember to always discuss the changes as a team and tweak the flow and the rule
 <br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
-<br />
+Encourage your team to focus on one work item at a time<br />
+The goal is to complete work, not just start it<br />
     </td>
     <td>
 <br />
     </td>
   </tr>
 </table>
-
-## Links  
-* [html_table_help](https://www.programiz.com/html/table)
 
 
 
 # Continuously Improve
 <table style="width:100%">
   <tr>
-    <th colspan="3">MTG</th>
+    <th colspan="3">Continuously Improve</th>
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  Continuously Improve<br />
+<b>Who Participates</b>:  Whole Team<br /> 
 
 </td>
  </tr>
@@ -438,25 +417,19 @@ Remember to always discuss the changes as a team and tweak the flow and the rule
  </tr>
  <tr>
     <td>
-<br /> 
+Leverage whatever process improvement method that will work for your context<br /> 
 <br /> 
 <br /> 
 <br /> 
 <br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
-<br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+Retrospective<br />
+Any time<br /> 
     </td>
     <td>
-<br />
-<br />
+Data-based decisions<br />
+Problem > Measure > Improve > Reflect, repeat as needed<br />
 <br />
 <br />
     </td>
@@ -470,15 +443,18 @@ Remember to always discuss the changes as a team and tweak the flow and the rule
 <br />
     </td>
     <td>
-<b>Rules:</b><br /> 
-<br />
-<br />
-<b>Tips:</b><br />
-<br />
 <br />
     </td>
     <td>
-<br />
+https://paulhammant.com/2016/09/26/visualizing-the-theory-of-constraints/<br />
+Theory of Constraints (TOC) Five Focusing Steps<br />
+Business Process Reengineering<br />
+A Delta T<br />
+Plan Do Check Act (PDCA)<br />
+Lean<br />
+DMAIC or DFSS<br />
+Ideal<br />
+TOC Thinking Processes<br />
     </td>
   </tr>
 </table>
