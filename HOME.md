@@ -5,12 +5,15 @@ Hello,
 My name is Brad Demirjian I am a seasoned agile coach. The following is a pseudo-live collection of my learnings and more. Typically, I am working to make the long-term solution viable with the comfortable and un-scalable short-term solution currently in use. I have found success in business unit level transformations and M&A related integration efforts.
 
 
-# Context & Footguns
-Everything in this wiki is intended to be applied fit-to-context with Hippocratic-style goodness. This is the "warnings before the spell" caveat. 
+---
 
+# Context & Footguns
+Everything in this wiki is intended to be applied fit-to-context with Hippocratic-style goodness. 
+
+This is the "warnings before the spell" caveat. 
+<img src="https://i.imgflip.com/3bp6ki.jpg" data-canonical-src="https://i.imgflip.com/3bp6ki.jpg" width="400"/>
 
 There are a number of foot-guns in this wiki.
-<img src="https://i.imgflip.com/3bp6ki.jpg" data-canonical-src="https://i.imgflip.com/3bp6ki.jpg" width="400"/>
 
 ![foot-gun](https://cloud-fundamentals.com/blog/iam-footguns-security-basics/footgun.jpg#floatleft)  
 
