@@ -11,11 +11,12 @@ My name is Brad Demirjian I am a seasoned agile coach. The following is a pseudo
 Everything in this wiki is intended to be applied fit-to-context with Hippocratic-style goodness. 
 
 This is the "warnings before the spell" caveat. 
+
+
 <img src="https://i.imgflip.com/3bp6ki.jpg" width="400"/>
 
 There are a number of foot-guns in this wiki.
-
-![foot-gun](https://cloud-fundamentals.com/blog/iam-footguns-security-basics/footgun.jpg#floatleft)  
+<img src="https://cloud-fundamentals.com/blog/iam-footguns-security-basics/footgun.jpg" width="400"/>
 
  
 Something which is designed in a way where it’s remarkably easy to shoot yourself in the foot with. In other words, “a podiatric penetration purposed pistol”.
