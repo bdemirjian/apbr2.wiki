@@ -1,6 +1,6 @@
 # Agile Scaling Model Review
 My review and analysis of the scaling models I have been exposed to and used.
-![test](white)
+
 # Scaling factors
 There are few sources on this. These are what I have found useful.
 
