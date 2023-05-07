@@ -183,18 +183,19 @@ Identify key practices or events<br />
 <br /> 
     </td>
     <td>
-<b>Topic 1</b><br /> 
+<b>Overlaying Scrum events on to your Kanban practices can be a great place to start:</b><br /> 
+Planning (short, near, and long term)<br /> 
+Daily planning<br /> 
+Backlog decomposition<br />
+Release/Quarterly planning<br /> 
 <br /> 
-<br /> 
-<br /> 
-<b>Topic 2</b><br /> 
-<br />
-<br />
-<br /> 
+Retrospective<br />
+Demonstrations to stakeholders<br />
+Determine with your team when it makes sense to hold an event. <br /> 
     </td>
     <td>
-<br />
-<br />
+Make cadence visible!<br />
+Publish on Kanban board<br />
 <br />
 <br />
     </td>
@@ -212,7 +213,7 @@ Identify key practices or events<br />
 <br />
 <br />
 <b>Tips:</b><br />
-<br />
+Remember to determine the last responsible moment you would need to hold an event for feedback or otherwise, and find a regular cadence that gives you some buffer room<br />
 <br />
     </td>
     <td>
