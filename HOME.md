@@ -43,16 +43,12 @@ Our competitive landscape is growing more crowded every year. Players with more 
 ## Quality Matters
 Focusing on shipping and speed might give the impression that we don't value quality. That is simply not true. Quality keeps people coming back. Quality in software and experience are key to our success.
 
-# Maintaining the Playbook
+# Maintaining the Playbook & Contact Information
 This document is hosted on github wiki.
 
 ## Documentation
-
 - Markdown Help https://guides.github.com/features/mastering-markdown/
-- GitBook Help https://help.gitbook.com/
-- GitBook Ways to edit https://www.datavizforall.org/gitbook/workflow.html
-- GitBook Plugins Doc https://www.gitbook.com/book/gitbookio/docs-toolchain/details
-- GitBook Plugins https://plugins.gitbook.com/
+- CV https://bdemirjian.github.io/resume/
 
 # Definitions
 * Note some of these definitions may include case specific or stack specific technologies.
