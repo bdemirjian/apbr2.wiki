@@ -166,8 +166,8 @@ Don't let it get stale! Add/modify/delete Team Rules section as you evolve your 
  </tr>
  <tr>
 <td colspan="3">
-<b>Purpose</b>:  <br />
-<b>Who Participates</b>:  <br /> 
+<b>Purpose</b>:  A kanban cadence establishes the rhythm of the team. Unlike a time-boxed sprint in Scrum, you will be focused on holding particular events when they make sense to do so.<br />
+<b>Who Participates</b>:  Whole team<br /> 
 
 </td>
  </tr>
@@ -176,7 +176,7 @@ Don't let it get stale! Add/modify/delete Team Rules section as you evolve your 
  </tr>
  <tr>
     <td>
-<br /> 
+Identify key practices or events<br /> 
 <br /> 
 <br /> 
 <br /> 
