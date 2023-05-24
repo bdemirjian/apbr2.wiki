@@ -9,15 +9,11 @@ This section is dedicated to providing guidance for how we do work. This implies
 
 - Our Tools and their Limits
 
-- FM Global Policies and Governance
 
 ---
 
  
 
-# FM Global Policies and Governance
-
- 
 
 ## We are committed to reducing Context Switching
 
