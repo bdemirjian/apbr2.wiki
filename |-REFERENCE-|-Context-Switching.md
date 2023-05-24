@@ -23,8 +23,7 @@ We recognize it is the single biggest impediment to our flow. The following grap
 
 # Toggle Tax (From Harvard Business Review)
 
-![context switching](https://uploads-ssl.webflow.com/610907435c37fd225e79b4d4/6229d1582ba63a5d7bec8482_how-does-context-switching-decreases-productivity-p-1080.png)
-
+![context switching](https://uploads-ssl.webflow.com/610907435c37fd225e79b4d4/6229d1582ba63a5d7bec8482_how-does-context-switching-decreases-productivity-p-1600.png)
  
 
 # Context Switching Research
