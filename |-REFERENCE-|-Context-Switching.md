@@ -144,16 +144,3 @@ Consider which communications are worthy of interrupting you, and what new data 
  [video 1](https://www.youtube.com/embed/vJG698U2Mvo)
 
 [video 2](https://www.youtube.com/embed/Yqi9Gwt-OEA)
-
-
-::: video
-
-<iframe width="560" height="315" src=https://www.youtube.com/embed/vJG698U2Mvo title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-
-:::
-
-::: video
-
-<iframe width="560" height="315" src=https://www.youtube.com/embed/Yqi9Gwt-OEA title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-
-:::
