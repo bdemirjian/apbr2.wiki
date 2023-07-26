@@ -2,15 +2,11 @@
 
 Highlight the challenges of alignment in our org.
 
- 
-
-![zoo.png](/.attachments/zoo-12baee68-fc06-4656-a565-2766646d42dd.png)
-
- 
+![zoo](https://github.com/bdemirjian/apbr2/blob/main/images/zoo.png) 
 
 ## The Hippo
 
-![hippo.png](/.attachments/hippo-8c26e8d5-ce48-4b85-817b-addea57672a6.png)
+![hippo](https://github.com/bdemirjian/apbr2/blob/main/images/hippo.png)
 
 ### Definition | Highest Paid Person's Opinion
 
@@ -18,13 +14,9 @@ Highlight the challenges of alignment in our org.
 
 - Uses their position to influence people in a certain direction.
 
- 
-
- 
-
 ## The Zebra
 
-![zebra.png](/.attachments/zebra-641c7d40-548d-4e67-bf04-d7565e1ab70b.png)
+![zebra](https://github.com/bdemirjian/apbr2/blob/main/images/zebra.png)
 
 ### Definition | Zero Evidence for that direction, But they are Really Arrogant
 
@@ -32,11 +24,10 @@ Highlight the challenges of alignment in our org.
 
 - They just “know” based on “instinct” that what they're proposing is the absolute best thing to do for the organization.
 
- 
 
 ## The Wolf
 
-![wolf.png](/.attachments/wolf-521d0083-a0e2-4d38-9172-f32026b03281.png)
+![wolf](https://github.com/bdemirjian/apbr2/blob/main/images/wolf.png)
 
 ### Definition | Working On Latest Fire
 
@@ -47,8 +38,7 @@ Highlight the challenges of alignment in our org.
  
 
 ## The Rhino
-
-![rhino.png](/.attachments/rhino-9d284108-dc1b-415c-bfdc-af93be71b03e.png)
+![rhino](https://github.com/bdemirjian/apbr2/blob/main/images/rhino.png)
 
 ### Definition | Really Here in Name Only
 
@@ -71,8 +61,7 @@ In almost all cases above is a form of local optimization. As we can agree that 
 Otherwise know as
 
 ## GOAT | Greatest of All Time
-
-![goat.png](/.attachments/goat-ca748163-bb4b-4fca-8598-56502c76b403.png)
+![goat](https://github.com/bdemirjian/apbr2/blob/main/images/goat.png)
 
 - Meaning we need to take the time to fully understand, communicate and test solutions before implementing them.
 
