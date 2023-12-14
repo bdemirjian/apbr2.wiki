@@ -29,9 +29,7 @@ trainer delivers a preferred edible item. If the delivery of the edible item inc
 
 ---
 [American Association of Zookeepers](https://www.aazk.org/wp-content/uploads/AZA-AAZK-Training-Terms-2016.pdf)
-![logo.png](/.attachments/logo-a594cfb0-fc4f-4f66-8984-5ca6217b2ca6.png)
-some fun for futurama fans...
-![zookeeper_futurama.png](/.attachments/zookeeper_futurama-e63342f6-4079-48ff-9189-f22716d48b1e.png)
+
 
 
 # Learn How to Persuade from your House Cat
