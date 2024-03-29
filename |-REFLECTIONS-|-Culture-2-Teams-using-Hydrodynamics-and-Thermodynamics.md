@@ -24,20 +24,20 @@ A small amount drains, then a vacuum forms causing a stoppage of the flow of wat
 ## Key take-aways
 2x improvement over unaided approach. Effectively subordinates all other priorities to flow.
 
-## System Characteristics | Natural fast pace
+## System Characteristics | Naturally Fastest Flow
 - in the neck of the bottle both air and water are moving at the same time, and in opposite directions
 - Air has it's own continuous uninterrupted path
 - Water has it's own continuous uninterrupted path
 - All parts of the system are aligned to facilitate the continual paths of both Water and Air
 
 
-# Intentional assist | Straw with starting "Puff"
+# Intentional Assist | Straw-breather with starting "Puff"
 <image3>
 
 ## Key take-aways
 4x improvement over unaided and 2x over spin assisted approach. 
 
-## System Characteristics | intentionally fast
+## System Characteristics | intentionally fastest
 - the system is calm and stable
 - Note the absence of both turmoil and pressure
 - Doing the right things right
