@@ -48,7 +48,7 @@ A small amount drains, then a vacuum forms causing a stoppage of the flow of wat
 ![rbc](https://i0.wp.com/fyfluiddynamics.com/wp-content/uploads/2017/10/tumblr_ox1uzrBs1r1qckzoqo1_540.gif?fit=540%2C303&ssl=1)
 
 Profile view
-![https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/ConvectionCells.svg/600px-ConvectionCells.svg.png](profile)
+![profile](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/ConvectionCells.svg/600px-ConvectionCells.svg.png)
 
 [asdf](https://youtu.be/kuLX76g7Fec?t=413)
 ## Key take-aways
