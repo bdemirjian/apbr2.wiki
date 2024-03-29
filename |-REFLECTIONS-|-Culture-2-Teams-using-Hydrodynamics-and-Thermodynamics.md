@@ -9,11 +9,15 @@ Provide an analogy for culture and teams that can help leaders understand system
 A small amount drains, then a vacuum forms causing a stoppage of the flow of water, until a bubble of air passes all the way through to relieve it. This Stop-Start-Stop-Start whiplashing causes the entire system to THRASH with LOCAL OPTIMIZATIONS!
 
 ## System Characteristics | Local Optima
-Turmoil inside the system (notice the vortices/turbulence, very much like when a wave crashes on the beach)
-There is a lot of activity but it does not increase the rate of flow.
-There a many unproductive conflicts
-Many internal processes that do not add value
-Becomes captive of its own internal processes (think TPS report, silliness)
+- Turmoil inside the system (notice the vortices/turbulence, very much like when a wave crashes on the beach)
+- There is a lot of activity but it does not increase the rate of flow.
+- There a many unproductive conflicts
+- Many internal processes that do not add value
+- Becomes captive of its own internal processes (think TPS report, silliness)
+
+# Spin assist | alignment of the Org to flow
+## Key take-aways 2x improvement over unaided approach. Effectively subborniates all other priorities to flow.
+
 
 
 
