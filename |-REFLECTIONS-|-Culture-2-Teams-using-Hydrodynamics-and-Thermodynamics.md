@@ -1,6 +1,8 @@
 # Purpose
 Provide an analogy for culture and teams that can help leaders understand systems thinking, through the lens of the Theory of Constraints.
 
+![hydro1](https://github.com/bdemirjian/apbr2/blob/main/images/hydro1.png)
+
 # Hydrodynamics of an organization The Oiled Wheels approach
 [Hydrodynamics of Local Optimization ](https://www.youtube.com/watch?v=PMiTVUDiNQ4)
 
