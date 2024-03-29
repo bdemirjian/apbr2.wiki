@@ -20,14 +20,14 @@ A small amount drains, then a vacuum forms causing a stoppage of the flow of wat
 - Becomes captive of its own internal processes (think TPS report, silliness)
 
 
-# Spin assist | alignment of the Org to flow
+# Spin Assist | alignment of the Org to flow
 <image2>
 
 ## Key take-aways
 2x improvement over unaided approach. Effectively subordinates all other priorities to flow.
 
 ## System Characteristics | Naturally Fastest Flow
-- in the neck of the bottle both air and water are moving at the same time, and in opposite directions
+- In the neck of the bottle both air and water are moving at the same time, and in opposite directions
 - Air has it's own continuous uninterrupted path
 - Water has it's own continuous uninterrupted path
 - All parts of the system are aligned to facilitate the continual paths of both Water and Air
@@ -40,12 +40,13 @@ A small amount drains, then a vacuum forms causing a stoppage of the flow of wat
 4x improvement over unaided and 2x over spin assisted approach. 
 
 ## System Characteristics | intentionally fastest
-- the system is calm and stable
+- The system is calm and stable
 - Note the absence of both turmoil and pressure
 - Doing the right things right
 
 
 # Thermodynamically Stable Team Test (Rayleigh-Bernard Convection)
+Ideally once a calm and stable system is established, the focus can shift to developing atomic teams.
 ## Top View
 ![rbc](https://i0.wp.com/fyfluiddynamics.com/wp-content/uploads/2017/10/tumblr_ox1uzrBs1r1qckzoqo1_540.gif?fit=540%2C303&ssl=1)
 
