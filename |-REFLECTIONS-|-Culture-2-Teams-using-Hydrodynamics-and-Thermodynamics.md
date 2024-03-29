@@ -45,7 +45,7 @@ A small amount drains, then a vacuum forms causing a stoppage of the flow of wat
 
 # Thermodynamically Stable Team Test (Rayleigh-Bernard Convection)
 [asdf](https://youtu.be/kuLX76g7Fec?t=413)
-
+![rbc](https://images.app.goo.gl/7CR366dB5F6QdPDEA)
 ## Key take-aways
 The teams are stable and change over long periods of time. Work flows through teams at a very fast pace.
 
