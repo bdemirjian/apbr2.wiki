@@ -52,7 +52,7 @@ A small amount drains, then a vacuum forms causing a stoppage of the flow of wat
 ![profile](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/ConvectionCells.svg/600px-ConvectionCells.svg.png)
 
 ## Video explanation
-[asdf](https://youtu.be/kuLX76g7Fec?t=413)
+[Steve Mould](https://youtu.be/kuLX76g7Fec?t=413)
 ## Key take-aways
 The teams are stable and change over long periods of time. Work flows through teams at a very fast pace.
 
