@@ -20,7 +20,7 @@ A small amount drains, then a vacuum forms causing a stoppage of the flow of wat
 - Becomes captive of its own internal processes (think TPS report, silliness)
 
 
-# Spin Assist | alignment of the Org to flow
+# Spin Assist | Alignment of the Org to flow
 <image2>
 
 ## Key take-aways
