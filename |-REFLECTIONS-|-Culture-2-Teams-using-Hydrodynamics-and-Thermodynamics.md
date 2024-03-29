@@ -5,19 +5,43 @@ Provide an analogy for culture and teams that can help leaders understand system
 [Hydrodynamics of Local Optimization ](https://www.youtube.com/watch?v=PMiTVUDiNQ4)
 
 # Unaided water draining from an inverted wine bottle.
+<image1>
+
 ## Key take-aways
 A small amount drains, then a vacuum forms causing a stoppage of the flow of water, until a bubble of air passes all the way through to relieve it. This Stop-Start-Stop-Start whiplashing causes the entire system to THRASH with LOCAL OPTIMIZATIONS!
 
 ## System Characteristics | Local Optima
 - Turmoil inside the system (notice the vortices/turbulence, very much like when a wave crashes on the beach)
 - There is a lot of activity but it does not increase the rate of flow.
-- There a many unproductive conflicts
+- There are many unproductive conflicts
 - Many internal processes that do not add value
 - Becomes captive of its own internal processes (think TPS report, silliness)
 
+
 # Spin assist | alignment of the Org to flow
-## Key take-aways 2x improvement over unaided approach. Effectively subborniates all other priorities to flow.
+<image2>
+
+## Key take-aways
+2x improvement over unaided approach. Effectively subordinates all other priorities to flow.
+
+## System Characteristics | Natural fast pace
+- in the neck of the bottle both air and water are moving at the same time, and in opposite directions
+- Air has it's own continuous uninterrupted path
+- Water has it's own continuous uninterrupted path
+- All parts of the system are aligned to facilitate the continual paths of both Water and Air
 
 
+# Intentional assist | Straw with starting "Puff"
+<image3>
+
+## Key take-aways
+4x improvement over unaided and 2x over spin assisted approach. 
+
+## System Characteristics | intentionally fast
+- the system is calm and stable
+- Note the absence of both turmoil and pressure
+- Doing the right things right
 
 
+# Thermodynamically stable team test (Rayleigh-Bernard Convection)
+[asdf](https://youtu.be/kuLX76g7Fec?t=413)
