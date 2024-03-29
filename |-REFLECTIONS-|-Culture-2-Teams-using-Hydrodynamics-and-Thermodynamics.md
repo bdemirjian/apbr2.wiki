@@ -47,8 +47,9 @@ A small amount drains, then a vacuum forms causing a stoppage of the flow of wat
 [asdf](https://youtu.be/kuLX76g7Fec?t=413)
 
 ## Key take-aways
-The teams are stable and change or long periods of time. Work flows through teams at a very fast pace. Teams are atomic in that system purposely removes dependencies. The system sets guardrails that all teams follow.
+The teams are stable and change over long periods of time. Work flows through teams at a very fast pace.
 
 ## System Characteristics | intentionally fastest
 - Atomic teams, in that all the parts to deliver the "large" work item are within the team, minimal dependencies.
+- System defined guardrails are set to best serve the teams balanced by preventing local optimizations.
 - Teams are making decisions within the framework of the system defined guardrails.
