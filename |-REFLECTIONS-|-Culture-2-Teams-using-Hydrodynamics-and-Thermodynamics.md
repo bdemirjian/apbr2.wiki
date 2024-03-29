@@ -43,5 +43,12 @@ A small amount drains, then a vacuum forms causing a stoppage of the flow of wat
 - Doing the right things right
 
 
-# Thermodynamically stable team test (Rayleigh-Bernard Convection)
+# Thermodynamically Stable Team Test (Rayleigh-Bernard Convection)
 [asdf](https://youtu.be/kuLX76g7Fec?t=413)
+
+## Key take-aways
+The teams are stable and change or long periods of time. Work flows through teams at a very fast pace. Teams are atomic in that system purposely removes dependencies. The system sets guardrails that all teams follow.
+
+## System Characteristics | intentionally fastest
+- Atomic teams, in that all the parts to deliver the "large" work item are within the team, minimal dependencies.
+- Teams are making decisions within the framework of the system defined guardrails.
